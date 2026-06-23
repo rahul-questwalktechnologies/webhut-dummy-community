@@ -1,0 +1,930 @@
+{
+  "type": "module",
+  "name": "sitepagebadge",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Sitepagebadge",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:27:34 +0000",
+  "title": "Directory \/ Pages - Badges Extension",
+  "description": "Directory \/ Pages - Badges Extension",
+  "thumb": "application\/modules\/Sitepagebadge\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:27:34 +0000",
+    "title": "Directory \/ Pages - Badges Extension",
+    "description": "Directory \/ Pages - Badges Extension",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Sitepagebadge\/settings\/install.php",
+    "class": "Sitepagebadge_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Sitepagebadge": {
+      "type": "directory",
+      "path": "application\/modules\/Sitepagebadge",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7168,
+          "sha1": "f480a8c3dfe8b98d33898fb8de0716b3b7cf98d5"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1814,
+          "sha1": "5baf4be9f4c4033752616d4f8da6c71444c054ab"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7352,
+          "sha1": "7db89230a3392260974acb4fa07f5daa010c6c9a"
+        },
+        {
+          "path": "controllers\/license\/license1.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 35989,
+          "sha1": "f8da84938307e28105b786840cd2f9f800a99e9e"
+        },
+        {
+          "path": "controllers\/license\/widgetSettings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10954,
+          "sha1": "a6265cbe7ab6eea3844f91cbdedcf07c40d0c4d6"
+        },
+        {
+          "path": "controllers\/license\/license.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7307,
+          "sha1": "8557f312cd40b745edd1d3f587978b50b92204cc"
+        },
+        {
+          "path": "controllers\/license\/README.txt",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 456,
+          "sha1": "0ae94f034c0d2d2010470a40e64e3bd5eeb5e0bd"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4209,
+          "sha1": "96427e87c58c86fe0609831fc3a6c8b1f60285ae"
+        },
+        {
+          "path": "controllers\/AdminBadgerequestController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8840,
+          "sha1": "fc30a32bff00e920cb0aa6c045ddd99ecf0b7a9a"
+        },
+        {
+          "path": "controllers\/AdminManageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10960,
+          "sha1": "32f96f835acc8833879f9f20ee074ff43ae1993b"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/badge-sitepagebadge",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/badge-sitepagebadge\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1416,
+          "sha1": "e805f6ecd5489598121c4d239ead16b1177eb02c"
+        },
+        {
+          "path": "widgets\/badge-sitepagebadge\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1935,
+          "sha1": "6612c5cc3fc795821dc49f960582de0b4f638fd1"
+        },
+        {
+          "path": "widgets\/sitemobile-badge-sitepagebadge",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-badge-sitepagebadge\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1426,
+          "sha1": "1d6d0ae6fb6d09e2d92b36457893546df5144b16"
+        },
+        {
+          "path": "widgets\/sitemobile-badge-sitepagebadge\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1522,
+          "sha1": "c1a2c97ff5ec4f8a2183447965f44fc3d970e42f"
+        },
+        {
+          "path": "widgets\/sitepage-badge",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-badge\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1060,
+          "sha1": "520870d136bc0a47332acfa2099ab6d925907f7a"
+        },
+        {
+          "path": "widgets\/sitepage-badge\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3594,
+          "sha1": "ae72acb43e4220b3c082fb19abb2a0758d0f7c05"
+        },
+        {
+          "path": "widgets\/sitepage-badge\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-badge\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3357,
+          "sha1": "cccbebeda5e3b40b4b3148e93c4e36eac27fef19"
+        },
+        {
+          "path": "widgets\/popular-sitepagebadge",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/popular-sitepagebadge\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1556,
+          "sha1": "0a69cda6a79587e855b3e1453bd5467b4e80ad95"
+        },
+        {
+          "path": "widgets\/popular-sitepagebadge\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2558,
+          "sha1": "36a49898aa83602c6ca5a75c8a020d6d48982ce1"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2654,
+          "sha1": "2e392fdb9daaf31b888de7039ee787dee9f76758"
+        },
+        {
+          "path": "externals\/styles\/style_sitepagebadge.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2735,
+          "sha1": "25c8385e8d2521ca8f8e51f8f02c2ed34d931a0f"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/add_badge.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 796,
+          "sha1": "37021c006add1800f296144c503c73ad32c2a674"
+        },
+        {
+          "path": "externals\/images\/tooltip_arrow_top.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 277,
+          "sha1": "297238f3c3c0e253ca0cd57e1789442e55fdadeb"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18019,
+          "sha1": "5dc5c8601964612952b9f93c9c8f1e366368bce7"
+        },
+        {
+          "path": "externals\/images\/back.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 345,
+          "sha1": "cc0eecde5d7e957071a9d72f751384ca974631fa"
+        },
+        {
+          "path": "externals\/images\/remove_badge_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 358,
+          "sha1": "dc3b081dc25ee7016f77d13c10eb4a3cf79fc99a"
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.5-4.1.5p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 123,
+          "sha1": "20aea72dc46346453c4c469e25d47e43b3899e09"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.7p2-4.1.7p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 115,
+          "sha1": "71e44073e7bf4e122f60f53b7330852113dde284"
+        },
+        {
+          "path": "settings\/content_user.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 879,
+          "sha1": "3d38c125279dd09b3f22c1042577429a7d74a447"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1012,
+          "sha1": "2ab2e3801857d0a28ff3e291d617288770511367"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3048,
+          "sha1": "0e29d4389d4ab8d8e593c965b6e1d1eefa8ef5bc"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19306,
+          "sha1": "f2b9a233f09a8e704b8361bef51295df60d54a10"
+        },
+        {
+          "path": "settings\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/sitemobile\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 803,
+          "sha1": "7e104fd7761e423fb273e15722b97fabfa840598"
+        },
+        {
+          "path": "settings\/sitemobile\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2316,
+          "sha1": "ab4c98b5879811c985dadcd62efedbb397001e0a"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.8p3-4.2.0.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 331,
+          "sha1": "d68adf2498b9b9ca64ed98f4ccc8ff14d2a23cb2"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3594,
+          "sha1": "5c854e8b0202541269ae4e04cd338b3f5bb4d9a4"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/sitemobile-index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/sitemobile-index\/showbadges.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4183,
+          "sha1": "c61bc397034a5888fd9eb87acf34f0fa076e4692"
+        },
+        {
+          "path": "views\/scripts\/sitemobile-index\/remove.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1568,
+          "sha1": "8cf9c6e696d1dc0e5d48831b23716d0c0d12743a"
+        },
+        {
+          "path": "views\/scripts\/sitemobile-index\/badgerequest.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10190,
+          "sha1": "17a124494286c3506ac687d06d145334e4fb8e26"
+        },
+        {
+          "path": "views\/scripts\/admin-badgerequest",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-badgerequest\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8997,
+          "sha1": "e99789b4d60ebc9beb15acdc05667bf4463b7878"
+        },
+        {
+          "path": "views\/scripts\/admin-badgerequest\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1130,
+          "sha1": "452dba87a065f628fc5710096c81e112bbb69a8c"
+        },
+        {
+          "path": "views\/scripts\/admin-badgerequest\/change-status.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7161,
+          "sha1": "58111e5621212986bff6f7b79a16a59ca631d498"
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/showbadges.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4180,
+          "sha1": "81e2e631b1f4d9b15918f001d2843ac19f30c63d"
+        },
+        {
+          "path": "views\/scripts\/index\/remove.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1568,
+          "sha1": "8cf9c6e696d1dc0e5d48831b23716d0c0d12743a"
+        },
+        {
+          "path": "views\/scripts\/index\/badgerequest.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10208,
+          "sha1": "101ed596555264187b512f867acd44abfc9420f5"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1208,
+          "sha1": "f9dad9704892f712d0424b7ec4b9ff16ea9e6312"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1898,
+          "sha1": "d149a78df7222db26219be7638caf5220742b822"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7618,
+          "sha1": "9ddd2bef611cdbe012f9103eee8979e6abf4188d"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 816,
+          "sha1": "bc9de4fb21f8fd6f9f2d224bafcde2a8d23444a6"
+        },
+        {
+          "path": "views\/scripts\/admin-manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8132,
+          "sha1": "fc759631ff04f392db1d5f8ff8f97e8913d5a8d0"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1113,
+          "sha1": "61c1c7a1249bdb8654574addd1dc8622aab7a666"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1013,
+          "sha1": "6e2b84fdc3634de33adf158acc4df44cd9b84395"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/assign-badge.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6163,
+          "sha1": "501e166c1015e3d8cb387a8a1a4968086a113fba"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1018,
+          "sha1": "8763dba66c9934004123802c3826c66b58b8dd90"
+        },
+        {
+          "path": "views\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/showbadges.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4192,
+          "sha1": "6a94b37959828ff5fd6c3ee897be73599c64c973"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/remove.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1583,
+          "sha1": "28e8fbe0e0f31e5aea83d0f2a4e688db8a6c45e7"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/badgerequest.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10136,
+          "sha1": "d1810e0fd44ebbb8b2be3d06c44ea385a41404e1"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 812,
+          "sha1": "9f5640f8824b2304bf795c60eacc22564dd79831"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1163,
+          "sha1": "416ec7ff59b850bfcf9891bb5f9e9f20b42211f1"
+        },
+        {
+          "path": "Plugin\/Sitemobile.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4686,
+          "sha1": "13f20d01254a631ad76cb223cc1e04fa0dc12871"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2241,
+          "sha1": "24bbaec7dd9e94fcd74529271f9d8a9a4cb726a7"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Badge.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 515,
+          "sha1": "862d078e4682957b9ae261b6904b755b9693ae5b"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Badgerequests.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1011,
+          "sha1": "a15a89735800488d99a8bac084aa9b70836dc86e"
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/DbTable\/Badges.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2946,
+          "sha1": "dcfddd12cc15940cb25a2af1aad1eba8b24225db"
+        },
+        {
+          "path": "Model\/Badgerequest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 491,
+          "sha1": "acab97be77ab31522ec75499181c6aecb01a35d6"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2975,
+          "sha1": "12baeabf16dc1f5423ddfabb0c075be42c4b4496"
+        },
+        {
+          "path": "Form\/Admin\/Settings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5196,
+          "sha1": "d63849c0b729e2fc4d8aa0b46fc16c5aeb807e25"
+        },
+        {
+          "path": "Form\/Admin\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 653,
+          "sha1": "944c6ee351f3e5ce8af355bcd568ba1e4fdc9bba"
+        },
+        {
+          "path": "Form\/Admin\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 867,
+          "sha1": "46e81a58d4a0bae6e4ad4efb27ccb37efc387ac8"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form\/Searchbadge.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 827,
+          "sha1": "d1a3d100fe3c4ed20ae9ee459ceb8e243395e742"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 588,
+          "sha1": "663fb083b6bd7b9b39b289e729daf436395ad67e"
+        }
+      ]
+    },
+    "application\/languages\/en\/sitepagebadge.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/sitepagebadge.csv",
+      "structure": {
+        "path": "sitepagebadge.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 12311,
+        "sha1": "bdf5ebe47ca35d1f2fd13f0af6710b28ad5c0bde"
+      }
+    }
+  }
+}

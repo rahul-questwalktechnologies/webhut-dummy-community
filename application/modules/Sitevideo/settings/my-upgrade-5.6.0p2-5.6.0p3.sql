@@ -1,0 +1,2 @@
+INSERT IGNORE INTO `engine4_activity_notificationtypes` (`type`, `module`, `body`, `is_request`, `handler`) VALUES
+('sitevideo_notificationpost', 'sitevideo', '{item:$subject} posted in {item:$object}.', 0, '');

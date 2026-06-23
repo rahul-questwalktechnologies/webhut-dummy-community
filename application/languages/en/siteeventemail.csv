@@ -1,0 +1,81 @@
+"_EMAIL_SITEEVENT_REMINDER_86400_TITLE";"Advanced Events - Reminder of an event, happening within a day"
+"_EMAIL_SITEEVENT_REMINDER_86400_DESCRIPTION";"This is the email that gets sent to members as reminders for upcoming events."
+"_EMAIL_SITEEVENT_REMINDER_86400_SUBJECT";"Event Reminder: [event_title] on [date_time] is one day away."
+"_EMAIL_SITEEVENT_REMINDER_86400_BODY";"[header]
+
+[body]
+
+[footer]"
+"_EMAIL_SITEEVENT_REMINDER_172800_TITLE";"Advanced Events - Reminder of an event, happening within two days"
+"_EMAIL_SITEEVENT_REMINDER_172800_DESCRIPTION";"This is the email that gets sent to members as reminders for upcoming events."
+"_EMAIL_SITEEVENT_REMINDER_172800_SUBJECT";"Event Reminder: [event_title] on [date_time] is two days away."
+"_EMAIL_SITEEVENT_REMINDER_172800_BODY";"[header]
+
+[body]
+
+[footer]"
+"_EMAIL_SITEEVENT_REMINDER_259200_TITLE";"Advanced Events - Reminder of an event, happening within three days"
+"_EMAIL_SITEEVENT_REMINDER_259200_DESCRIPTION";"This is the email that gets sent to members as reminders for upcoming events."
+"_EMAIL_SITEEVENT_REMINDER_259200_SUBJECT";"Event Reminder: [event_title] on [date_time] is three days away."
+"_EMAIL_SITEEVENT_REMINDER_259200_BODY";"[header]
+
+[body]
+
+[footer]"
+"_EMAIL_SITEEVENT_REMINDER_604800_TITLE";"Advanced Events - Reminder of an event, happening within a week"
+"_EMAIL_SITEEVENT_REMINDER_604800_DESCRIPTION";"This is the email that gets sent to members as reminders for upcoming events."
+"_EMAIL_SITEEVENT_REMINDER_604800_SUBJECT";"Event Reminder: [event_title] on [date_time] is 1 week away."
+"_EMAIL_SITEEVENT_REMINDER_604800_BODY";"[header]
+
+[body]
+
+[footer]"
+"_EMAIL_SITEEVENT_REMINDER_1209600_TITLE";"Advanced Events - Reminder of an event, happening within two weeks"
+"_EMAIL_SITEEVENT_REMINDER_1209600_DESCRIPTION";"This is the email that gets sent to members as reminders for upcoming events."
+"_EMAIL_SITEEVENT_REMINDER_1209600_SUBJECT";"Event Reminder: [event_title] on [date_time] is 2 weeks away."
+"_EMAIL_SITEEVENT_REMINDER_1209600_BODY";"[header]
+
+[body]
+
+[footer]"
+"_EMAIL_SITEEVENT_REMINDER_2592000_TITLE";"Advanced Events - Reminder of an event, happening within a month"
+"_EMAIL_SITEEVENT_REMINDER_2592000_DESCRIPTION";"This is the email that gets sent to members as reminders for upcoming events."
+"_EMAIL_SITEEVENT_REMINDER_2592000_SUBJECT";"Event Reminder: [event_title] on [date_time] is 1 month away."
+"_EMAIL_SITEEVENT_REMINDER_2592000_BODY";"[header]
+
+[body]
+
+[footer]"
+"_EMAIL_SITEEVENT_FINISH_EVENT_TITLE";"Advanced Events - Ask guests to review event after the event is ended"
+"_EMAIL_SITEEVENT_FINISH_EVENT_DESCRIPTION";"This is the email that gets sent to guests when event is ended."
+"_EMAIL_SITEEVENT_FINISH_EVENT_SUBJECT";"Event Ended: [event_title] on [date_time] has ended."
+"_EMAIL_SITEEVENT_FINISH_EVENT_BODY";"[header]
+
+Hope you liked the event [event_title] that happened at [venue_name] from [date_time].
+
+You can now post your valuable reviews for this event and its host over here:
+[event_with_link]
+
+Hope to see you at other events too!
+
+Please visit the below link to browse through other exciting events that are coming up:
+[event_home_with_link]
+
+[footer]"
+"_EMAIL_SITEEVENT_FINISH_RATE_MEMBER_TITLE";"Advanced Events - Ask guests to rate members after the event is ended"
+"_EMAIL_SITEEVENT_FINISH_RATE_MEMBER_DESCRIPTION";"This is the email that gets sent to guests when event is ended."
+"_EMAIL_SITEEVENT_FINISH_RATE_MEMBER_SUBJECT";"Event Ended: [event_title] on [date_time] has ended."
+"_EMAIL_SITEEVENT_FINISH_RATE_MEMBER_BODY";"[header]
+
+Hope you liked the event [event_title] that happened at [venue_name] from [date_time].
+
+You can now rate other participants of this event over here:
+[event_with_link]
+
+Hope to see you at other events too!
+
+Please visit the below link to browse through other exciting events that are coming up:
+[event_home_with_link]
+
+[footer]"
+"ACTIVITY_CATEGORY_TYPE_SITEEVENTEMAIL";"Events"

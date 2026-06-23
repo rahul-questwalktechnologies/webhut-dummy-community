@@ -1,0 +1,1006 @@
+ /* $Id:main.css 2010-11-04 9:40:21Z SocialEngineAddOns Copyright 2009-2010 BigStep Technologies Pvt. Ltd. $ */
+
+/*icons*/
+.icon_type_blog_likes::before{
+	content:"\\f15c";
+}
+.icon_type_suggestion_likes::before{
+	content:"\\f0eb";
+}
+.icon_type_classified_likes::before{
+	content:"\\f1ea";
+}
+.icon_type_video_likes::before{
+	content:"\\f03d";
+}
+.icon_type_poll_likes::before{
+	content:"\\f080";
+}
+.item_icon_sitepage_album::before,.event::before,.group::before,
+.icon_type_album_likes::before{
+	content:"\\f03e";
+}
+.icon_type_music_likes::before{
+	content:"\\f001";
+}
+.icon_type_forum_likes::before{
+	content:"\\f086";
+}
+.icon_type_siteforum_likes::before{
+	content:"\\f086";
+}
+.icon_type_list_likes::before{
+	content:"\\f0ca";
+}
+.icon_type_group_likes::before{
+	content:"\\f0c0";
+}
+.icon_type_message_likes::before{
+	content:"\\f0e0";
+}
+.icon_type_document_likes::before{
+	content:"\\f15c";
+}
+.activity_icon_like_item, .activity_icon_like_sitelike{
+	background-image:url(~/application/modules/Sitelike/externals/images/like.png);
+}
+.icon_type_recipe_likes::before{
+	content:"\\f0f5";
+}
+.icon_type_sitepagenote_likes::before{
+	content:"\\f15c";
+}
+.icon_type_sitepagereview_likes::before{
+	content:"\\f040";
+}
+.icon_type_photo_likes::before, .item_icon_list_photo::before, .item_icon_sitepagenote_photo::before, .item_icon_recipe_photo::before{
+	content:"\\f03e";
+}
+.sitelike_email_icon::before {
+  font-family: 'Font Awesome 5 Free','fontawesome';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 16px;
+  margin-right: 7px;
+}
+.sitelike_email_icon::before {
+  content: "\\f0e0";
+}
+/* GENERAL CSS */
+.fright {float: right;}
+
+/*activity icon type liked*/
+.notification_type_liked::before , .notification_type_liked_commented::before, .activity_icon_like_recipe::before, .activity_icon_like_user::before, .activity_icon_like_poll::before, .item_icon_like::before, .activity_icon_like_classified::before, .activity_icon_like_blog::before, .activity_icon_like_sitepage_page::before, .activity_icon_like_list_listing::before, .activity_icon_like_album::before, .activity_icon_like_album_photo::before, .activity_icon_like_playlist::before, .activity_icon_like_video::before, .activity_icon_like_event::before, .activity_icon_like_event_photo::before, .activity_icon_like_group::before, .activity_icon_like_group_photo::before, .activity_icon_like_document::before, .activity_icon_like_forum_topic::before, .activity_icon_like_sitepage_album::before, .activity_icon_like_sitepage_photo::before,  .activity_icon_like_sitepagepoll_poll::before, .activity_icon_like_magentoint_product::before, .layout_user_home_links .core_main_sitelike::before {
+	content:"\\f164";
+} 
+.tag_likes{
+	background-image:url(~/application/modules/Sitelike/externals/images/thumb-up.png);
+	background-position:4px center;
+	background-repeat:no-repeat;
+	padding-left:25px !important;
+}
+/* MOST LIKES WIDGET */
+ul.layout_sitelike_list_like_widget > li.sitelike_tabs_content > ul > li{
+	clear:both;
+	overflow:hidden;
+	padding:3px 5px 3px 5px;
+}
+ul.layout_sitelike_list_like_widget div.sitelike_thumb{
+  float:left;
+  display:block;
+	margin-right:6px;
+}
+[dir="rtl"] ul.layout_sitelike_list_like_widget div.sitelike_thumb{
+  float:right;
+	margin-left:6px;
+  margin-right:0;
+}
+ul.layout_sitelike_list_like_widget div.sitelike_thumb img{
+	width:48px;
+	height:48px;
+}
+ul.layout_sitelike_list_like_widget .sitelike_info{
+	overflow:hidden;
+}
+ul.layout_sitelike_list_like_widget .sitelike_title{
+	font-weight:bold;
+}
+ul.layout_sitelike_list_like_widget .sitelike_stats{
+	color:$theme_font_color_light;
+	font-size:.8em;
+	float:left;
+	margin-top:7px;
+}
+ul.layout_sitelike_list_like_widget > li.sitelike_tabs_content > ul > div > ul > li.likes_view_thumb{
+	float:left;
+	clear:none;
+	padding:4px 6px;
+}
+[dir="rtl"] ul.layout_sitelike_list_like_widget .sitelike_stats,
+[dir="rtl"] ul.layout_sitelike_list_like_widget > li.sitelike_tabs_content > ul > div > ul > li.likes_view_thumb{
+  float:right;
+}
+ul.layout_sitelike_list_like_widget > li.sitelike_tabs_content > ul > div > ul > li.likes_view_thumb a > img{
+	width:48px;
+	height:48px;
+}
+ul.layout_sitelike_list_like_widget .sitelike_stats .buttonlink{
+	line-height:16px;
+}
+ul.layout_sitelike_list_like_widget .sitelike_info .sitelike_button{
+	float:right;
+	margin:3px 0px 5px 0;
+}
+[dir="rtl"] ul.layout_sitelike_list_like_widget .sitelike_info .sitelike_button{
+  float:left;
+}
+.layout_sitelike_list_like_widget .tip{
+	margin:2px;
+	margin-left:15px;
+}
+[dir="rtl"] .layout_sitelike_list_like_widget .tip{
+	margin-left:0;
+	margin-right:15px;
+}
+ul.layout_sitelike_list_like_widget .tip span{
+	font-size:.8em;
+	margin:0;
+}
+/* BROWSE LIKE ITEMS */
+.layout_sitelike_browse_list_like_widget .tabs_alt{
+	margin-bottom:5px;
+	padding-top: 5px;
+}
+.layout_sitelike_browse_list_like_widget > ul > li{
+	clear:both;
+	overflow:hidden;
+	padding:10px 5px;
+	border-bottom-width:1px;
+}
+.layout_sitelike_browse_list_like_widget > div > div > ul > li.likes_view_thumb{
+	float:left;
+	clear:none;
+	padding:4px 6px;
+}
+.layout_sitelike_browse_list_like_widget div.sitelike_thumb{
+	float:left;
+	display:block;
+}
+[dir="rtl"] .layout_sitelike_browse_list_like_widget > div > div > ul > li.likes_view_thumb,
+[dir="rtl"] .layout_sitelike_browse_list_like_widget div.sitelike_thumb{
+  float:right;
+}
+.layout_sitelike_browse_list_like_widget div.sitelike_thumb > img{
+	height:48px;
+	width:48px;
+}
+.layout_sitelike_browse_list_like_widget .sitelike_info{
+	padding:0px 0px 0px 6px;
+	overflow:hidden;
+	float:left;
+}
+[dir="rtl"] .layout_sitelike_browse_list_like_widget .sitelike_info {
+	padding:0px 6px 0px 0px;
+	float:right;
+}
+.layout_sitelike_browse_list_like_widget .sitelike_title{
+	font-weight:bold;
+	max-width:320px;
+}
+.layout_sitelike_browse_list_like_widget .sitelike_stats{
+	color:$theme_font_color_light;
+	font-size:.8em;
+	float:left;
+	margin-top:3px;
+}
+[dir="rtl"] .layout_sitelike_browse_list_like_widget .sitelike_stats{
+  float:right;
+}
+.layout_sitelike_browse_list_like_widget .sitelikes_right_links,
+.layout_sitelike_browse_list_like_widget .sitelikes_right_links .likes_link{
+	float:right;
+}
+[dir="rtl"] .layout_sitelike_browse_list_like_widget .sitelikes_right_links,
+[dir="rtl"] .layout_sitelike_browse_list_like_widget .sitelikes_right_links .likes_link{
+	float:left;
+}
+.layout_sitelike_browse_list_like_widget .sitelikes_right_links .likes_link .buttonlink{
+	line-height:16px;
+	font-size:11px;
+}
+.layout_sitelike_browse_list_like_widget .sitelikes_right_links .sitelike_button{
+	float:right;
+	margin:5px 0 0;
+	clear:both;
+}
+[dir="rtl"] .layout_sitelike_browse_list_like_widget .sitelikes_right_links .sitelike_button{
+  float:left;
+}
+/* LIKES TOOLTIP*/
+div.jq-checkpointSubhead{
+	display:none;
+}
+div.jq-checkpointSubhead{
+	position:absolute;
+	z-index:100;
+	margin-left:-70px;
+}
+[dir="rtl"] div.jq-checkpointSubhead{
+	margin-left:0;
+	margin-right:-70px;
+}
+.sitelikes_tooltip_content_outer{
+	-moz-border-radius:3px 3px 3px 3px;
+	display:block;
+	background:#222;
+	color:#fff;
+	text-align:left;
+	padding:5px;
+	width:170px;
+	font-size:.8em;
+	margin:0;
+	-moz-box-shadow:3px 3px 3px #bcbcbc;
+	-webkit-box-shadow:3px 3px 3px #bcbcbc;
+	box-shadow:3px 3px 3px #bcbcbc;
+	float:left;
+}
+.sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner{
+	width:160px;
+	float:left;
+	background:#ffffff;
+	padding:5px;
+	position:relative;
+}
+[dir="rtl"] .sitelikes_tooltip_content_outer,
+[dir="rtl"] .sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner{
+  float:right;
+}
+.sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner .tooltip_arrow{
+	position:absolute;
+	width:100%;
+	text-align:center;
+	top:-18px;
+}
+.sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner .tooltip_arrow img{
+	border:none;
+	width:13px;
+	height:9px;
+	float:none;
+}
+.sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner .tooltip_sitelike_title{
+	font-weight:bold;
+	color:#398bcc !important;
+}
+.sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner .tooltip_sitelike_title a{
+	color:#398bcc !important;
+}
+.sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner .tooltip_sitelikes_stat{
+	font-size:.8em;
+	color:#acacac;
+	float:left;
+	margin-top:10px;
+	font-weight:bold;
+}
+[dir="rtl"] .sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner .tooltip_sitelikes_stat{
+	float:right;
+}
+.sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner .sitelike_button{
+	float:right;
+	margin:6px 20px 5px 0;
+}
+[dir="rtl"] .sitelikes_tooltip_content_outer .sitelikes_tooltip_content_inner .sitelike_button{
+	float:left;
+	margin:6px 0 5px 20px;
+}
+/* LIKE BUTTON */
+.sitelike_button a{
+	padding:3px 5px;
+	text-decoration:none;
+	font-weight:bolder;
+	border:1px solid #cecece;
+	clear:both;
+	font-size:11px;
+	float:left;
+	outline:none;
+	background-size: cover;
+	/*background-image:url(~/application/modules/Sitelike/externals/images/sitelike_button_bg.png) !important;*/
+}
+[dir="rtl"] .sitelike_button a{
+  float:right;
+}
+.sitelike_button a:hover{
+	text-decoration:none;
+	/*background-image:url(~/application/modules/Sitelike/externals/images/sitelike_button_hover_bg.png) !important;*/
+}
+.sitelike_button a i{
+  background-size: contain;
+	height:13px;
+	width:13px;
+	display: inline-block;
+	margin-right:3px;
+	vertical-align: middle;
+}
+[dir="rtl"] .sitelike_button a i{
+  margin-left:5px;
+	margin-right:0;
+}
+i.like_thumbup_icon{
+  background-image: url(~/application/modules/Sitelike/externals/images/thumb-up.png);
+}
+i.like_thumbdown_icon{
+  background-image: url(~/application/modules/Sitelike/externals/images/thumb-down.png);
+}
+.sitelike_button a span{
+	display: inline-block;
+	vertical-align: middle;
+}
+/* MEMBER LIKES WIDGETS */
+.layout_sitelike_common_friend_like, .layout_sitelike_common_like, .layout_sitelike_profile_user_likes{
+	margin-top:10px;
+	margin-bottom:10px;
+	clear:both;
+}
+ul.sitelike_users_block{
+	+foreground;
+	+rounded;
+	padding:5px;
+}
+.sitelike_users_block_links{
+	overflow:auto;
+	padding:0 3px;
+	font-weight:bold;
+}
+ul.sitelike_users_block .sitelike_users_block_links > a{
+	margin:2px 0;
+	font-size:12px;
+}
+ul.sitelike_users_block > li{
+	clear:both;
+	overflow:hidden;
+}
+ul.sitelike_users_block .likes_member_list{
+	float:left;
+	width:56px;
+	padding:5px;
+	overflow:hidden;
+}
+ul.sitelike_users_block .likes_member_list .likes_member_thumb{
+	float:left;
+	display:block;
+	width:48px;
+	height:48px;
+	margin-bottom:3px;
+}
+[dir="rtl"] ul.sitelike_users_block .likes_member_list,
+[dir="rtl"] ul.sitelike_users_block .likes_member_list .likes_member_thumb{
+  float:right;
+}
+ul.sitelike_users_block .likes_member_list .likes_member_thumb img{
+	height:48px;
+	width:48px;
+}
+ul.sitelike_users_block .likes_member_list .likes_member_name{
+	font-size:11px;
+	float:left;
+	text-align:center;
+	width:100%;
+}
+[dir="rtl"] ul.sitelike_users_block .likes_member_list .likes_member_name{
+	float:right;
+	text-align:center;
+}
+/* LIKES POPUP */
+.popup_like_button{
+	float:right;
+}
+[dir="rtl"] .popup_like_button{
+	float:left;
+}
+.sitelike_members_popup_bottom{
+	width:560px;
+	margin:0px 0 0 10px;
+	float:left;
+	padding:5px;
+	text-align:right
+}
+[dir="rtl"] .sitelike_members_popup_bottom{
+	margin:0px 10px 0 0;
+	float:right;
+	text-align:left
+}
+.layout_sitelike_common_like_button{
+	overflow:hidden;
+	margin-top: 3px;
+position:relative;
+}
+.layout_sitelike_common_like_button .sitelike_button {
+	margin:0px 10px;
+}
+/* CSS OVERRIDES */
+.layout_list_profile_status, .layout_event_profile_status, .layout_user_profile_status, .layout_group_profile_status {
+	float:left;
+}
+[dir="rtl"] .layout_list_profile_status, [dir="rtl"] .layout_event_profile_status, [dir="rtl"] .layout_user_profile_status, [dir="rtl"] .layout_group_profile_status {
+  float:right;
+}
+.layout_core_container_tabs{
+	clear:both;
+}
+#display_like_unlike_link .sitelike_button {
+	float:right;
+	margin-left:15px;
+}
+[dir="rtl"] #display_like_unlike_link .sitelike_button {
+	float:left;
+	margin-left:0;
+	margin-right:15px;
+}
+/* LIKE USER LIKES PAGES */
+.sitelike_likes_content{
+	overflow:hidden;
+}
+.sitelike_likes_content .paging{
+	clear:both;
+	margin:10px 0;
+}
+.sitelike_likes_content .list_items{
+	padding:10px 5px;
+	overflow:hidden;
+	border-bottom-width:1px;
+}
+.sitelike_likes_content .list_items + .list_items:last-child {
+	border-bottom-width: 0;
+}
+.sitelike_likes_content .list_items .item_photo{
+	float:none;
+	margin-right:10px;
+}
+.sitelike_likes_content .list_items .item_photo img, 
+.layout_sitelike_browse_list_like_widget ul li > div img {
+    width: 48px;
+    height: 48px;
+}
+[dir="rtl"] .sitelike_likes_content .list_items .item_photo{
+	float:left;
+  margin-left:10px;
+	margin-right:0;
+}
+.sitelike_likes_content .list_items .item_photo .thumb_normal{
+	width:100px;
+}
+.sitelike_likes_content .list_items .item_details{
+	overflow:hidden;
+}
+.sitelike_likes_content .list_items .item_title{
+	font-weight:bold;
+	max-width:100%;
+}
+.sitelike_likes_content .list_items .item_stat{
+	color:$theme_font_color_light;
+	font-size:.8em;
+	float:left;
+	margin-top:5px;
+}
+[dir="rtl"] .sitelike_likes_content .list_items .item_stat{
+	float:right;
+}
+.sitelike_likes_content .list_items .item_list_right{
+	float:right;
+	text-align:right;
+}
+[dir="rtl"] .sitelike_likes_content .list_items .item_list_right{
+	float:left;
+	text-align:left;
+}
+.sitelike_likes_content .list_items .item_list_right .sitelike_button{
+	float:right;
+	margin-top:5px;
+}
+[dir="rtl"] .sitelike_likes_content .list_items .item_list_right .sitelike_button{
+	float:left;
+}
+.sitelike_likes_content .list_items .item_list_right .sugg_friend{
+	float:right;
+	clear:both;
+	margin-top:5px;
+}
+[dir="rtl"] .sitelike_likes_content .list_items .item_list_right .sugg_friend{
+  float:left;
+}
+/*css for member like me */
+.sitelike_member_likes_user_tabs {
+/*	background-image:url(~/application/modules/Sitelike/externals/images/blk-bg.png);*/
+	+foreground;
+	padding:5px;
+	overflow:hidden;
+}
+.sitelike_member_likes_user_tabs input {
+	width:200px;
+}
+.sitelike_member_likes_user_tabs input::before{
+	content:"\\f002";
+	font-family: 'Font Awesome 5 Free','fontawesome';
+	margin-right: 6px;
+}
+.sitelike_member_likes_user_tabs .link{
+	float:left;
+	margin-bottom: 5px;
+}
+.sitelike_member_likes_user_tabs .link a{
+	+rounded;
+	display:block;
+	padding:3px 5px;
+	font-weight:bold;
+	text-decoration:none;
+	color:$theme_buttontabs_font_color;
+	background-color:$theme_buttontabs_background_color;
+	float:left;
+	margin-right:10px;
+}
+.dark_mode .sitelike_member_likes_user_tabs .link a {
+	background-color: #505050;
+}
+[dir="rtl"] .sitelike_member_likes_user_tabs .link,
+[dir="rtl"] .sitelike_member_likes_user_tabs .link a{
+  float:right;
+}
+.sitelike_member_likes_user_tabs a.selected{
+	background-color:$theme_buttontabs_background_color_active;
+	color:$theme_buttontabs_font_color_active;
+}
+.sitelike_member_likes_user_tabs a.right-link{
+	float:right;
+	margin-right:10px;
+	margin-top:3px;
+	line-height: normal;
+}
+[dir="rtl"] .sitelike_member_likes_user_tabs a.right-link{
+	float:left;
+	margin-right:0;
+	margin-left:10px;
+}
+#global_page_sitelike-index-memberlike .sitelike_likes_content .list_items{
+	min-height:80px;
+	width:45%;
+	box-sizing: border-box;
+}
+.sitelike_likes_content .list_items .friends_option{
+	float:right;
+	font-size:11px;
+	width:150px;
+}
+[dir="rtl"] .sitelike_likes_content .list_items .friends_option{
+  float:left;
+}
+.sitelike_likes_content .list_items .friends_option .buttonlink{
+	clear:both;
+	line-height: normal;
+	font-weight:normal;
+	width: 100%;
+	margin-bottom: 5px;
+}
+.sitelike_likes_content .list_items .friends_option .sitelike_button{
+	float:left;
+	margin-top: 3px;
+}
+[dir="rtl"] .sitelike_likes_content .list_items .friends_option .sitelike_button{
+	float:right;
+}
+/* MESSAGE POPUP */
+#likes_forum_num_likes{
+	+foreground;
+	background-image:none;
+	border:none;
+	padding:5px;
+	border-top:1px solid $theme_foreground_border_color;
+	overflow:hidden;
+	margin-bottom:1px;
+	font-size:.8em;
+	width:400px;
+	font-weight:bold;
+}
+.sitelike_profile_loading_image{
+	background-image:url(~/application/modules/Sitelike/externals/images/loading.gif);
+	width:100%;
+	height:150px;
+	background-repeat:no-repeat;
+	background-position:center;
+}
+/* SITELIKE TABBED WIDGETS START HERE */
+.layout_sitelike_list_like_items {
+	margin-bottom: 15px;
+}
+.layout_sitelike_sidebar_tabbed_widget {
+    +foreground;
+    +rounded;
+    padding: 0;
+    overflow:hidden;
+    margin-bottom:15px;
+}
+.dark_mode .layout_sitelike_sidebar_tabbed_widget,
+.dark_mode .sitelike_tabs_alt,
+.dark_mode .sitelike_tabs_alt>ul>li.active>a {
+	background-color: #505050;
+}
+.sitelike_tabs_alt {
+    background-color:$theme_tabs_background_color;
+    background-image:none;
+    +rounded(3px, false, false, true, true);
+    margin:0px 0px 5px 0px;
+    padding:5px 5px 0px;
+    overflow:hidden;
+}
+.sitelike_tabs_alt > ul {
+    float:left;
+    margin:0px;
+    text-align:left;
+    border-bottom:1px solid $theme_tabs_border_color;
+    width:100%;
+}
+.sitelike_tabs_alt > ul > li {
+    padding:0px;
+    float:left;
+    margin:0 2px -1px 0;
+    margin-bottom:-1px;
+}
+[dir="rtl"] .sitelike_tabs_alt > ul > li {
+    float:right;
+    margin:0 0 -1px 2px;
+    margin-right:0;
+}
+.sitelike_tabs_alt > ul > li.active > a {
+    border-radius:3px 3px 0 0;
+    border:1px solid $theme_tabs_border_color;
+    border-bottom:none;
+    background-color:$theme_tabs_background_color_active;
+    color:$theme_tabs_font_color_active;
+    top:1px;
+    padding:4px 4px 5px;
+}
+.sitelike_tabs_alt > ul > li > a {
+    padding:5px;
+    text-decoration:none;
+    color:$theme_tabs_font_color;
+    border-bottom:none;
+    outline:none;
+    font-size:11px;
+    float:left;
+}
+[dir="rtl"] .sitelike_tabs_alt > ul > li > a {
+    float:right;
+}
+.sitelike_tabs_alt > ul > li > a:hover{
+    border-radius: 3px 3px 0 0;
+    color: $theme_tabs_font_color_active;
+}
+/*.layout_sitelike_sidebar_tabbed_widget li.seaocore_sidebar_listing {
+    clear:both;
+    overflow:hidden;
+    padding:3px 5px 3px 5px;
+}
+.layout_sitelike_sidebar_tabbed_widget div.seaocore_thumb {
+    float:left;
+    display:block;
+    margin-right:6px;
+}
+[dir="rtl"] .layout_sitelike_sidebar_tabbed_widget div.seaocore_thumb {
+    float:right;
+    margin-left:6px;
+    margin-right:0;
+}
+.layout_sitelike_sidebar_tabbed_widget div.seaocore_thumb img {
+    width:48px;
+    height:48px;
+}
+.layout_sitelike_sidebar_tabbed_widget .seaocore_info {
+    overflow:hidden;
+}
+.layout_sitelike_sidebar_tabbed_widget .seaocore_title {
+    font-weight:bold;
+}
+.layout_sitelike_sidebar_tabbed_widget .seaocore_stats {
+    color:$theme_font_color_light;
+    font-size:.8em;
+    float:left;
+    margin-top:7px;
+}
+[dir="rtl"] .layout_sitelike_sidebar_tabbed_widget .seaocore_stats {
+    float:right;
+}
+.layout_sitelike_sidebar_tabbed_widget li.seaocore_more {
+    padding:3px 10px;
+    overflow:hidden;
+}*/
+/* SITELIKE LEFT SIDE TABS (DASHBOARD) */
+.sitelike_db_tabs {
+    width: 100%;
+    max-width: 250px;
+    float: left;
+    margin-right: 20px;
+    box-sizing: border-box;
+    padding: 0 !important;
+}
+[dir="rtl"] .sitelike_db_tabs {
+    float: right;
+    margin-left: 20px;
+    margin-right: 0px;
+}
+.sitelike_db_tabs > ul {
+    width: 100%;
+    float: left;
+    margin: 0 !important;
+    padding: 0;
+}
+.sitelike_db_tabs > ul + ul {
+    margin-top: 10px;
+}
+div.sitelike_db_tabs > ul li {
+    padding: 0;
+}
+div.sitelike_db_tabs > ul li + li {
+    margin: 0;
+}
+.sitelike_db_tabs > ul li a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: $theme_buttontabs_font_color;
+    background-color: $theme_buttontabs_background_color;
+    margin: 2px 0 0 0;
+    outline: none;
+    border-bottom: 1px solid $theme_border_color;
+    box-shadow: 0 1px 0 #fff;
+    line-height: 100%;
+}
+.dark_mode .sitelike_db_tabs > ul li a {
+	background-color: #505050;
+}
+.sitelike_db_tabs > ul li:last-child a {
+    box-shadow: none;
+    border-bottom: none;
+}
+.sitelike_db_tabs > ul li a:hover {
+    text-decoration: none;
+    color: $theme_buttontabs_font_color_hover;
+}
+.sitelike_db_tabs > ul li.selected a,
+.sitelike_db_tabs > ul li a.selected {
+    color: $theme_link_color;
+}
+
+/*CSS FOR MEMBER POPUP START HERE*/
+.sitelike_members_popup{
+    width:560px;
+    height:330px;
+    margin:10px 0 0 10px;
+    float:left;
+    padding:5px;
+    border:2px solid $theme_tag_background_color;
+}
+[dir="rtl"] .sitelike_members_popup{
+    margin:10px 10px 0 0;
+    float:right;
+}
+.sitelike_members_popup_notbs .sitelike_members_popup_content{
+    height:290px;
+}
+.sitelike_members_popup .top{
+    +rounded(3px);
+    +foreground;
+}
+.sitelike_members_popup a{
+    outline:none;
+}
+.sitelike_members_popup .heading{
+    padding:7px;
+    margin:0;
+    font-size:15px;
+    font-weight:bold;
+}
+.sitelike_members_popup .sitelike_members_search_box{
+    width:540px;
+    padding:5px;
+    margin:0px 0;
+    overflow:hidden;
+    box-sizing: border-box;
+}
+.sitelike_members_popup .top .sitelike_members_search input,
+.sitelike_members_popup .sitelike_members_search_box input{
+    background-image:url(~/application/modules/Sitelike/externals/images/search.png);
+    background-position:0 50%;
+    padding-left:17px;
+    width:145px;
+    background-repeat:no-repeat;
+    box-sizing: border-box;
+}
+.sitelike_members_popup .sitelike_members_search_box .link{
+    float:left;
+}
+[dir="rtl"] .sitelike_members_popup .sitelike_members_search_box .link{
+    float:right;
+}
+.sitelike_members_popup .sitelike_members_search_box .link a{
+    +rounded;
+    display:block;
+    padding:3px 5px;
+    font-weight:bold;
+    text-decoration:none;
+    color:$theme_buttontabs_font_color;
+    background-color:$theme_buttontabs_background_color;
+    float:left;
+    margin-right:10px;
+}
+[dir="rtl"] .sitelike_members_popup .sitelike_members_search_box .link a{
+    float:right;
+    margin-left:10px;
+    margin-right:0;
+}
+.sitelike_members_popup .sitelike_members_search_box a.selected{
+    background-color:$theme_buttontabs_background_color_active;
+    color:$theme_buttontabs_font_color_active;
+}
+.sitelike_members_popup_content{
+    max-height:252px;
+    overflow:auto;
+    width:550px;
+    margin-top:5px;
+    border-style:solid;
+    clear:both;
+}
+.sitelike_members_popup_content .item_member{
+    width:165px;
+    float:left;
+    padding:5px;
+}
+[dir="rtl"] .sitelike_members_popup_content .item_member{
+    float:right;
+}
+.sitelike_members_popup_content .item_member_list{
+    overflow:hidden;
+    padding:5px;
+    clear:both;
+}
+.sitelike_members_popup_content .item_member_list + .item_member_list {
+    border-top:1px solid $theme_border_color;
+}
+.sitelike_members_popup_content .item_member .item_member_thumb,
+.sitelike_members_popup_content .item_member_list .item_member_thumb{
+    float:left;
+    margin-right:10px;
+}
+[dir="rtl"] .sitelike_members_popup_content .item_member .item_member_thumb,
+[dir="rtl"] .sitelike_members_popup_content .item_member_list .item_member_thumb{
+    float:right;
+    margin-left:10px;
+    margin-right:0;
+}
+.sitelike_members_popup_content .item_member .item_member_thumb img,
+.sitelike_members_popup_content .item_member_list .item_member_thumb img{
+    width:48px;
+    height:48px;
+}
+.sitelike_members_popup_content .item_member_list .item_member_option{
+    float:right;
+    margin-left:10px;
+    width:120px;
+}
+[dir="rtl"] .sitelike_members_popup_content .item_member_list .item_member_option{
+    float:left;
+    margin-left:0;
+    margin-right:10px;
+}
+.sitelike_members_popup_content .item_member_list .item_member_option a{
+    font-size:11px;
+    clear:both;
+    line-height:16px;
+    float:left;
+    margin-bottom:3px;
+}
+.sitelike_members_popup_content .item_member .item_member_details,
+.sitelike_members_popup_content .item_member_list .item_member_details{
+    overflow:hidden;
+}
+.sitelike_members_popup_content .item_member .item_member_name,
+.sitelike_members_popup_content .item_member_list .item_member_name{
+    font-weight:bold;
+    margin:0 0 5px;
+}
+.sitelike_members_popup_content .item_member .item_member_stat,
+.sitelike_members_popup_content .item_member_list .item_member_stat{
+    font-size:0.8em;
+    color:$theme_font_color_light;
+    float:left;
+}
+.sitelike_members_popup_paging{
+    margin:0;
+    clear:both;
+    float:left;
+    width:100%;
+}
+[dir="rtl"] .sitelike_members_popup_content .item_member_list .item_member_option a,
+[dir="rtl"] .sitelike_members_popup_content .item_member .item_member_stat,
+[dir="rtl"] .sitelike_members_popup_content .item_member_list .item_member_stat,
+[dir="rtl"] .sitelike_members_popup_paging{
+    float:right;
+}
+.sitelike_members_popup_paging .paginator_next,
+.sitelike_members_popup_paging .paginator_previous{
+    width:100%;
+    margin:0;
+    padding:0;
+}
+.sitelike_members_popup_paging .paginator_previous a{
+    border-bottom-width:1px;
+}
+.sitelike_members_popup_paging .paginator_previous a,
+.sitelike_members_popup_paging .paginator_next a{
+    color:#3B5998;
+    display:block;
+    font-size:13px;
+    font-weight:bold;
+    height:33px;
+    line-height:33px;
+    text-align:center;
+}
+[dir="rtl"] .sitelike_members_popup_paging .paginator_previous a,
+[dir="rtl"] .sitelike_members_popup_paging .paginator_next a{
+    text-align:center;
+}
+.sitelike_members_popup_paging .paginator_previous a:hover,
+.sitelike_members_popup_paging .paginator_next a:hover{
+    background-color:$theme_foreground_background_color;
+}
+.sitelike_members_popup_bottom{
+    max-width: 560px;
+    margin:0px 0 0 10px;
+    float:left;
+    padding:5px;
+    text-align:right
+}
+[dir="rtl"] .sitelike_members_popup_bottom {
+    float:right;
+    margin:0px 10px 0 0;
+}
+.sitelike_members_popup_bottom button{
+    margin:0px 10px 0 0;
+    padding:5px;
+    text-align:left;
+}
+
+/*Dashboard panel*/
+.usersetting {
+    +foreground;
+    padding: 15px;
+}
+.dark_mode .usersetting {
+	background-color: #505050;
+}
+/* ------------Responsive CSS ------------------*/
+@media only screen and (max-width: 767px) {
+	#global_page_sitelike-index-memberlike .sitelike_likes_content .list_items {
+		width: 100%;
+	}
+}
+@media only screen and (max-width: 600px) {
+
+	.sitelike_members_popup,
+   .sitelike_members_popup_content
+	{width: 100%;}
+	
+	.layout_sitelike_browse_list_like_widget .sitelike_info {
+		float: none;
+	}
+	/*Dashboard panel*/
+        .sitelike_db_tabs {
+            width: 100%;
+        }
+        .sitelike_db_tabs > ul > li {
+            float: left;
+        }
+	/*Who liked me page*/
+	.sitelike_likes_content .list_items .friends_option {
+		width: 100%;
+		text-align: right;
+	}
+}

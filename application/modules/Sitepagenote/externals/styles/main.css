@@ -1,0 +1,18 @@
+
+
+.activity_icon_sitepagenote_admin_new::before, .activity_icon_sitepagenote_new::before, .icon_sitepagenote_note::before, .item_icon_sitepagenote::before, .notification_type_sitepagenote_create::before {
+	content:"\\f249";
+}
+
+#sitepagenote-wrapper {
+   display: none; 
+}
+.dark_mode #form-upload-sitepagenote,
+.dark_mode .global_form.sitepagenote_form_upload,
+.dark_mode .sitepagenotes_browse_filters {
+	padding: 20px;
+	box-sizing: border-box;
+}
+.dark_mode .global_form.sitepagenote_form_upload .form-elements .dropzone {
+	background-color: #505050;
+}

@@ -1,0 +1,931 @@
+#Admin Global settings
+"Thumbnail (with tooltip) view.";"Thumbnail (with tooltip) view."
+"There are no mutually liked items.";"There are no mutually liked items."
+"Global Settings";"Global Settings"
+"Likes Plugin";"Likes Plugin"
+"These settings affect all members in your community.";"These settings affect all members in your community."
+"Visibility of Likes listing pages and widgets";"Visibility of Likes listing pages and widgets"
+"Do you want to allow the public (visitors that are not logged-in) to view the Likes listing pages and the widgets ?";"Do you want to allow the public (visitors that are not logged-in) to view the
+Likes listing pages and the widgets ?"
+"Yes";"Yes"
+"No";"No"
+"Link for Browse Liked Items page";"Link for Browse Liked Items page"
+"Close";"Close"
+"Where do you want the link for Browse Liked Items page to be placed ?";"Where do you want the link for Browse Liked Items page to be placed ?"
+"Main Navigation Menu";"Main Navigation Menu"
+"Mini Navigation Menu";"Mini Navigation Menu"
+"Footer Menu";"Footer Menu"
+"Member Home Page Left side Navigation";"Member Home Page Left side Navigation"
+"Show Like Settings";"Show Like Settings"
+"Do you want to display My Like Settings page to users. By using this page, users can  enable/disable their profile like button.";"Do you want to display My Like Settings page to users. By using
+this page, users can  enable/disable their profile like button."
+"Upload Like Thumbsdown";"Upload Like Thumbsdown"
+"Upload Like Thumbsup";"Upload Like Thumbsup"
+"Save Changes";"Save Changes"
+
+
+
+"Like button background color";"Like button background color"
+"Select the color of Like button background. (Click on the rainbow below to choose your color.)";"Select the color of Like button background. (Click on the rainbow below to choose your color.)"
+"Customize Like button haour background color";"Customize Like button haour background color"
+"Select the color of Like button background. (Click on the rainbow below to choose your color.)";"Select the color of Like button background. (Click on the rainbow below to choose your color.)"
+"Customize Like button text color";"Customize Like button text color"
+"Select the color of Like button text. (Click on the rainbow below to choose your color.)";"Select the color of Like button text. (Click on the rainbow below to choose your color.)"
+"Customize Like button text background haour color";"Customize Like button text background haour color"
+"Select the color of Like button text haour background. (Click on the rainbow below to choose your color.)";"Select the color of Like button text haour background. (Click on the rainbow below to
+choose your color.)"
+
+
+
+"Tabbed Widgets";"Tabbed Widgets"
+"Configure the settings for the various tabbed widgets. These widgets show the maximum liked items for their respective content types, over their selected durations. Below, you can select the widgets
+having liked items for which you want to configure the settings and create and manage tabs for them. Maximum of 3 tabs can be created and configured in each widget.";"Configure the settings for the
+various tabbed widgets. These widgets show the maximum liked items for their respective content types, over their selected durations. Below, you can select the widgets having liked items for which you
+want to configure the settings and create and manage tabs for them. Maximum of 3 tabs can be created and configured in each widget."
+"Widget Type";"Widget Type"
+"Items Layout";"Items Layout"
+"Select an items view layout for the items in this widget.";"Select an items view layout for the items in this widget."
+"List view.";"List view."
+"Thumbnail view.";"Thumbnail view."
+"Tab 1 settings:";"Tab 1 settings:"
+"Tab Visibility";"Tab Visibility"
+"Do you want to show this tab in this widget ?";"Do you want to show this tab in this widget ?"
+"Tab Title";"Tab Title"
+"Please enter the title for this tab. The title must be entered if this tab is to be made visible.";"Please enter the title for this tab. The title must be entered if this tab is to be made
+visible."
+"This Week";"This Week"
+"Likes Duration";"Likes Duration"
+"Please select the duration over which the most liked items are to be shown in this tab.";"Please select the duration over which the most liked items are to be shown in this tab."
+"Number of Items";"Number of Items"
+"Please enter the maximum number of items that should be displayed in this tab.";"Please enter the maximum number of items that should be displayed in this tab."
+"Today";"Today"
+"Week";"Week"
+"1 Week";"1 Week"
+"2 Week";"2 Week"
+"3 Week";"3 Week"
+"1 Month";"1 Month"
+"2 Month";"2 Month"
+"3 Month";"3 Month"
+"6 Month";"6 Month"
+"1 Year";"1 Year"
+"2 Year";"2 Year"
+"3 Year";"3 Year"
+"Overall";"Overall"
+"Number of Items";"Number of Items"
+"Please enter the maximum number of items that should be displayed in this tab.";"Please enter the maximum number of items that should be displayed in this tab."
+"Tab 2 settings:";"Tab 2 settings:"
+"Tab 3 settings:";"Tab 3 settings:"
+"This Month";"This Month"
+"Message all";"Message all"
+"Mixed Content Widgets";"Mixed Content Widgets"
+"Configure the settings for the mixed content widgets. These widgets show liked items of various content types. The content types to be shown in these widgets can be selected below.";"Configure the
+settings for the mixed content widgets. These widgets show liked items of various content types. The content types to be shown in these widgets can be selected below."
+
+
+
+"Other Widgets";"Other Widgets"
+
+
+
+#Navigation Item
+"Like Items";"Like Items"
+"My Friends' Likes";"My Friends' Likes"
+"My Content";"My Content"
+"Who Like Me";"Who Like Me"
+"My Likes";"My Likes"
+"Like Settings";"Like Settings"
+"Here, you can customize the Like button on your site.";"Here, you can customize the Like button on your site."
+"Mutual Likes";"Mutual Likes"
+"All Likes";"All Likes"
+"Your Likes";"Your Likes"
+"THERE IS NO ENTRY IN MOST LIKES";"THERE IS NO ENTRY IN MOST LIKES"
+"See all";"See all"
+"There is no likes for this.";"There is no likes for this."
+"Send Message";"Send Message"
+"Remove Friend";"Remove Friend"
+"Suggest to Friends";"Suggest to Friends"
+"My Like Settings";"My Like Settings"
+"Enable or Disable your profile Like Button.";"Enable or Disable your profile Like Button."
+"Yes, show Like button on my profile.";"Yes, show Like button on my profile."
+"No, hide Like button on my profile.";"No, hide Like button on my profile."
+"Save";"Save"
+"No members liked you till now.";"No members liked you till now."
+"Like button hover background color";"Like button hover background color"
+"Like button text background hover color";"Like button text background hover color"
+"Yes.";"Yes."
+"No.";"No."
+"Friend Likes";"Friend Likes"
+"Search Members";"Search Members"
+"Select the color of Like button text hover background. (Click on the rainbow below to choose your color.)";"Select the color of Like button text hover background. (Click on the rainbow below to
+choose your color.)"
+
+
+
+"All";"All"
+"Friends";"Friends"
+"Message All Who Like";"Message All Who Like"
+"Message All";"Message All"
+"My Friends\' Likes";"My Friends\' Likes"
+"Like Thumbs-up Image";"Like Thumbs-up Image"
+"Upload an image to customize the Like Button. (The dimensions of the image should be 13x13 px. The currently associated image is shown below this field.)";"Upload an image to customize the Like
+Button. (The dimensions of the image should be 13x13 px. The currently associated image is shown below this field.)"
+"Unlike Thumbs-down Image";"Unlike Thumbs-down Image"
+"Upload an image to customize the Un-like Button. (The dimensions of the image should be 13x13 px. The currently associated image is shown below this field.)";"Upload an image to customize the
+Un-like Button. (The dimensions of the image should be 13x13 px. The currently associated image is shown below this field.)"
+"Like Button Background";"Like Button Background"
+"Like Button Background";"Like Button Background"
+"Like Button Hover Background";"Like Button Hover Background"
+"Select the on-hover background color of the Like button. (Click on the rainbow below to choose your color.)";"Select the on-hover background color of the Like button. (Click on the rainbow below
+to choose your color.)"
+"Like Button Hover Text Color";"Like Button Hover Text Color"
+"Select the text color of the Like button. (Click on the rainbow below to choose your color.)";"Select the text color of the Like button. (Click on the rainbow below to choose your color.)"
+"Like Button Hover Text Color";"Like Button Hover Text Color"
+"Select the on-hover text color of the Like button. (Click on the rainbow below to choose your color.)";"Select the on-hover text color of the Like button. (Click on the rainbow below to choose
+your color.)"
+"No items could be found.";"No items could be found."
+"Do you want your profile to be liked by site members ?";"Do you want your profile to be liked by site members ?"
+"License Key";"License Key"
+"Please enter your license key that was provided to you when you purchased this plugin. If you do not know your license key, please contact the Support Team of SocialEngineAddOns from the Support
+section of your Account Area.";"Please enter your license key that was provided to you when you purchased this plugin. If you do not know your license key, please contact the Support Team of
+SocialEngineAddOns from the Support section of your Account Area."
+"Like Button View";"Like Button View"
+"FAQ";"FAQ"
+"The CSS of this plugin is not coming on my site. What should I do ?";"The CSS of this plugin is not coming on my site. What should I do ?"
+"Please enable the 'Development Mode' system mode for your site from the Admin homepage and then check the page which was not coming fine. It should now seem fine. Now you can again change the system
+mode to 'Production Mode'.";"Please enable the 'Development Mode' system mode for your site from the Admin homepage and then check the page which was not coming fine. It should now seem fine. Now
+you can again change the system mode to 'Production Mode'."
+"%s like";"%s like";"%s likes"
+"%s Friend Likes This";"%s Friend Likes This";"%s Friends Likes This"
+"%s Person Likes This";"%s Person Likes This";"%s People Like This"
+"%s like in common";"%s like in common";"%s likes in common"
+"Unlike Button Setting";"Unlike Button Setting"
+"Do you want Unlike Buttons to be shown in the various widgets? (Users will also be able to Unlike items from their main pages.)";"Do you want Unlike Buttons to be shown in the various widgets?
+(Users will also be able to Unlike items from their main pages.)"
+"Title Truncation Limit";"Title Truncation Limit"
+"What maximum limit should be applied to the number of characters in the titles of items in the widgets? (Enter a number between 1 and 999. Titles having more characters than this limit will be
+truncated. Complete titles will be shown on mouseover.)";"What maximum limit should be applied to the number of characters in the titles of items in the widgets? (Enter a number between 1 and 999.
+Titles having more characters than this limit will be truncated. Complete titles will be shown on mouseover.)"
+
+
+
+"People Who Like This Member";"People Who Like This Member"
+"People Who Like This Group";"People Who Like This Group"
+"People Who Like This Group Photo";"People Who Like This Group Photo"
+"People Who Like This Video";"People Who Like This Video"
+"People Who Like This Blog";"People Who Like This Blog"
+"People Who Like This Classified";"People Who Like This Classified"
+"People Who Like This Album";"People Who Like This Album"
+"People Who Like This Album Photo";"People Who Like This Album Photo"
+"People Who Like This Music";"People Who Like This Music"
+"People Who Like This Forum Topic";"People Who Like This Forum Topic"
+"People Who Like This Event";"People Who Like This Event"
+"People Who Like This Event Photo";"People Who Like This Event Photo"
+"People Who Like This Poll";"People Who Like This Poll"
+"People Who Like This Page";"People Who Like This Page"
+
+
+"Friends' Who Like This Page Album Photo";"Friends' Who Like This Page Album Photo"
+"Friends' Who Like This Page Music";"Friends' Who Like This Page Music"
+"Friends' Who Like This Member";"Friends' Who Like This Member"
+"Friends' Who Like This Group";"Friends' Who Like This Group"
+"Friends' Who Like This Group Photo";"Friends' Who Like This Group Photo"
+"Friends' Who Like This Video";"Friends' Who Like This Video"
+"Friends' Who Like This Blog";"Friends' Who Like This Blog"
+"Friends' Who Like This Classified";"Friends' Who Like This Classified"
+"Friends' Who Like This Album";"Friends' Who Like This Album"
+"Friends' Who Like This Album Photo";"Friends' Who Like This Album Photo"
+"Friends' Who Like This Music";"Friends' Who Like This Music"
+"Friends' Who Like This Forum Topic";"Friends' Who Like This Forum Topic"
+"Friends' Who Like This Event";"Friends' Who Like This Event"
+"Friends' Who Like This Event Photo";"Friends' Who Like This Event Photo"
+"Friends' Who Like This Poll";"Friends' Who Like This Poll"
+"Friends' Who Like This Page";"Friends' Who Like This Page"
+"Friends' Who Like This Listing";"Friends' Who Like This Listing"
+
+"No results were found.";"No results were found."
+"People Who Like This %s";"People Who Like This %s"
+"Friends Who Like This %s";"Friends Who Like This %s"
+"Last liked by %s";"Last liked by %s"
+"Q On my site's Member Profile/Group/Event page, the like button is not coming in the correct position, what should I do ?";"Q On my site's Member Profile/Group/Event page, the like button is not
+coming in the correct position, what should I do ?"
+"On these pages, the Like Button is a widget. Please go to Admin Page > Layout > Layout Editor, and select the corresponding page. You may change the widget position over here.";"On these pages,
+the Like Button is a widget. Please go to Admin Page > Layout > Layout Editor, and select the corresponding page. You may change the widget position over here."
+"Recent";"Recent"
+"Random";"Random"
+"No entry could be found.";"No entry could be found."
+"Like";"Like"
+"Unlike";"Unlike"
+"%ss";"%ss"
+"Who Likes Me";"Who Likes Me"
+"My Friends' Likes";"My Friends' Likes"
+"View Album Photos";"View Album Photos"
+"View Group";"View Group"
+
+
+
+"Members";"Members"
+"Blogs";"Blogs"
+"Groups";"Groups"
+"Group Photos ";"Group Photos"
+"Forum_topics";"Forum Topics"
+"Videos";"Videos"
+"Polls";"Polls"
+"classifieds";"classifieds"
+"Album Photos";"Album Photos"
+"Documents";"Documents"
+"Events";"Events"
+"View Event";"View Event"
+"View Event Photo";"View Event Photo"
+"View Group Photo";"View Group Photo"
+"Event Photos ";"Event Photos"
+"Most Popular ";"Most Popular"
+"Music ";"Music"
+"View Classified";"View Classified"
+"View Album";"View Album"
+"View Video";"View Video"
+"View Blog";"View Blog"
+"Listen to Music";"Listen to Music"
+"Vote on Poll";"Vote on Poll"
+"View Forum Topic";"View Forum Topic"
+"View Document";"View Document"
+"Join Group";"Join Group"
+"Page Album";"Page Album"
+"Page Video";"Page Video"
+"Page Document";"Page Document"
+"Page Poll";"Page Poll"
+"Page Note";"Page Note"
+"Page Review";"Page Review"
+"Page Event";"Page Event"
+"Page Albums";"Page Albums"
+"Page Videos";"Page Videos"
+"Page Documents";"Page Documents"
+"Page Polls";"Page Polls"
+"Page Notes";"Page Notes"
+"Page Reviews";"Page Reviews"
+"Page Events";"Page Events"
+"Business Album";"Business Album"
+"Business Video";"Business Video"
+"Business Document";"Business Document"
+"Business Poll";"Business Poll"
+"Business Note";"Business Note"
+"Business Review";"Business Review"
+"Business Event";"Business Event"
+"Business Albums";"Business Albums"
+"Business Videos";"Business Videos"
+"Business Documents";"Business Documents"
+"Business Polls";"Business Polls"
+"Business Notes";"Business Notes"
+"Business Reviews";"Business Reviews"
+"Business Events";"Business Events"
+
+"Group Album";"Group Album"
+"Group Video";"Group Video"
+"Group Document";"Group Document"
+"Group Poll";"Group Poll"
+"Group Note";"Group Note"
+"Group Review";"Group Review"
+"Group Event";"Group Event"
+"Group Albums";"Group Albums"
+"Group Videos";"Group Videos"
+"Group Documents";"Group Documents"
+"Group Polls";"Group Polls"
+"Group Notes";"Group Notes"
+"Group Reviews";"Group Reviews"
+"Group Events";"Group Events"
+
+
+"Do you want Videos to be part of the items shown in mixed content widgets ?";"Do you want Videos to be part of the items shown in mixed content widgets ?"
+"Do you want Music to be part of the items shown in mixed content widgets ?";"Do you want Music to be part of the items shown in mixed content widgets ?"
+"Do you want Forum Topics to be part of the items shown in mixed content widgets ?";"Do you want Forum Topics to be part of the items shown in mixed content widgets ?"
+"Do you want Blogs to be part of the items shown in mixed content widgets ?";"Do you want Blogs to be part of the items shown in mixed content widgets ?"
+"Do you want Classifieds to be part of the items shown in mixed content widgets ?";"Do you want Classifieds to be part of the items shown in mixed content widgets ?"
+"Do you want Polls to be part of the items shown in mixed content widgets ?";"Do you want Polls to be part of the items shown in mixed content widgets ?"
+"Do you want Albums to be part of the items shown in mixed content widgets ?";"Do you want Albums to be part of the items shown in mixed content widgets ?"
+"Do you want Album Photos to be part of the items shown in mixed content widgets ?";"Do you want Album Photos to be part of the items shown in mixed content widgets ?"
+"Do you want Member Profiles to be part of the items shown in mixed content widgets ?";"Do you want Member Profiles to be part of the items shown in mixed content widgets ?"
+"Do you want Groups to be part of the items shown in mixed content widgets ?";"Do you want Groups to be part of the items shown in mixed content widgets ?"
+"Do you want Group Photos to be part of the items shown in mixed content widgets ?";"Do you want Group Photos to be part of the items shown in mixed content widgets ?"
+"Do you want the Like Settings to be available to users ? (Using this setting, members can enable / disable their profiles from being liked.)";"Do you want the Like Settings to be available to
+users ? (Using this setting, members can enable / disable their profiles from being liked.)"
+"Do you want Events to be part of the items shown in mixed content widgets ?";"Do you want Events to be part of the items shown in mixed content widgets ?"
+"Do you want Event Photos to be part of the items shown in mixed content widgets ?";"Do you want Event Photos to be part of the items shown in mixed content widgets ?"
+"Do you want Pages to be part of the items shown in mixed content widgets ?";"Do you want Pages to be part of the items shown in mixed content widgets ?"
+"Do you want recipe to be part of the items shown in mixed content widgets ?";"Do you want recipe to be part of the items shown in mixed content widgets ?"
+"Pages";"Pages"
+
+
+"Do you want Pages to be part of the items shown in mixed content widgets ?";"Do you want Pages to be part of the items shown in mixed content widgets ?"
+"Do you want Page Notes to be part of the items shown in mixed content widgets ?";"Do you want Page Notes to be part of the items shown in mixed content widgets ?"
+"Do you want Page Videos to be part of the items shown in mixed content widgets ?";"Do you want Page Videos to be part of the items shown in mixed content widgets ?"
+"Do you want Page Polls to be part of the items shown in mixed content widgets ?";"Do you want Page Polls to be part of the items shown in mixed content widgets ?"
+"Do you want Page Reviews to be part of the items shown in mixed content widgets ?";"Do you want Page Reviews to be part of the items shown in mixed content widgets ?"
+"Do you want Page Documents to be part of the items shown in mixed content widgets ?";"Do you want Page Documents to be part of the items shown in mixed content widgets ?"
+"Do you want Page Events to be part of the items shown in mixed content widgets ?";"Do you want Page Events to be part of the items shown in mixed content widgets ?"
+"Do you want Page Albums to be part of the items shown in mixed content widgets ?";"Do you want Page Albums to be part of the items shown in mixed content widgets ?"
+"Do you want Page Music to be part of the items shown in mixed content widgets ?";"Do you want Page Music to be part of the items shown in mixed content widgets ?"
+"Do you want Page Album Photos to be part of the items shown in mixed content widgets ?";"Do you want Page Album Photos to be part of the items shown in mixed content widgets ?"
+"Do you want Page Note Photos to be part of the items shown in mixed content widgets ?";"Do you want Page Note Photos to be part of the items shown in mixed content widgets ?"
+
+
+"Do you want Business Note Photos to be part of the items shown in mixed content widgets ?";"Do you want Business Note Photos to be part of the items shown in mixed content widgets ?"
+"Do you want Businesses to be part of the items shown in mixed content widgets ?";"Do you want Businesses to be part of the items shown in mixed content widgets ?"
+"Do you want Business Notes to be part of the items shown in mixed content widgets ?";"Do you want Business Notes to be part of the items shown in mixed content widgets ?"
+"Do you want Business Videos to be part of the items shown in mixed content widgets ?";"Do you want Business Videos to be part of the items shown in mixed content widgets ?"
+"Do you want Business Polls to be part of the items shown in mixed content widgets ?";"Do you want Business Polls to be part of the items shown in mixed content widgets ?"
+"Do you want Business Reviews to be part of the items shown in mixed content widgets ?";"Do you want Business Reviews to be part of the items shown in mixed content widgets ?"
+"Do you want Business Documents to be part of the items shown in mixed content widgets ?";"Do you want Business Documents to be part of the items shown in mixed content widgets ?"
+"Do you want Business Events to be part of the items shown in mixed content widgets ?";"Do you want Business Events to be part of the items shown in mixed content widgets ?"
+"Do you want Business Albums to be part of the items shown in mixed content widgets ?";"Do you want Business Albums to be part of the items shown in mixed content widgets ?"
+"Do you want Business Music to be part of the items shown in mixed content widgets ?";"Do you want Business Music to be part of the items shown in mixed content widgets ?"
+"Do you want Business Album Photos to be part of the items shown in mixed content widgets ?";"Do you want Business Album Photos to be part of the items shown in mixed content widgets ?"
+
+
+
+"Most Liked Blogs";"Most Liked Blogs"
+"Most Liked Classifieds";"Most Liked Classifieds"
+"Most Liked Videos";"Most Liked Videos"
+"Most Liked Forums";"Most Liked Forums"
+"Most Liked Groups";"Most Liked Groups"
+"Most Liked Group Photos";"Most Liked Group Photos"
+"Most Liked Events";"Most Liked Events"
+"Most Liked Event Photos";"Most Liked Event Photos"
+"Most Liked Albums";"Most Liked Albums"
+"Most Liked Album Photos";"Most Liked Album Photos"
+"Most Liked Polls";"Most Liked Polls"
+"Most Liked Music";"Most Liked Music"
+"Most Liked Members";"Most Liked Members"
+"Most Liked Documents";""Most Liked Documents
+"Most Liked Recipe";"Most Liked Recipe"
+"Most Liked Listings";"Most Liked Listings"
+"Most Liked Page Albums";"Most Liked Page Albums"
+"Most Liked Page Videos";"Most Liked Page Videos"
+"Most Liked Page Notes";"Most Liked Page Notes"
+"Most Liked Page Documents";"Most Liked Page Documents"
+"Most Liked Page Polls";"Most Liked Page Polls"
+"Most Liked Page Reviews";"Most Liked Page Reviews"
+"Most Liked Page Events";"Most Liked Page Events"
+"Most Liked Page";"Most Liked Page"
+"Most Liked Pages";"Most Liked Pages"
+"Most Liked Page Music";"Most Liked Page Music"
+"Most Liked Page Album Photos";"Most Liked Page Album Photos"
+"Most Liked Business Albums";"Most Liked Business Albums"
+"Most Liked Business Videos";"Most Liked Business Videos"
+"Most Liked Business Notes";"Most Liked Business Notes"
+"Most Liked Business Documents";"Most Liked Business Documents"
+"Most Liked Business Polls";"Most Liked Business Polls"
+"Most Liked Business Reviews";"Most Liked Business Reviews"
+"Most Liked Business Events";"Most Liked Business Events"
+"Most Liked Business";"Most Liked Business"
+"Most Liked Businesss";"Most Liked Businesss"
+"Most Liked Business Music";"Most Liked Business Music"
+"Most Liked Business Album Photos";"Most Liked Business Album Photos"
+
+"Most Liked Group Albums";"Most Liked Group Albums"
+"Most Liked Group Videos";"Most Liked Group Videos"
+"Most Liked Group Notes";"Most Liked Group Notes"
+"Most Liked Group Documents";"Most Liked Group Documents"
+"Most Liked Group Polls";"Most Liked Group Polls"
+"Most Liked Group Reviews";"Most Liked Group Reviews"
+"Most Liked Group Events";"Most Liked Group Events"
+"Most Liked Group";"Most Liked Group"
+"Most Liked Groups";"Most Liked Groups"
+"Most Liked Group Music";"Most Liked Group Music"
+"Most Liked Group Album Photos";"Most Liked Group Album Photos"
+
+
+"Configure Most Liked Members widget";"Configure Most Liked Members widget"
+"Configure Most Liked Events widget";"Configure Most Liked Events widget"
+"Configure Most Liked Albums widget";"Configure Most Liked Albums widget"
+"Configure Most Liked Blogs widget";"Configure Most Liked Blogs widget"
+"Configure Most Liked Groups widget";"Configure Most Liked Groups widget"
+"Configure Most Liked Forum Topics widget";"Configure Most Liked Forum Topics widget"
+"Configure Most Liked Polls widget";"Configure Most Liked Polls widget"
+"Configure Most Liked Classifieds widget";"Configure Most Liked Classifieds widget"
+"Configure Most Liked Event Photos widget";"Configure Most Liked Event Photos widget"
+"Configure Most Liked Album Photos widget";"Configure Most Liked Album Photos widget"
+"Configure Most Liked Group Photos widget";"Configure Most Liked Group Photos widget"
+"Configure Most Liked Mixed widget";"Configure Most Liked Mixed widget"
+"Configure Most Liked Music widget";"Configure Most Liked Music widget"
+"Configure Most Liked Videos widget";"Configure Most Liked Videos widget"
+"Configure Most Liked Recipe widget";"Configure Most Liked Recipe widget"
+"Configure Most Liked Page Albums widget";"Configure Most Liked Page Albums widget"
+"Configure Most Liked Page Video widget";"Configure Most Liked Page Video widget"
+"Configure Most Liked Page Documents widget";"Configure Most Liked Page Documents widget"
+"Configure Most Liked Page Polls widget";"Configure Most Liked Page Polls widget"
+"Configure Most Liked Page Note widget";"Configure Most Liked Page Note widget"
+"Configure Most Liked Page Review widget";"Configure Most Liked Page Review widget"
+"Configure Most Liked Page Events widget";"Configure Most Liked Page Events widget"
+"Configure Most Liked Page Music widget";"Configure Most Liked Page Music widget"
+"Configure Most Liked Page Album Photos widget";"Configure Most Liked Page Album Photos widget"
+"Configure Most Liked Pages widget";"Configure Most Liked Pages widget"
+"Configure Most Liked Page Note Photos widget";"Configure Most Liked Page Note Photos widget"
+"Configure Most Liked Business Albums widget";"Configure Most Liked Business Albums widget"
+"Configure Most Liked Business Video widget";"Configure Most Liked Business Video widget"
+"Configure Most Liked Business Documents widget";"Configure Most Liked Business Documents widget"
+"Configure Most Liked Business Polls widget";"Configure Most Liked Business Polls widget"
+"Configure Most Liked Business Note widget";"Configure Most Liked Business Note widget"
+"Configure Most Liked Business Review widget";"Configure Most Liked Business Review widget"
+"Configure Most Liked Business Events widget";"Configure Most Liked Business Events widget"
+"Configure Most Liked Business Music widget";"Configure Most Liked Business Music widget"
+"Configure Most Liked Business Album Photos widget";"Configure Most Liked Business Album Photos widget"
+"Configure Most Liked Businesses widget";"Configure Most Liked Businesses widget"
+"Configure Most Liked Business Note Photos widget";"Configure Most Liked Business Note Photos widget"
+
+"Configure Most Liked Group Albums widget";"Configure Most Liked Group Albums widget"
+"Configure Most Liked Group Video widget";"Configure Most Liked Group Video widget"
+"Configure Most Liked Group Documents widget";"Configure Most Liked Group Documents widget"
+"Configure Most Liked Group Polls widget";"Configure Most Liked Group Polls widget"
+"Configure Most Liked Group Note widget";"Configure Most Liked Group Note widget"
+"Configure Most Liked Group Review widget";"Configure Most Liked Group Review widget"
+"Configure Most Liked Group Events widget";"Configure Most Liked Group Events widget"
+"Configure Most Liked Group Music widget";"Configure Most Liked Group Music widget"
+"Configure Most Liked Group Album Photos widget";"Configure Most Liked Group Album Photos widget"
+"Configure Most Liked Groupes widget";"Configure Most Liked Groupes widget"
+"Configure Most Liked Group Note Photos widget";"Configure Most Liked Group Note Photos widget"
+
+
+"View Event Photos";"View Event Photos"
+"View Group Photos";"View Group Photos"
+"View List";"View List"
+"View Recipe";"View Recipe"
+"Join Event";"Join Event"
+"Next";"Next"
+"Previous";"Previous"
+"View Poll";"View Poll"
+"View Page Album";"View Page Album"
+"View Page Event";"View Page Event"
+"View Page Video";"View Page Video"
+"View Page Poll";"View Page Poll"
+"View Page Review";"View Page Review"
+"View Page Note";"View Page Note"
+"View Page";"View Page"
+"View Page Album Photos";"View Page Album Photos"
+"View Page Music";"View Page Music"
+"View Page Document";"View Page Document"
+"View Business Album";"View Business Album"
+"View Business Event";"View Business Event"
+"View Business Video";"View Business Video"
+"View Business Poll";"View Business Poll"
+"View Business Review";"View Business Review"
+"View Business Note";"View Business Note"
+"View Business";"View Business"
+"View Business Album Photos";"View Business Album Photos"
+"View Business Music";"View Business Music"
+"View Business Document";"View Business Document"
+
+"View Group Album";"View Group Album"
+"View Group Event";"View Group Event"
+"View Group Video";"View Group Video"
+"View Group Poll";"View Group Poll"
+"View Group Review";"View Group Review"
+"View Group Note";"View Group Note"
+"View Group";"View Group"
+"View Group Album Photos";"View Group Album Photos"
+"View Group Music";"View Group Music"
+"View Group Document";"View Group Document"
+
+"-- Select --";"-- Select --"
+"Member";"Member"
+"Classifieds";"Classifieds"
+"Albums";"Albums"
+"Music";"Music"
+"Forum Topics";"Forum Topics"
+"Listings";"Listings"
+"Group Photos";"Group Photos"
+"Event Photos";"Event Photos"
+"Mixed";"Mixed"
+"Member Profiles";"Member Profiles"
+"Recipe";"Recipe"
+"Recipes";"Recipes"
+"Page Music";"Page Music"
+"Page Photos";"Page Photos"
+"Page Album Photos";"Page Album Photos"
+
+"Businesses";"Businesses"
+"Business Music";"Business Music"
+"Business Photos";"Business Photos"
+"Business Album Photos";"Business Album Photos"
+"Business Note Photos";"Business Note Photos"
+"Forums";"Forums"
+
+"Groups";"Groups"
+"Group Music";"Group Music"
+"Group Photos";"Group Photos"
+"Group Album Photos";"Group Album Photos"
+"Group Note Photos";"Group Note Photos"
+
+"Like Button Text Color";"Like Button Text Color"
+"Reset to Default";"Reset to Default"
+"Select the background color of the Like button. (Click on the rainbow below to choose your color.)";"Select the background color of the Like button. (Click on the rainbow below to choose your
+color.)"
+"Q.The CSS of this plugin is not coming on my site. What should I do ?";"Q.The CSS of this plugin is not coming on my site. What should I do ?"
+"Please enable the 'Development Mode' system mode for your site from the Admin homepage and then check the page which was not coming fine. It should now seem fine. Now you can again change the system
+mode to 'Production Mode'.";"Please enable the 'Development Mode' system mode for your site from the Admin homepage and then check the page which was not coming fine. It should now seem fine. Now
+you can again change the system mode to 'Production Mode'."
+"On these pages, the Like Button is a widget. Please go to Admin Page > Layout > Layout Editor, and select the corresponding page. You may change the widget position over here.";"On these pages,
+the Like Button is a widget. Please go to Admin Page > Layout > Layout Editor, and select the corresponding page. You may change the widget position over here."
+" Like Button View";" Like Button View"
+
+
+
+
+#Form/Admin/Module.php
+"Manage Modules";"Manage Modules"
+"Manage Modules for Likes";"Manage Modules for Likes"
+"Add New Module for Likes";"Add New Module for Likes"
+"Use the form below to enable liking of content for a module of your site. Start by selecting a content module, and then entering the various database table related field names. In case of doubts
+regarding any field name, please contact the developer of that content module.";"Use the form below to enable liking of content for a module of your site. Start by selecting a content module, and
+then entering the various database table related field names. In case of doubts regarding any field name, please contact the developer of that content module."
+"Content Module";"Content Module"
+"There are currently no new modules to be added to ‘Manage Module’ section.";"There are currently no new modules to be added to ‘Manage Module’ section."
+"For this module, there is  no item defined in the manifest file.";"For this module, there is  no item defined in the manifest file."
+"This is the value of 'items' key in the manifest file of this plugin. To view this value for a desired module, go to the directory of this module, and open the file 'settings/manifest.php'. In this
+file, search for 'items', and view its value. [Ex in case of blog module: Open file 'application/modules/Blog/settings/manifest.php', and go to around line 62. You will see the 'items' key array with
+value 'blog'. Thus, the Database Table Item for blog module is: 'blog']";"This is the value of 'items' key in the manifest file of this plugin. To view this value for a desired module, go to the
+directory of this module, and open the file 'settings/manifest.php'. In this file, search for 'items', and view its value. [Ex in case of blog module: Open file
+'application/modules/Blog/settings/manifest.php', and go to around line 62. You will see the 'items' key array with value 'blog'. Thus, the Database Table Item for blog module is: 'blog']"
+"Please enter the Plural Title for content from this module (Ex: Blogs, Pages, Recipes, Albums, etc.). This text will come in places like the left column of “My Friends’ Likes” page.";"Please enter
+the Plural Title for content from this module (Ex: Blogs, Pages, Recipes, Albums, etc.). This text will come in places like the left column of “My Friends’ Likes” page."
+"Please enter the Singular Title for content from this module (Ex: Blog, Page, Recipe, Album, etc.). This text will come in places like the left column of “My Friends’ Likes” page.";"Please enter
+the Singular Title for content from this module (Ex: Blog, Page, Recipe, Album, etc.). This text will come in places like the left column of “My Friends’ Likes” page."
+"cancel";"cancel"
+" or ";" or "
+
+
+#Form/Admin/Moduleedit.php
+"Edit Module for Likes";"Edit Module for Likes"
+"Edit this module over here.";"Edit this module over here."
+"Enable Module for Likes";"Enable Module for Likes"
+"Make content from this module available in the various widgets and pages of this plugin (like on Liked Items, Friends' Likes, Most Liked Items widget, etc).";"Make content from this module
+available in the various widgets and pages of this plugin (like on Liked Items, Friends' Likes, Most Liked Items widget, etc)."
+"Database Table Item";"Database Table Item"
+
+
+#views/scripts/admin-manage
+"Likes Plugin & Widgets";"Likes Plugin & Widgets"
+"Back to Manage Modules for Like";"Back to Manage Modules for Like"
+"Here, you can manage modules which are using SocialEngine's in-built Likes system to enable users to Like their content. From this page, you can choose whether content from such a module should be
+available in the various widgets and pages of this plugin (like on Liked Items, Friends' Likes, Most Liked Items widget, etc). Here, you can also add a new module to enable content from it to be
+displayed on such pages and widgets. Such a module should be using SocialEngine's in-built Likes system. Thus, this interface enables you to extend this plugin to ANY CONTENT MODULE of your site that
+extends SE's Likes system. For more tips on this section, visit the FAQ page.";"Here, you can manage modules which are using SocialEngine's in-built Likes system to enable users to Like their
+content. From this page, you can choose whether content from such a module should be available in the various widgets and pages of this plugin (like on Liked Items, Friends' Likes, Most Liked Items
+widget, etc). Here, you can also add a new module to enable content from it to be displayed on such pages and widgets. Such a module should be using SocialEngine's in-built Likes system. Thus, this
+interface enables you to extend this plugin to ANY CONTENT MODULE of your site that extends SE's Likes system. For more tips on this section, visit the FAQ page."
+"ID";"ID"
+"Module Name";"Module Name"
+"Plural Title";"Plural Title"
+"Singular Title";"Singular Title"
+"Resource Type";"Resource Type"
+"Enabled";"Enabled"
+"Options";"Options"
+"Enable Module for Likes";"Enable Module for Likes"
+"Disable Module for Likes";"Disable Module for Likes"
+"edit";"edit"
+"delete";"delete"
+
+
+#settings/content.php
+"User Likes";"User Likes"
+"Displays the content and profiles liked by a member on his profile. This widget should be placed on Member Profile page. Settings for this can be done in the Other Widgets section";"Displays the
+content and profiles liked by a member on his profile. This widget should be placed on Member Profile page. Settings for this can be done in the Other Widgets section"
+"Most Liked Items";"Most Liked Items"
+"Displays the Most Liked content and profiles. Tabs can be configured in this widget. Settings for this can be done in the Tabbed Widgets and Mixed Content Widgets sections.";"Displays the Most
+Liked content and profiles. Tabs can be configured in this widget. Settings for this can be done in the Tabbed Widgets and Mixed Content Widgets sections."
+"Liked Items";"Liked Items"
+"Displays the Recent, Most Popular and Random liked content and profiles. Settings for this can be done in the Global Settings and Mixed Content Widgets sections.";"Displays the Recent, Most
+Popular and Random liked content and profiles. Settings for this can be done in the Global Settings and Mixed Content Widgets sections."
+"Displays the content and profiles liked by a member on his profile. This widget should be placed on Member Profile page. Settings for this can be done in the Other Widgets section.";"Displays the
+content and profiles liked by a member on his profile. This widget should be placed on Member Profile page. Settings for this can be done in the Other Widgets section."
+"Likes";"Likes"
+"Like";"Like"
+"Like Button";"Like Button"
+"Displays the Like button to like the content / member. This widget should be placed on Module Profile page above the Tabbed Block.";"Displays the Like button to like the content / member. This
+widget should be placed on Module Profile page above the Tabbed Block."
+"Likes (Everyone)";"Likes (Everyone)"
+"Displays all the people who have liked the content. This widget should be placed on Module Profile page in the left column.";"Displays all the people who have liked the content. This widget should
+be placed on Module Profile page in the left column."
+"Likes (Friends)";"Likes (Friends)"
+"Displays the friends who have liked the content. This widget should be placed on Module Profile page in the left column.";"Displays the friends who have liked the content. This widget should be
+placed on Module Profile page in the left column."
+"Most Liked items type";"Most Liked items type"
+"Displays the Most Liked Contents. Settings for this can be done in the Tabbed Widgets section of Likes Plugin & Widgets.";"Displays the Most Liked Contents. Settings for this can be done in the
+Tabbed Widgets section of Likes Plugin & Widgets."
+"Likes Navigation Tabs";"Likes Navigation Tabs"
+"Contains the navigation tabs like : Liked Items, My Likes, My Friends’ Likes, etc. This navigation widget should be placed in the Browse Liked Items page.";"Contains the navigation tabs like :
+Liked Items, My Likes, My Friends’ Likes, etc. This navigation widget should be placed in the Browse Liked Items page."
+"Select the content";"Select the content"
+"Title";"Title"
+"Delete Content Module ?";"Delete Content Module ?"
+"Delete";"Delete"
+
+"Use the form below to enable content from a module of your site to be displayed in various Likes widgets and pages. Start by selecting a content module, and then entering the various database table
+related field names. In case of doubts regarding any field name, please contact the developer of that content module.";"Use the form below to enable content from a module of your site to be
+displayed
+in various Likes widgets and pages. Start by selecting a content module, and then entering the various database table related field names. In case of doubts regarding any field name, please contact
+the developer of that content module."
+"Please enter the Singular Title for content from this module (Ex: Blog, Page, Recipe, Album, etc.). This text will come in places like the popup to see likes on a content, etc.";"Please enter the
+Singular Title for content from this module (Ex: Blog, Page, Recipe, Album, etc.). This text will come in places like the popup to see likes on a content, etc."
+"Displays the Most Liked Content for the content type that you select for this widget. Settings for this can be done in the Tabbed Widgets section of Likes Plugin & Widgets. The content types
+available are the ones enabled from the ""Manage Modules"" section of Likes Plugin & Widgets. You can place this widget multiple times on a page with different content type chosen for each
+placement.";"Displays the Most Liked Content for the content type that you select for this widget. Settings for this can be done in the Tabbed Widgets section of Likes Plugin & Widgets. The content
+types available are the ones enabled from the ""Manage Modules"" section of Likes Plugin & Widgets. You can place this widget multiple times on a page with different content type chosen for each
+placement."
+"Most Liked Items (selected content)";"Most Liked Items (selected content)"
+"Displays the Like Button to Like the content / member. This is a generalized widget for content / member profiles. This widget should be placed on a Module Profile page, preferably above Tabbed Block
+if present.";"Displays the Like Button to Like the content / member. This is a generalized widget for content / member profiles. This widget should be placed on a Module Profile page, preferably
+above
+Tabbed Block if present."
+"Displays all the people who have liked a content item. This is a generalized widget for content / member profiles. This widget should be placed on a Module Profile page in the left
+column.";"Displays
+all the people who have liked a content item. This is a generalized widget for content / member profiles. This widget should be placed on a Module Profile page in the left column."
+"Displays the friends who have liked a content item. This is a generalized widget for content / member profiles. This widget should be placed on a Module Profile page in the left column.";"Displays
+the friends who have liked a content item. This is a generalized widget for content / member profiles. This widget should be placed on a Module Profile page in the left column."
+"Use the form below to configure content from a module of your site to be displayed in various Likes widgets and pages. For the chosen content module, enter the various database table related field
+names. In case of doubts regarding any field name, please contact the developer of that content module.";"Use the form below to configure content from a module of your site to be displayed
+in various Likes widgets and pages. For the chosen content module, enter the various database table related field names. In case of doubts regarding any field name, please contact the developer of
+that content module."
+"Configure the settings for the mixed content widgets. These widgets show liked items of various content types as selected below. The content types available below are according to the ones chosen by
+you from the "“Manage Modules”" section.";"Configure the settings for the mixed content widgets. These widgets show liked items of various content types as selected below. The content types
+available
+below are according to the ones chosen by you from the "“Manage Modules”" section."
+
+"Configure the settings for the various tabbed widgets. These widgets show the maximum liked items for their respective content types, over their selected durations. Below, you can select the widgets
+having liked items for which you want to configure the settings and create and manage tabs for them. Maximum of 3 tabs can be created and configured in each widget. The content types that you can
+choose below are the ones enabled in Manage Modules section.";"Configure the settings for the various tabbed widgets. These widgets show the maximum liked items for their respective content types,
+over their selected durations. Below, you can select the widgets having liked items for which you want to configure the settings and create and manage tabs for them. Maximum of 3 tabs can be created
+and configured in each widget. The content types that you can choose below are the ones enabled in Manage Modules section."
+
+"To make the task of managing widgets easy for you, we have now moved these settings to the Layout Editor. You can now configure settings for the widgets individually by clicking on the edit link in
+each widget.";"To make the task of managing widgets easy for you, we have now moved these settings to the Layout Editor. You can now configure settings for the widgets individually by clicking on
+the
+edit link in each widget."
+"I have a 3rd party content module installed on my website. How can I integrate it with this plugin such that Likes of its content are shown in the various widgets, user profiles, etc?";"I have a
+3rd
+party content module installed on my website. How can I integrate it with this plugin such that Likes of its content are shown in the various widgets, user profiles, etc?"
+"You can configure such an integration for any 3rd party content plugin that extends SocialEngine’s Likes system from the Manage Modules section of this plugin.";"You can configure such an
+integration
+for any 3rd party content plugin that extends SocialEngine’s Likes system from the Manage Modules section of this plugin."
+"I want to show the Most Likes Items of a content type in a widget. How can I do this?";"I want to show the Most Likes Items of a content type in a widget. How can I do this?"
+
+"_ACTIVITY_ACTIONTYPE_LIKE_POLL";"When I liked the poll"
+"_ACTIVITY_ACTIONTYPE_LIKE_USER";"When I liked the user"
+"_ACTIVITY_ACTIONTYPE_LIKE_RECIPE";"When I liked the recipe"
+"_ACTIVITY_ACTIONTYPE_LIKE_ALBUM";"When I liked the album"
+"_ACTIVITY_ACTIONTYPE_LIKE_ALBUM_PHOTO";"When I liked the album photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_BLOG";"When I liked the blog"
+"_ACTIVITY_ACTIONTYPE_LIKE_CLASSIFIED";"When I liked the classified listing"
+"_ACTIVITY_ACTIONTYPE_LIKE_DOCUMENT";"When I liked the document"
+"_ACTIVITY_ACTIONTYPE_LIKE_EVENT";"When I liked the event"
+"_ACTIVITY_ACTIONTYPE_LIKE_EVENT_PHOTO";"When I liked the event photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_GROUP";"When I liked the group"
+"_ACTIVITY_ACTIONTYPE_LIKE_GROUP_PHOTO";"When I liked the group photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_RECIPE_PHOTO";"When I liked the recipe photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_LIST_PHOTO";"When I liked the list photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_LIST_LISTING";"When I liked the listing"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGE_PAGE";"When I liked the page"
+"_ACTIVITY_ACTIONTYPE_LIKE_PLAYLIST";"When I liked the playlist"
+"_ACTIVITY_ACTIONTYPE_LIKE_MUSIC_PLAYLIST";"When I liked the playlist"
+"_ACTIVITY_ACTIONTYPE_LIKE_VIDEO";"When I liked the video"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGE_PHOTO";"When I liked the page photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGE_ALBUM";"When I liked the page album"
+"_ACTIVITY_ACTIONTYPE_LIKE_FORUM_TOPIC";"When I liked the forum topic"
+
+"ADMIN_ACTIVITY_TYPE_LIKE_POLL";"When someone like the poll."
+"ADMIN_ACTIVITY_TYPE_LIKE_USER";"When someone like the user."
+"ADMIN_ACTIVITY_TYPE_LIKE_RECIPE";"When someone like the recipe."
+"ADMIN_ACTIVITY_TYPE_LIKE_ALBUM";"When someone like the album."
+"ADMIN_ACTIVITY_TYPE_LIKE_ALBUM_PHOTO";"When someone like the album photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_BLOG";"When someone like the blog."
+"ADMIN_ACTIVITY_TYPE_LIKE_CLASSIFIED";"When someone like the classified listing."
+"ADMIN_ACTIVITY_TYPE_LIKE_DOCUMENT";"When someone like the document."
+"ADMIN_ACTIVITY_TYPE_LIKE_EVENT";"When someone like the event."
+"ADMIN_ACTIVITY_TYPE_LIKE_EVENT_PHOTO";"When someone like the event photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_GROUP";"When someone like the group."
+"ADMIN_ACTIVITY_TYPE_LIKE_LIST_PHOTO";"When someone like the list photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_RECIPE_PHOTO";"When someone like the recipe photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_GROUP_PHOTO";"When someone like the group photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_LIST_LISTING";"When someone like the listing."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGE_PAGE";"When someone like the page."
+"ADMIN_ACTIVITY_TYPE_LIKE_PLAYLIST";"When someone like the playlist."
+"ADMIN_ACTIVITY_TYPE_LIKE_VIDEO";"When someone like the video."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGE_PHOTO";"When someone like the page photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGE_ALBUM";"When someone like the page album."
+"ADMIN_ACTIVITY_TYPE_LIKE_FORUM_TOPIC";"When someone like the forum topic."
+
+"ADMIN_ACTIVITY_TYPE_LIKE_MUSIC_PLAYLIST";"When someone like the playlist."
+"ADMIN_ACTIVITY_TYPE_SITEEVENT_EVENT";"When someone like the event."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEEVENTDOCUMENT_DOCUMENT";"When someone like the event document."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEEVENT_PHOTO";"When someone like the event photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEEVENT_VIDEO";"When someone like the event video."
+
+
+
+
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESS_BUSINESS";"When someone like the businesses."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESS_PHOTO";"When someone like the business album photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESS_ALBUM";"When someone like the business album."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSPOLL_POLL";"When someone like the business poll."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSNOTE_NOTE";"When someone like the business note."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSNOTE_PHOTO";"When someone like the business note photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSDOCUMENT_DOCUMENT";"When someone like the business document."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSEVENT_EVENT";"When someone like the business event."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSMUSIC_PLAYLIST";"When someone like the business music."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSREVIEW_REVIEW";"When someone like the business review."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSVIDEO_VIDEO";"When someone like the business video."
+
+
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUP_GROUP";"When someone like the groups."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUP_PHOTO";"When someone like the group album photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUP_ALBUM";"When someone like the group album."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUPPOLL_POLL";"When someone like the group poll."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUPNOTE_NOTE";"When someone like the group note."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUPNOTE_PHOTO";"When someone like the group note photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUPDOCUMENT_DOCUMENT";"When someone like the group document."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUPEVENT_EVENT";"When someone like the group event."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUPMUSIC_PLAYLIST";"When someone like the group music."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUPREVIEW_REVIEW";"When someone like the group review."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEGROUPVIDEO_VIDEO";"When someone like the group video."
+
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESS_BUSINESS";"When I liked the businesses"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESS_PHOTO";"When I liked the business album photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESS_ALBUM";"When I liked the business album"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSPOLL_POLL";"When I liked the business poll"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSNOTE_NOTE";"When I liked the business note"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSNOTE_PHOTO";"When I liked the business note photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSDOCUMENT_DOCUMENT";"When I liked the business document"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSEVENT_EVENT";"When I liked the business event"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSMUSIC_PLAYLIST";"When I liked the business music"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSREVIEW_REVIEW";"When I liked the business review"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSVIDEO_VIDEO";"When I liked the business video"
+
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUP_GROUP";"When I liked the groups"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUP_PHOTO";"When I liked the group album photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUP_ALBUM";"When I liked the group album"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUPPOLL_POLL";"When I liked the group poll"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUPNOTE_NOTE";"When I liked the group note"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUPNOTE_PHOTO";"When I liked the group note photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUPDOCUMENT_DOCUMENT";"When I liked the group document"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUPEVENT_EVENT";"When I liked the group event"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUPMUSIC_PLAYLIST";"When I liked the group music"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUPREVIEW_REVIEW";"When I liked the group review"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEGROUPVIDEO_VIDEO";"When I liked the group video"
+
+
+#page plugin work
+
+
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGE_PHOTO";"When someone like the page album photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGE_ALBUM";"When someone like the page album."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEPOLL_POLL";"When someone like the page poll."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGENOTE_NOTE";"When someone like the page note."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEEVENT_PHOTO";"When someone like the page event photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGENOTE_PHOTO";"When someone like the page note photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEDOCUMENT_DOCUMENT";"When someone like the page document."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEEVENT_EVENT";"When someone like the page event."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEMUSIC_PLAYLIST";"When someone like the page music."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEREVIEW_REVIEW";"When someone like the page review."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEVIDEO_VIDEO";"When someone like the page video."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEESTORE_PRODUCT";"When someone like the store products."
+
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGE_PHOTO";"When I liked the page album photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGE_ALBUM";"When I liked the page album"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEPOLL_POLL";"When I liked the page poll"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGENOTE_NOTE";"When I liked the page note"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEEVENT_PHOTO";"When I liked the page event photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGENOTE_PHOTO";"When I liked the page note photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEDOCUMENT_DOCUMENT";"When I liked the page document"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEEVENT_EVENT";"When I liked the page event"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEMUSIC_PLAYLIST";"When I liked the page music"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEREVIEW_REVIEW";"When I liked the page review"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEVIDEO_VIDEO";"When I liked the page video"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEESTORE_PRODUCT";"When I liked the product"
+
+"{item:$subject} likes the {var:$listing_name} {item:$object}:";"{item:$subject} likes the {var:$listing_name} {item:$object}:"
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEREVIEW_LISTING";"When someone like the listing."
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEREVIEW_LISTING";"When I liked the listing"
+
+
+"{item:$subject} likes the {var:$listing_name} photo {item:$object}:";"{item:$subject} likes the {var:$listing_name} photo {item:$object}:"
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEREVIEW_PHOTO";"When someone like the listing photo."
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEREVIEW_PHOTO";"When I liked the listing photo"
+
+
+"{item:$subject} likes the {var:$listing_name} video {item:$object}:";"{item:$subject} likes the {var:$listing_name} video {item:$object}:"
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEREVIEW_VIDEO";"When someone like the listing video."
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEREVIEW_VIDEO";"When I liked the listing video"
+
+
+"{item:$subject} likes the product {item:$object}:";"{item:$subject} likes the product {item:$object}:"
+"ADMIN_ACTIVITY_TYPE_LIKE_SITESTOREPRODUCT_PRODUCT";"When someone like the Product."
+"_ACTIVITY_ACTIONTYPE_LIKE_SITESTOREPRODUCT_PRODUCT";"When I liked the Product"
+
+
+"{item:$subject} likes the stores {item:$object}:";"{item:$subject} likes the stores {item:$object}:"
+"ADMIN_ACTIVITY_TYPE_LIKE_SITESTORE_STORE";"When someone like the Store."
+"_ACTIVITY_ACTIONTYPE_LIKE_SITESTORE_STORE";"When I liked the Store"
+
+"{item:$subject} likes {item:$object}:";"{item:$subject} likes {item:$object}:"
+"{item:$subject} likes the recipe {item:$object}:";"{item:$subject} likes the recipe {item:$object}:"
+"{item:$subject} likes the listing {item:$object}:";"{item:$subject} likes the listing {item:$object}:"
+"{item:$subject} likes  the page {item:$object}:";"{item:$subject} likes  the page {item:$object}:"
+"{item:$subject} likes the album {item:$object}:";"{item:$subject} likes the album {item:$object}:"
+"{item:$subject} likes the photo {item:$object}:";"{item:$subject} likes the photo {item:$object}:"
+"{item:$subject} likes the blog {item:$object}:";"{item:$subject} likes the blog {item:$object}:"
+"{item:$subject} likes the classified listing {item:$object}:";"{item:$subject} likes the classified listing {item:$object}:"
+"{item:$subject} likes the playlist {item:$object}:";"{item:$subject} likes the playlist {item:$object}:"
+"{item:$subject} likes the video {item:$object}:";"{item:$subject} likes the video {item:$object}:"
+"{item:$subject} likes the event {item:$object}:";"{item:$subject} likes the event {item:$object}:"
+"{item:$subject} likes the events’  photo {item:$object}:";"{item:$subject} likes the events’  photo {item:$object}:"
+"{item:$subject} likes the group {item:$object}:";"{item:$subject} likes the group {item:$object}:"
+"{item:$subject} likes the groups’ photo {item:$object}:";"{item:$subject} likes the groups’ photo {item:$object}:"
+"{item:$subject} likes the document {item:$object}:";"{item:$subject} likes the document {item:$object}:"
+"{item:$subject} likes the forum topic {item:$object}:";"{item:$subject} likes the forum topic {item:$object}:"
+"{item:$subject} likes the page album {item:$object}:";"{item:$subject} likes the page album {item:$object}:"
+"{item:$subject} likes the page  photo {item:$object}:";"{item:$subject} likes the page  photo {item:$object}:"
+"{item:$subject} likes the list photo {item:$object}:";"{item:$subject} likes the list photo {item:$object}:"
+"{item:$subject} likes the recipe photo {item:$object}:";"{item:$subject} likes the recipe photo {item:$object}:"
+
+#business plugin work
+"{item:$subject} likes the businesses {item:$object}:";"{item:$subject} likes the businesses {item:$object}:"
+"{item:$subject} likes the business review {item:$object}:";"{item:$subject} likes the business review {item:$object}:"
+"{item:$subject} likes the business poll {item:$object}:";"{item:$subject} likes the business poll {item:$object}:"
+"{item:$subject} likes the business video {item:$object}:";"{item:$subject} likes the business video {item:$object}:"
+"{item:$subject} likes the business note {item:$object}:";"{item:$subject} likes the business note {item:$object}:"
+"{item:$subject} likes the business note photo {item:$object}:";"{item:$subject} likes the business note photo {item:$object}:"
+"{item:$subject} likes the business album {item:$object}:";"{item:$subject} likes the business album {item:$object}:"
+"{item:$subject} likes the business album photo {item:$object}:";"{item:$subject} likes the business album photo {item:$object}:"
+"{item:$subject} likes the business document {item:$object}:";"{item:$subject} likes the business document {item:$object}:"
+"{item:$subject} likes the business event {item:$object}:";"{item:$subject} likes the business event {item:$object}:"
+"{item:$subject} likes the business music {item:$object}:";"{item:$subject} likes the business music {item:$object}:"
+
+
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESS_BUSINESS";"When someone like the businesses."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESS_PHOTO";"When someone like the business album photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESS_ALBUM";"When someone like the business album."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSPOLL_POLL";"When someone like the business poll."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSNOTE_NOTE";"When someone like the business note."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSNOTE_PHOTO";"When someone like the business note photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSDOCUMENT_DOCUMENT";"When someone like the business document."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSEVENT_EVENT";"When someone like the business event."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSMUSIC_PLAYLIST";"When someone like the business music."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSREVIEW_REVIEW";"When someone like the business review."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEBUSINESSVIDEO_VIDEO";"When someone like the business video."
+
+
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESS_BUSINESS";"When I liked the businesses"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESS_PHOTO";"When I liked the business album photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESS_ALBUM";"When I liked the business album"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSPOLL_POLL";"When I liked the business poll"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSNOTE_NOTE";"When I liked the business note"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSNOTE_PHOTO";"When I liked the business note photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSDOCUMENT_DOCUMENT";"When I liked the business document"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSEVENT_EVENT";"When I liked the business event"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSMUSIC_PLAYLIST";"When I liked the business music"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSREVIEW_REVIEW";"When I liked the business review"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEBUSINESSVIDEO_VIDEO";"When I liked the business video"
+
+
+
+
+#page plugin work
+"{item:$subject} likes the page review {item:$object}:";"{item:$subject} likes the page review {item:$object}:"
+"{item:$subject} likes the page poll {item:$object}:";"{item:$subject} likes the page poll {item:$object}:"
+"{item:$subject} likes the page video {item:$object}:";"{item:$subject} likes the page video {item:$object}:"
+"{item:$subject} likes the page note {item:$object}:";"{item:$subject} likes the page note {item:$object}:"
+"{item:$subject} likes the page note photo {item:$object}:";"{item:$subject} likes the page note photo {item:$object}:"
+"{item:$subject} likes the page album {item:$object}:";"{item:$subject} likes the page album {item:$object}:"
+"{item:$subject} likes the page album photo {item:$object}:";"{item:$subject} likes the page album photo {item:$object}:"
+"{item:$subject} likes the page document {item:$object}:";"{item:$subject} likes the page document {item:$object}:"
+"{item:$subject} likes the page event {item:$object}:";"{item:$subject} likes the page event {item:$object}:"
+"{item:$subject} likes the page music {item:$object}:";"{item:$subject} likes the page music {item:$object}:"
+"{item:$subject} likes the product {item:$object}:";"{item:$subject} likes the product {item:$object}:"
+
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGE_PHOTO";"When someone like the page album photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGE_ALBUM";"When someone like the page album."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEPOLL_POLL";"When someone like the page poll."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGENOTE_NOTE";"When someone like the page note."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEEVENT_PHOTO";"When someone like the page event photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGENOTE_PHOTO";"When someone like the page note photo."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEDOCUMENT_DOCUMENT";"When someone like the page document."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEEVENT_EVENT";"When someone like the page event."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEMUSIC_PLAYLIST";"When someone like the page music."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEREVIEW_REVIEW";"When someone like the page review."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEPAGEVIDEO_VIDEO";"When someone like the page video."
+"ADMIN_ACTIVITY_TYPE_LIKE_SITEESTORE_PRODUCT";"When someone like the store products."
+
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGE_PHOTO";"When I liked the page album photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGE_ALBUM";"When I liked the page album"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEPOLL_POLL";"When I liked the page poll"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGENOTE_NOTE";"When I liked the page note"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEEVENT_PHOTO";"When I liked the page event photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGENOTE_PHOTO";"When I liked the page note photo"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEDOCUMENT_DOCUMENT";"When I liked the page document"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEEVENT_EVENT";"When I liked the page event"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEMUSIC_PLAYLIST";"When I liked the page music"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEREVIEW_REVIEW";"When I liked the page review"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEPAGEVIDEO_VIDEO";"When I liked the page video"
+"_ACTIVITY_ACTIONTYPE_LIKE_SITEESTORE_PRODUCT";"When I liked the product"
+
+
+"View Item";"View Item"
+"ACTIVITY_CATEGORY_TYPE_SITELIKE";"Likes"

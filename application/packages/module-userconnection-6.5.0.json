@@ -1,0 +1,842 @@
+{
+  "type": "module",
+  "name": "userconnection",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Userconnection",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:49:48 +0000",
+  "title": "Userconnection",
+  "description": "The User Connections plugin shows to users the web of their Social Graph, their shortest connection paths with other users and also how users know each other.",
+  "thumb": "application\/modules\/Userconnection\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:49:48 +0000",
+    "title": "Userconnection",
+    "description": "The User Connections plugin shows to users the web of their Social Graph, their shortest connection paths with other users and also how users know each other.",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Userconnection\/settings\/install.php",
+    "class": "Userconnection_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Userconnection": {
+      "type": "directory",
+      "path": "application\/modules\/Userconnection",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6428,
+          "sha1": "0bbd3b901caeb8c02ebadba28292e86e2b18d7be"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1129,
+          "sha1": "d0e3cea6f59b4cbc9a5e7b319818d140e1eed626"
+        },
+        {
+          "path": "controllers\/AdminLevelController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2456,
+          "sha1": "9bea93b7401ad4c1bdac9e365e2b63b90fe17183"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9170,
+          "sha1": "73e9cc4dbea37c4aa5f96964c57b4b59d2ce5d9e"
+        },
+        {
+          "path": "controllers\/license\/license1.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 51392,
+          "sha1": "6920ac2f6f829f9ae3da1d8902df659f0f165905"
+        },
+        {
+          "path": "controllers\/license\/widgetSettings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "controllers\/license\/license3.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 102794,
+          "sha1": "90abcb806fac9257f996103c7e3c27ff211f34a8"
+        },
+        {
+          "path": "controllers\/license\/license4.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8263,
+          "sha1": "29ed6b45c83aaa8acb47646de1398df9eddb4e7e"
+        },
+        {
+          "path": "controllers\/license\/license.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3573,
+          "sha1": "08ccbfb181a1c7113f96c46e2219e24587ec0818"
+        },
+        {
+          "path": "controllers\/license\/README.txt",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 471,
+          "sha1": "a1a5daf516f5287943d293c3db63552f91ff7832"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6081,
+          "sha1": "880994fae46e6e4330d115cc4d50e5a9b21296f9"
+        },
+        {
+          "path": "controllers\/AdminGlobalController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1260,
+          "sha1": "bd79cfa786f4de200dfc822981ca25124500fc7e"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-userconnections",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-userconnections\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4875,
+          "sha1": "1a36d133c59dd473109e2d0e55ad61736f739999"
+        },
+        {
+          "path": "widgets\/profile-userconnections\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18313,
+          "sha1": "877c7dfff1c55e06677e49f03772e658d56149ec"
+        },
+        {
+          "path": "widgets\/userhome-userconnection",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/userhome-userconnection\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3286,
+          "sha1": "77b1beaa48fd56f379be783929c66afa8e50de3e"
+        },
+        {
+          "path": "widgets\/userhome-userconnection\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2962,
+          "sha1": "c33e74ca38bf4f75dbbb3c304151a59e837354eb"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/mobile.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6611,
+          "sha1": "af64b9a31f43b4b1d73af327f45ea1f4358921b8"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6503,
+          "sha1": "ffc7f04b5dc41308646fbbe5f1dfe57167e4b327"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 144,
+          "sha1": "47bb36a5f03278d4b6ea5804e494c00ccb02e8e1"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/icon",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection_userconnection16.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1015,
+          "sha1": "59783e1997798b08e981cfeb6b75b06c4d1fb0bf"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-sidebar-horizental.jpg",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 87787,
+          "sha1": "bd3e81e8d55e273d2bac17d8493e01b73143fdbe"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-dockTopHeader.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3097,
+          "sha1": "b4eb5736d31124975b314a4f4e387d975e473df6"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-arrow-down-green.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 343,
+          "sha1": "2e85d35fc9e89c54fa3ff0315742f7d2ae5a6fbc"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-arrow-down-orange.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 343,
+          "sha1": "dc6f808b00b6018468d2ec6f1c6fcb85450e0a28"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-arrow-blue.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 325,
+          "sha1": "f589251d67e5b6f3fe28ec62812ab2c0e883458f"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-sidebar-vertical-without-images.jpg",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 73219,
+          "sha1": "e35a2712bdfefe993ec5706841ea53dc8fb9e913"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-tip_body.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2844,
+          "sha1": "34f97ed2b7141bc388215d9d5c5c65698291ed1f"
+        },
+        {
+          "path": "externals\/images\/icon\/indicatorsBlue.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 667,
+          "sha1": "bc160886879c02877fc8bce52ba48d4bbbebab7f"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-profile-tab.jpg",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 124755,
+          "sha1": "6839ed0ddbf8e30018cdd8dade2a9da79cd47de4"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-arrow-green.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 327,
+          "sha1": "b182b1e22e2849c3663ed4dc989e48c6c9c9a09a"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-sidebar-vertical.jpg",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 84827,
+          "sha1": "28cfe076a356932d8c94fe9773898db53c0480a5"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-arrow-yellow.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 325,
+          "sha1": "d02d319f2d9ae337ee13910a346e1f02b07f4ec4"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-arrow-down-yellow.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 343,
+          "sha1": "ba08f46c035d345957fa56daa2c2db24cd31410c"
+        },
+        {
+          "path": "externals\/images\/icon\/indicatorsYellow.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 558,
+          "sha1": "43184357ffd362f8b2429042fa5f23c8d3c16303"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-arrow-orange.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 325,
+          "sha1": "d7c50fa6ca90bfb1bd6ae4dfdbcbc47e99ea2b28"
+        },
+        {
+          "path": "externals\/images\/icon\/Thumbs.db",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 56320,
+          "sha1": "d6f70d9f6cfc8733c81ea94de4bdbb0ac15ee63a"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnections-mynetwork.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8374,
+          "sha1": "840281123eb3913b110f8301d2f0e4368702ff34"
+        },
+        {
+          "path": "externals\/images\/icon\/userconnection-arrow-down-blue.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 343,
+          "sha1": "50f269ef96d8891bc40d9e62175f4650de7a23c9"
+        },
+        {
+          "path": "externals\/images\/icon\/indicatorsBrown.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 615,
+          "sha1": "1432cc2b631323f6a7aeb4d1e689c8e6fb371565"
+        },
+        {
+          "path": "externals\/images\/icon\/user_add_16x16.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 746,
+          "sha1": "56a6f12c36ef9e5220b070830a3d36b23450ff22"
+        },
+        {
+          "path": "externals\/images\/icon\/indicatorsGreen.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 553,
+          "sha1": "d895233b5c102890382a6d08364f79d201b7110a"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 22862,
+          "sha1": "b3421c394b041c8ba1ca872f9e700051d0af3501"
+        },
+        {
+          "path": "externals\/images\/Thumbs.db",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9728,
+          "sha1": "0e631b359ac5cde12e3e9b8bd5579ed2c1c68b00"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.0.5-4.0.6.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 431,
+          "sha1": "776b5e5c07514c47e35cd9433a0a465c627902f8"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 692,
+          "sha1": "9f8e82644fa82cc4a41807efd2e6488da7e14aee"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2434,
+          "sha1": "a6d1c54f7b4038259ceaa2738c26b579288af632"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4523,
+          "sha1": "3b3f48187aca06773726947e9ce88cde87b295da"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3042,
+          "sha1": "edbe11712ee000783641a874d3d0c76ddb5561ad"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/_formRadioButtonStructure.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3773,
+          "sha1": "9ee0e8fc47c7c2bd09929858d9f71e67df062e7b"
+        },
+        {
+          "path": "views\/scripts\/admin-level",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-level\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 878,
+          "sha1": "b763dab2dbf6529038cea339cdcba1def46283d7"
+        },
+        {
+          "path": "views\/scripts\/_formRadioButtonArrow.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2500,
+          "sha1": "206924eb5bb2cd1e12d29b828412377f0f8318b9"
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/thirdlevelfriends.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2323,
+          "sha1": "1fb3d78c7eb10efea45d7e8c83f21dc9a9a08d06"
+        },
+        {
+          "path": "views\/scripts\/index\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2382,
+          "sha1": "4c00abbd42097a3ee54bc1a5101f29d0b8161af0"
+        },
+        {
+          "path": "views\/scripts\/index\/connectionsettings.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 905,
+          "sha1": "21e3b6ff2065c0d6108d489b8ee23f9ac3ebd29e"
+        },
+        {
+          "path": "views\/scripts\/index\/secondlevelfriends.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2291,
+          "sha1": "b477ff232ac8b68095b149a4065f7010e8a1e92e"
+        },
+        {
+          "path": "views\/scripts\/admin-global",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-global\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1967,
+          "sha1": "a450c5b45f90bbda66080b052c29fffa59c70ef8"
+        },
+        {
+          "path": "views\/scripts\/admin-global\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2045,
+          "sha1": "88975d5f4bdbc5b038a321756547493bfd51b874"
+        },
+        {
+          "path": "views\/scripts\/admin-global\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1478,
+          "sha1": "74659213eeb0cb79ee80fe1f0e4e8e3c54d4a191"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "views\/scripts\/_formRadioButton.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2525,
+          "sha1": "710c4555b17324fe8cfb5d7224c7977c5354cbf1"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 645,
+          "sha1": "c0dbc04bac32ef991ca3efc4d5e5cb46a572dce3"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2332,
+          "sha1": "11e401acfa99de012e0b42d736ccfcc21c26d46f"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12367,
+          "sha1": "e78c399b26b83d371e94844f7aec962b4e4a05d4"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Userconnection.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 422,
+          "sha1": "a4606c40b9302894bc2120e25cabd38367e4838d"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Contents.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 501,
+          "sha1": "1c149c7575a1df94dc266a37b6caa9cccf67e131"
+        },
+        {
+          "path": "Model\/DbTable\/Userconnections.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 852,
+          "sha1": "454301c6484c72b66b71bfb2fda184d7fec3170f"
+        },
+        {
+          "path": "Model\/Content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 408,
+          "sha1": "2f001b7cf1b9a72aa55aa7e2d2782d7343964ae6"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Level.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2839,
+          "sha1": "d06e353b15c106c62a50c4df6d11d9ec669c1505"
+        },
+        {
+          "path": "Form\/Admin\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3527,
+          "sha1": "b824f2c1622b3c2f80c4d6e3c93fad5974728454"
+        },
+        {
+          "path": "Form\/connectionsettingform.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1259,
+          "sha1": "a55f3fe240446a4cfe4b5ff5a5d74e713e2faa23"
+        },
+        {
+          "path": "Controller",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Controller\/Action",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Controller\/Action\/Helper",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Controller\/Action\/Helper\/Checkfriend.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 447,
+          "sha1": "fb7105223b112cff5c2114f29ff44a34591280d2"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 837,
+          "sha1": "dcbd7d9ff0cae0be0d13cfb27e0f081f442255e7"
+        }
+      ]
+    },
+    "application\/languages\/en\/userconnection.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/userconnection.csv",
+      "structure": {
+        "path": "userconnection.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 6148,
+        "sha1": "cff298983a1ea0deafe1d007c1423825aec6237d"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+
+/* $Id: main.css 8221 2011-01-15 00:24:02Z john $ */
+.payment_transaction_details_popup{
+  min-width: 500px;
+  padding:10px;
+}
+.payment_transaction_detail_headline{
+  padding:0;
+  clear:both;
+  font-size:20px;
+}
+dl.payment_transaction_details dd{
+  min-height: 16px;
+  min-width: 250px;
+  float: left;
+  padding: 4px 5px 4px 0px;
+  clear: left;
+  margin:0;
+}
+dl.payment_transaction_details dt{
+  min-height: 16px;
+  padding: 4px 0px;
+  clear: right;
+}
+table.payment_transaction_list{
+  width:100%;
+}
+.icon_plan_add{
+  background-image: url(~/application/modules/Payment/externals/images/admin/plan_add.png);
+}
+#global_page_payment-admin-index-receipt .item_photo_payment_transaction {
+  width: 100%;
+}
+.package_create_form #recurrence-element input,
+.package_create_form #recurrence-element select,
+.package_create_form #duration-wrapper input,
+.package_create_form #duration-wrapper select{
+	width:150px;
+}
+.package_create_form #recurrence-element input,
+.package_create_form #duration-element input{
+  margin-right:10px;
+}

@@ -1,0 +1,2354 @@
+{
+  "type": "module",
+  "name": "sitepageevent",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Sitepageevent",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:27:34 +0000",
+  "title": "Directory \/ Pages - Events Extension",
+  "description": "Directory \/ Pages - Events Extension",
+  "thumb": "application\/modules\/Sitepageevent\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:27:34 +0000",
+    "title": "Directory \/ Pages - Events Extension",
+    "description": "Directory \/ Pages - Events Extension",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Sitepageevent\/settings\/install.php",
+    "class": "Sitepageevent_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Sitepageevent": {
+      "type": "directory",
+      "path": "application\/modules\/Sitepageevent",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 66658,
+          "sha1": "d16e51232a680912876d6744271fbf39c0823e4f"
+        },
+        {
+          "path": "controllers\/PhotoController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 28519,
+          "sha1": "c2638323b991d4a5c483e62cf22884909549334a"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 16440,
+          "sha1": "e2ab6cc231e3e0f29e1a9ee8ae6a43f51824aaea"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6220,
+          "sha1": "eb6c0d588be600dcf684cdaf757e2f528e249b80"
+        },
+        {
+          "path": "controllers\/license\/license1.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 33049,
+          "sha1": "3e4759161e9d8905f92bf6d1dca854c840a9e66d"
+        },
+        {
+          "path": "controllers\/license\/widgetSettings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24466,
+          "sha1": "2758bf3d786b96a1abbbe97551d1fb536ef8e8e1"
+        },
+        {
+          "path": "controllers\/license\/license.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7307,
+          "sha1": "2f4d2abc2a5f7050a66a9946bad4576abc689ce4"
+        },
+        {
+          "path": "controllers\/license\/README.txt",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 456,
+          "sha1": "0ae94f034c0d2d2010470a40e64e3bd5eeb5e0bd"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4592,
+          "sha1": "8e6bfa87f60a0c86d67f03906ac6b83841175ea5"
+        },
+        {
+          "path": "controllers\/license\/mobileLayoutCreation.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2594,
+          "sha1": "4d67ed9c857e7546c4c13a9860a421d0fc7a19e5"
+        },
+        {
+          "path": "controllers\/WidgetController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2627,
+          "sha1": "ff3068ba8a9146a38d4708fb89141a0da0c6bf2f"
+        },
+        {
+          "path": "controllers\/MobiController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3517,
+          "sha1": "05b4b47f7319f6c0a46cd3239396c387ad2d9bee"
+        },
+        {
+          "path": "controllers\/AdminManageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4743,
+          "sha1": "d32cba167a8d1c1aeced489eae6145aac04fdef7"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/upcoming-sitepageevent",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/upcoming-sitepageevent\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1193,
+          "sha1": "15e86970c39cd6caf951b5a52efedb5f154f338e"
+        },
+        {
+          "path": "widgets\/upcoming-sitepageevent\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2890,
+          "sha1": "b5e0b6555eee4695ed602ac4c5cdb20174901f6b"
+        },
+        {
+          "path": "widgets\/featured-events-carousel",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-events-carousel\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1686,
+          "sha1": "5d3ffd6a0673717eea774d467a50ff21a3f4265e"
+        },
+        {
+          "path": "widgets\/featured-events-carousel\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10324,
+          "sha1": "398afb91a6026091e96f6583e807df6209a11263"
+        },
+        {
+          "path": "widgets\/homefeaturelist-sitepageevents",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homefeaturelist-sitepageevents\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1231,
+          "sha1": "1b06ad94a1099f33ebc0c307cf819a1a042a73b7"
+        },
+        {
+          "path": "widgets\/homefeaturelist-sitepageevents\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2961,
+          "sha1": "2f15deb2f9c3f1ff0fa5934657ec4f7b3d907b25"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-info",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-profile-info\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1905,
+          "sha1": "310adc5e346ab34df9b425d11c66535d9d88e004"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-info\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6114,
+          "sha1": "a924811ba8f5e5f0fa6699438d024644c8aae434"
+        },
+        {
+          "path": "widgets\/homeview-sitepageevents",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homeview-sitepageevents\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1007,
+          "sha1": "f5bf7e69c4a8a5b03116b56591aae5145ec8ec70"
+        },
+        {
+          "path": "widgets\/homeview-sitepageevents\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2993,
+          "sha1": "0030da5db7787d202b20a276a13ab0e6b46e2120"
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredevent",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredevent\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1315,
+          "sha1": "5dd4b62a1bfda88d8b87f787653ad0a775be96c6"
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredevent\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2889,
+          "sha1": "136c7d9772f59e5aadca98f98f1756e657bfc6be"
+        },
+        {
+          "path": "widgets\/bylocation-event",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/bylocation-event\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3786,
+          "sha1": "50d6347b54167a2c8be0c9e19ecfe76408644281"
+        },
+        {
+          "path": "widgets\/bylocation-event\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 20179,
+          "sha1": "356c2a7461a9e25f47f075f7edd0af573b9fe105"
+        },
+        {
+          "path": "widgets\/profile-sitepageevents",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-sitepageevents\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8773,
+          "sha1": "5ef1e1ba287663b5fb7bd5e6d7f8794817ae0a29"
+        },
+        {
+          "path": "widgets\/profile-sitepageevents\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 32344,
+          "sha1": "754d923b85708fa3efec0c783ba88f3bb2e4fd94"
+        },
+        {
+          "path": "widgets\/profile-rsvp",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-rsvp\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1938,
+          "sha1": "38425970a1b58c0f923941dd5feec8caf382f0bc"
+        },
+        {
+          "path": "widgets\/profile-rsvp\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3508,
+          "sha1": "f461d667d0873c0693cc88f7d247c280ddee1f8c"
+        },
+        {
+          "path": "widgets\/profile-rsvp\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-rsvp\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2284,
+          "sha1": "999c26daaaf0904aba276533c46725865fbbecd5"
+        },
+        {
+          "path": "widgets\/topcreators-sitepageevent",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/topcreators-sitepageevent\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 866,
+          "sha1": "e735c34c67e5fadd51ac59d3c0f394bbadbbc6ff"
+        },
+        {
+          "path": "widgets\/topcreators-sitepageevent\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2332,
+          "sha1": "2d8b6cb09c9055f399f9efc8dd29dbf35bba4091"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepageevents",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepageevents\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3723,
+          "sha1": "b73b9065cea919f943d8df460529981451a36c44"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepageevents\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3561,
+          "sha1": "0152246bd86bd245a18971ac88440ecd80e1916c"
+        },
+        {
+          "path": "widgets\/sitepageeventlist-link",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepageeventlist-link\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 480,
+          "sha1": "b28921e777e768a7a5e0c19fb63864c3af896a20"
+        },
+        {
+          "path": "widgets\/sitepageeventlist-link\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1043,
+          "sha1": "2ff0d7ec277dbf564adb6a2279437b4abd68ad95"
+        },
+        {
+          "path": "widgets\/event-of-the-day",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/event-of-the-day\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 657,
+          "sha1": "0b3bc3b6f30c54cc32311460b9ce41f5790c3377"
+        },
+        {
+          "path": "widgets\/event-of-the-day\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2031,
+          "sha1": "0b4a1b9fa7f298f86e82dc9f863aa7a71f4e2009"
+        },
+        {
+          "path": "widgets\/profile-info",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-info\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1668,
+          "sha1": "620b6b9b24a666763c511cbd726b162cf7314517"
+        },
+        {
+          "path": "widgets\/profile-info\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5270,
+          "sha1": "b5494cb468a49577c2cf873322a36e9d150c4878"
+        },
+        {
+          "path": "widgets\/profile-events",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-events\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2443,
+          "sha1": "8b11b5f507d6005025438d3ccf2863f78c0c9a71"
+        },
+        {
+          "path": "widgets\/profile-events\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2950,
+          "sha1": "15c82e50f651dcdf8c5e059fc6bdac01c240912f"
+        },
+        {
+          "path": "widgets\/location-search",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/location-search\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1287,
+          "sha1": "859ab180f6a20b0f54fced0aedc3cf4caa57efa3"
+        },
+        {
+          "path": "widgets\/location-search\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14801,
+          "sha1": "1c12a73c99eef51dde83c057f0ee4d3b488393fc"
+        },
+        {
+          "path": "widgets\/profile-breadcrumbevent",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-breadcrumbevent\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1753,
+          "sha1": "f021f51464bd9df59dafe4116401e4c3793aca66"
+        },
+        {
+          "path": "widgets\/profile-breadcrumbevent\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 940,
+          "sha1": "a3a2fe60647ab534062dc927083fb463be5a6336"
+        },
+        {
+          "path": "widgets\/profile-members",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-members\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3223,
+          "sha1": "8050972b53cb65ca1d8f94c7d91c20470fb44f65"
+        },
+        {
+          "path": "widgets\/profile-members\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11090,
+          "sha1": "0dd4937007f88affed2aa1324b65c69a12ce9390"
+        },
+        {
+          "path": "widgets\/profile-members\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-members\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8421,
+          "sha1": "0c52d8ae3d2e5a49ec75c92cd8fe362c9ac9f4f1"
+        },
+        {
+          "path": "widgets\/search-sitepageevent",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/search-sitepageevent\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7162,
+          "sha1": "e4906a3bb1c4965f7e23f6a77d45a231fff35fdf"
+        },
+        {
+          "path": "widgets\/search-sitepageevent\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11108,
+          "sha1": "d269460b72fa89ed825410a12fd37a5c0df367c1"
+        },
+        {
+          "path": "widgets\/profile-status",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-status\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1655,
+          "sha1": "b55bb494205d3e444182bfdba811a4b18734129b"
+        },
+        {
+          "path": "widgets\/profile-status\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 455,
+          "sha1": "d9a967803c7f94cf2b9f123a5dd03dbbde063552"
+        },
+        {
+          "path": "widgets\/sitepage-event",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-event\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4599,
+          "sha1": "679ee30a2878f24c74fbac42cf3d7f8630cc31d5"
+        },
+        {
+          "path": "widgets\/sitepage-event\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3863,
+          "sha1": "3bb85df873c8b35eca68303aeac432e8cfc63db7"
+        },
+        {
+          "path": "widgets\/sitepage-event\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-event\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1980,
+          "sha1": "83b52e521166cc4ab2c530bd4a4d581f130c838d"
+        },
+        {
+          "path": "widgets\/profile-options",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-options\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1978,
+          "sha1": "75d4bda8576fae86e7bed511b4ba04d195ad6a57"
+        },
+        {
+          "path": "widgets\/profile-options\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 595,
+          "sha1": "febe58bf76e6b35d2f92bd8fe6546818ab5c3256"
+        },
+        {
+          "path": "widgets\/list-events-tabs-view",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/list-events-tabs-view\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4076,
+          "sha1": "66292f7516ac3f2b54ae411edb6d663803555250"
+        },
+        {
+          "path": "widgets\/list-events-tabs-view\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9436,
+          "sha1": "bd7a0ec6b7824c5a9834564965d47cca15d59411"
+        },
+        {
+          "path": "widgets\/sitemobile-breadcrumb",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-breadcrumb\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1284,
+          "sha1": "1e42b36ca9ca56cda5693cf8d45a564874b7faff"
+        },
+        {
+          "path": "widgets\/sitemobile-breadcrumb\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1070,
+          "sha1": "88d1ca709cc4cc7030804af6b953429cab42212f"
+        },
+        {
+          "path": "widgets\/featured-events-slideshow",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-events-slideshow\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1059,
+          "sha1": "ac6f39bd695218bf5074d58937e1f8c18cceda90"
+        },
+        {
+          "path": "widgets\/featured-events-slideshow\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6528,
+          "sha1": "47ce6f1fac0f9712462f5a5573b7ad1e5e49ca36"
+        },
+        {
+          "path": "widgets\/profile-photo",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-photo\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1615,
+          "sha1": "248637565839611798c59ca09aa8e6bd1500ae8e"
+        },
+        {
+          "path": "widgets\/profile-photo\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 453,
+          "sha1": "759897e768a6343be307bd7a95373249649a70f3"
+        },
+        {
+          "path": "widgets\/profile-photos",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-photos\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2969,
+          "sha1": "3eb72c8d3cfdd4becdd2a2c0956fd2fc2efbe826"
+        },
+        {
+          "path": "widgets\/profile-photos\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2851,
+          "sha1": "90375e75efe7f3d7171af3f3fd577a3809036ebd"
+        },
+        {
+          "path": "widgets\/profile-photos\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-photos\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1603,
+          "sha1": "1a5c6a428a0c8e8f838a58f37a964b88fe8f7059"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/style_sitepageevent.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14468,
+          "sha1": "97439bfbe0989a7b49869fb970bb517236ed522c"
+        },
+        {
+          "path": "externals\/styles\/mobile.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4877,
+          "sha1": "f19a7c559dd8c0ab5f8a108b039c9755e218d1a0"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 267,
+          "sha1": "19d2abe02e01092735a7188b42f2e911d1ba7ecf"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/core.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8482,
+          "sha1": "df93e0ef1664dc6674d0dcaf8340dad7bd3b37cb"
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/scripts\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/sitemobile\/core.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2187,
+          "sha1": "a138cd720f211e2e3aa7166fc252ea5d7bd81b52"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/reject.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 827,
+          "sha1": "3542875c9f0e3b9bb2060e82bd0b626aeb7e2c5c"
+        },
+        {
+          "path": "externals\/images\/spinner_temp.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 404,
+          "sha1": "d5f3b09999556ecb5da33466f4233d1d31b885d0"
+        },
+        {
+          "path": "externals\/images\/edit.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 450,
+          "sha1": "62a1b41ac5eefbf3d0ad578a19572d4096d88146"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14081,
+          "sha1": "e4e8dc299a1a4d69e8b8964dde83f49ca075fb53"
+        },
+        {
+          "path": "externals\/images\/nophoto_event_thumb_profile.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8848,
+          "sha1": "8143fef1ad2e7438770e8f2f065caebe9b32f337"
+        },
+        {
+          "path": "externals\/images\/report.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 665,
+          "sha1": "6299e5cefae503a3e2891843b2a8c6cce0e15351"
+        },
+        {
+          "path": "externals\/images\/share.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 743,
+          "sha1": "355df33576c0d155b4ff9c24cc017054e62f5de9"
+        },
+        {
+          "path": "externals\/images\/nophoto_event_thumb_normal.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9485,
+          "sha1": "ee48ec1b9816be5595721d99f1d057a03bd1bbb1"
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/images\/demote.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 651,
+          "sha1": "666afde806503c59b4c4aba8aef9040eccd80f54"
+        },
+        {
+          "path": "externals\/images\/nophoto_event_thumb_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2219,
+          "sha1": "1b98a69276c7bb183a1bd70dbc594d01768769f5"
+        },
+        {
+          "path": "externals\/images\/promote.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 661,
+          "sha1": "67900c8b91389e71655043ec9b9ef592f2cbfbee"
+        },
+        {
+          "path": "externals\/images\/enabled1.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1012,
+          "sha1": "5c19528232d7dca4d2eb8eb55064f6d4bdcc3e69"
+        },
+        {
+          "path": "externals\/images\/map.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 804,
+          "sha1": "1efd12e6aa866c97ea8c311d428b26dcdd9ff7a7"
+        },
+        {
+          "path": "externals\/images\/create.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 703,
+          "sha1": "06d65fd73b66a54953d2d598dcc5358a1d02d708"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.5-4.1.5p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 121,
+          "sha1": "97113b979afc46947bd5582c103e733ddaaeaabb"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.6-4.2.6p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 640,
+          "sha1": "a65dce7e9e41e2f32b47cb2126a3cf705e4c4c46"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.7p2-4.1.7p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 236,
+          "sha1": "1e6596b013299457880bb88be9048b80553ab58b"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.5p2-4.1.5p5.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 272,
+          "sha1": "3acf60c5de419dd41368d27d02ee70df9421e0cf"
+        },
+        {
+          "path": "settings\/content_user.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1486,
+          "sha1": "908db92ae44d471cf920130c0efbe73d7ee12fd4"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.7-4.1.7p2.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 381,
+          "sha1": "48510c59e13d51ba0487e0bce5d5793bbe58a60e"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4897,
+          "sha1": "f8b52d45f009a27feb36831d077f27d6813fb2f3"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.6-4.1.6p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 309,
+          "sha1": "d1cd1a3cc300916ba92571783757eb77ad9b7775"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 20152,
+          "sha1": "10b885a0f38c07bfa01f19c74f938943eddc2e39"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 51838,
+          "sha1": "fb3bbe0c67c5675620e9a553635ad596980899a4"
+        },
+        {
+          "path": "settings\/ my-upgrade-4.2.0-4.2.1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 825,
+          "sha1": "c70e0328befad439d87e40dcffe8ca7dc6f80881"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.6p1-4.2.6p2.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 943,
+          "sha1": "f670454b9c157adb16baf4959cddf58c952cd5c8"
+        },
+        {
+          "path": "settings\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/sitemobile\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3503,
+          "sha1": "47fc56cf7f1fdb34ee09d37b97804e8141ec82a6"
+        },
+        {
+          "path": "settings\/sitemobile\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5064,
+          "sha1": "ff3fea1f9a4559f6278a882440bd6917a7202639"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.8p3-4.2.0.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 712,
+          "sha1": "b214edf3fdd7c8451e0007ad0b6252b9bdaf4076"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.6p2-4.2.9.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1864,
+          "sha1": "d2961c0f7e3340b7eba68717a4d0a82d74495a12"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7460,
+          "sha1": "895a345ffbddd7d66a7b4db7a80864f7fc492169"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/featured.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2370,
+          "sha1": "0f538097b31ddd4b0bbdb8944e63df91ed17c8f6"
+        },
+        {
+          "path": "views\/scripts\/index\/mobileby-locations.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 329,
+          "sha1": "65eaeffe6221c3f142cf8a94571cd2b331da9024"
+        },
+        {
+          "path": "views\/scripts\/index\/approve.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 431,
+          "sha1": "198134d0a65907eef43373638212382d5f96e25e"
+        },
+        {
+          "path": "views\/scripts\/index\/accept.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 430,
+          "sha1": "888e0d02001e3651076f0e38e3d96e96b021ce71"
+        },
+        {
+          "path": "views\/scripts\/index\/join.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 428,
+          "sha1": "cead655446bcadb7116f1cf5f2a997e5a13418f1"
+        },
+        {
+          "path": "views\/scripts\/index\/by-locations.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 329,
+          "sha1": "65eaeffe6221c3f142cf8a94571cd2b331da9024"
+        },
+        {
+          "path": "views\/scripts\/index\/edit-address.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 591,
+          "sha1": "696ba8ae89fe10ede6a103fade76d7e639d70fb8"
+        },
+        {
+          "path": "views\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2033,
+          "sha1": "6a452751b1750bcfcca63998c4ed7a4bd9aa976a"
+        },
+        {
+          "path": "views\/scripts\/index\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2814,
+          "sha1": "a5da4dd990f3ec0037c3236dfe4a2c57aae23879"
+        },
+        {
+          "path": "views\/scripts\/index\/invite-members.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7284,
+          "sha1": "3d5ca34c945ff3b5e3187e2da6495fe0ceef6d86"
+        },
+        {
+          "path": "views\/scripts\/index\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 331,
+          "sha1": "9661274a499f13211276b68c84c09ced5a2ebde9"
+        },
+        {
+          "path": "views\/scripts\/index\/add-event-of-day.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1537,
+          "sha1": "2fbbbe55bf11e0085f8f16ca22738b170722445d"
+        },
+        {
+          "path": "views\/scripts\/index\/remove.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 416,
+          "sha1": "7adef4d7f6238545d43063d5b94d0ea643d617ec"
+        },
+        {
+          "path": "views\/scripts\/index\/reject.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 430,
+          "sha1": "9196190e4c7de5634788065f1278eb4831a4da6b"
+        },
+        {
+          "path": "views\/scripts\/index\/invite.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1183,
+          "sha1": "cdcb83e95eb711031f9494ce5713ed15edaaadf4"
+        },
+        {
+          "path": "views\/scripts\/index\/leave.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 429,
+          "sha1": "b1785f770eebe1334f627ad564b6ad078b2c45fd"
+        },
+        {
+          "path": "views\/scripts\/index\/cancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 430,
+          "sha1": "ceef32d7b5d9f4d48ac5daf1e9c7e9eaf02a5697"
+        },
+        {
+          "path": "views\/scripts\/index\/edit-location.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8476,
+          "sha1": "ea012ba6e658f4030a1785df9b06c9d4c9511d9a"
+        },
+        {
+          "path": "views\/scripts\/index\/request.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 431,
+          "sha1": "86ca951a575719c0d761eb0e9df1829cb8395ca9"
+        },
+        {
+          "path": "views\/scripts\/index\/featured-events-carousel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10127,
+          "sha1": "4b6fd2d6c2f81fe355758702895cc923ae449b10"
+        },
+        {
+          "path": "views\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2749,
+          "sha1": "2ba8177c470b39ed866dd4967a1710812ef5280b"
+        },
+        {
+          "path": "views\/scripts\/_page_eventheader.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1299,
+          "sha1": "ae44aa6d323f393cd6109d9af4c58cb2520753b4"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1215,
+          "sha1": "e9eddf89c3a169a79d6183835d9b12767cb7beb0"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2351,
+          "sha1": "a947ebc12a1cf411f79b79e19b7b52b38f04d7ce"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/categories.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3186,
+          "sha1": "f413f5cc6251369631f1be7eccfdebeafc0cd63a"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/delete-category.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1144,
+          "sha1": "4b30b3d5595fdd48eced009f5889b491205c93c3"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6015,
+          "sha1": "7a8d1eb71fb9b250c851c8b63da4c876192aeaf0"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/locations.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1792,
+          "sha1": "487d0a18babedfcddaa3cfbbec93fc56346bac2c"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/edit-tab.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 452,
+          "sha1": "3547719e09b24929c1c32d4f3750aa90ad04b785"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/sink-location.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2680,
+          "sha1": "a70669b976394d0410633eb3ff271afd681554cf"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1120,
+          "sha1": "d2e678f26e737f206d50b9cb43edd7b4f63dc1ee"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/widget.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5252,
+          "sha1": "3de8e8f371f2764f1f77cfee9f283c17a981f765"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/add-event-of-day.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3456,
+          "sha1": "a1e8dd58848bea135bda1b10e0ab58e0fabe5862"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/form.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 530,
+          "sha1": "d21bd68a30a4d1abf2763f47fd9157310ea7ddae"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 817,
+          "sha1": "356c020be07199cbb1fe75cab4edd9f2b6343450"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/manage-day-items.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7067,
+          "sha1": "5ef9820f0a5f81d03eaf5fed7df68a0cc6f18826"
+        },
+        {
+          "path": "views\/scripts\/photo",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/photo\/edit-photo.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5458,
+          "sha1": "aa94e3c5702e0db4769f53e19cc5a65588cc26bb"
+        },
+        {
+          "path": "views\/scripts\/photo\/photo-edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 601,
+          "sha1": "d1f93fd23836b4d7071dcc6e4911655135236fc5"
+        },
+        {
+          "path": "views\/scripts\/photo\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15698,
+          "sha1": "f777938fa22abe214a235ab9d63f2b12d3b8b09c"
+        },
+        {
+          "path": "views\/scripts\/photo\/remove.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1121,
+          "sha1": "aec85985b7a70bc18a6fa3b78192563486293238"
+        },
+        {
+          "path": "views\/scripts\/photo\/upload.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1499,
+          "sha1": "e0879f269dcfa6d41e3d865e6fd41a24a5eac480"
+        },
+        {
+          "path": "views\/scripts\/_formButtonCancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 723,
+          "sha1": "9b67a82e33dcbc42e639109f2cd015865d350041"
+        },
+        {
+          "path": "views\/scripts\/pagination",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/pagination\/pagination.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1487,
+          "sha1": "43175754c3268aa6171982f5c27b03172ce1d9ce"
+        },
+        {
+          "path": "views\/scripts\/widget",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/widget\/request-sitepageevent.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2875,
+          "sha1": "5685289e750a1ea048493d632d7bdcb21cebba08"
+        },
+        {
+          "path": "views\/scripts\/widget\/profile-rsvp.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3600,
+          "sha1": "b475ee327f1268fc139eae6b1e7ba1cacfab0f67"
+        },
+        {
+          "path": "views\/scripts\/widget\/profile-info.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2239,
+          "sha1": "2c717298d675d610c3b485a8fc8fb20f2aee9b7b"
+        },
+        {
+          "path": "views\/scripts\/mobi",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/mobi\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 331,
+          "sha1": "9661274a499f13211276b68c84c09ced5a2ebde9"
+        },
+        {
+          "path": "views\/scripts\/admin-manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8032,
+          "sha1": "d490e27a1969f14dd6b9931d2b8fd75257465c0c"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1100,
+          "sha1": "234cdd905a0835a665e4630e1ba86fb2ef385b27"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/multi-delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1896,
+          "sha1": "f1d918d7f8c10d757c925827e1cea543a5a8c164"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/deleteselected.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1896,
+          "sha1": "f1d918d7f8c10d757c925827e1cea543a5a8c164"
+        },
+        {
+          "path": "views\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/approve.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 431,
+          "sha1": "198134d0a65907eef43373638212382d5f96e25e"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/accept.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 430,
+          "sha1": "888e0d02001e3651076f0e38e3d96e96b021ce71"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/browse.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1458,
+          "sha1": "5a167b0c551c467877ffafde0f6e766acb66abaf"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1033,
+          "sha1": "662ef23d70e195f7d204f505e1b14c54002c305f"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/invite-members.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7989,
+          "sha1": "4fd0276ecaeddee8c8bd4233df9d2a85a3d2d344"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 331,
+          "sha1": "9661274a499f13211276b68c84c09ced5a2ebde9"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/remove.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 416,
+          "sha1": "7adef4d7f6238545d43063d5b94d0ea643d617ec"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/reject.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 430,
+          "sha1": "9196190e4c7de5634788065f1278eb4831a4da6b"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/invite.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 992,
+          "sha1": "3b13cb2c2bdfcb913286f1a2d5dbd439663ed844"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/leave.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 429,
+          "sha1": "b1785f770eebe1334f627ad564b6ad078b2c45fd"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/cancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 430,
+          "sha1": "ceef32d7b5d9f4d48ac5daf1e9c7e9eaf02a5697"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/request.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 431,
+          "sha1": "86ca951a575719c0d761eb0e9df1829cb8395ca9"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1164,
+          "sha1": "0496317cb66ea5cdb33d4f49333db8d9dee634db"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/photo",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/photo\/edit-photo.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3776,
+          "sha1": "e7e80d00e5068c7aeaf37621e2380bd0657f0caa"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/photo\/photo-edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 601,
+          "sha1": "d1f93fd23836b4d7071dcc6e4911655135236fc5"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/photo\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8832,
+          "sha1": "d36bf317802145c50d162741239a18f4b0e3c26b"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/photo\/remove.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1133,
+          "sha1": "698dd042af0f866ed32ef1d7f8c51eae24fc4717"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/photo\/upload-sitemobile-photo.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1537,
+          "sha1": "4bb831ac49f57c8951fc879b15bc357c06e7ae59"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 23987,
+          "sha1": "80dc67b79c95d1938a15e80953454d32905bd5c2"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5004,
+          "sha1": "d4b47b7f885d1cb8a941728df0ec2c92d13c6259"
+        },
+        {
+          "path": "Plugin\/Sitemobile.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12188,
+          "sha1": "7df6cc0e7e3ba63de6e15291f3c86ec05f847c6b"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19736,
+          "sha1": "3be3ed5b327eaea9dfa543f83d4873f83b241665"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Category.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 888,
+          "sha1": "9eeb53a1ed5dc938d3fbaeb0269436dfdea40463"
+        },
+        {
+          "path": "Model\/Album.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1177,
+          "sha1": "ecb77fb069621a7421b595e99af405e7cc0c43eb"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Membership.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1504,
+          "sha1": "dcf0ab72c499eb733455e6b9a0bc4e1289fd7180"
+        },
+        {
+          "path": "Model\/DbTable\/Events.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18552,
+          "sha1": "724c72cbfacd3677ba156d2b6c165095055bd2c2"
+        },
+        {
+          "path": "Model\/DbTable\/Categories.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 826,
+          "sha1": "ddf4f4a4330d17556ba7509eae6462bbde3429b7"
+        },
+        {
+          "path": "Model\/DbTable\/Albums.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 955,
+          "sha1": "643853bcf3bdc4dce0aa912010a4f5b55e96065d"
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/DbTable\/Photos.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2301,
+          "sha1": "9c22cac494356fa3fae1dfaa7653a40907fe3b8d"
+        },
+        {
+          "path": "Model\/Event.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10473,
+          "sha1": "bbf614a944c826124cb0c5db2071f176dbe41f50"
+        },
+        {
+          "path": "Model\/Photo.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7098,
+          "sha1": "141a0abef621fe627181518f15806d97ed7de36b"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Leave.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1290,
+          "sha1": "a19907930145ecb4934c3d34d27003d1c946a403"
+        },
+        {
+          "path": "Form\/ItemOfDayday.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2268,
+          "sha1": "9dc4e1b4e0fce4ba89c3c5281dc2ce8d26cf692d"
+        },
+        {
+          "path": "Form\/Address.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2377,
+          "sha1": "27c3a270b4a93f206a48bb34507e4e523268f4fe"
+        },
+        {
+          "path": "Form\/Accept.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1298,
+          "sha1": "efc9221f23a252ee6c3b2156880d4cc2f36c3d73"
+        },
+        {
+          "path": "Form\/Invite.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1543,
+          "sha1": "771d502c73feefe45883ed1ac894c59a24dbfe2f"
+        },
+        {
+          "path": "Form\/Photo",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Photo\/Photoedit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1515,
+          "sha1": "bbe0b6eac6f52e63f815088339a56b3c266e8a19"
+        },
+        {
+          "path": "Form\/Photo\/Upload.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2484,
+          "sha1": "e3dc2446d7e00735a18cd484110c15b8b7538a88"
+        },
+        {
+          "path": "Form\/Photo\/EditPhoto.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2152,
+          "sha1": "d984245ce334151ec164d573cc547e7bf84d3d9d"
+        },
+        {
+          "path": "Form\/Photo\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2022,
+          "sha1": "62b8202893aced5a6640aee4da05658bd99a7f11"
+        },
+        {
+          "path": "Form\/Join.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1547,
+          "sha1": "c4ab37ecd006f5983381039bd3d33b3746692991"
+        },
+        {
+          "path": "Form\/Locationsearch.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9817,
+          "sha1": "369301a2c58fbda01be19ce30c182a2424fec7a9"
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 854,
+          "sha1": "659c5a4ee89432b2f7c71a714e711ec7de9a3b2c"
+        },
+        {
+          "path": "Form\/Admin\/ItemOfDayday.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2546,
+          "sha1": "c898930cd47dc48372acfc25291010f3eb8f23cd"
+        },
+        {
+          "path": "Form\/Admin\/Category.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1916,
+          "sha1": "cca5f3f5d11bf5e707984cd1cb34d5de3f900b22"
+        },
+        {
+          "path": "Form\/Admin\/EditTab.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2912,
+          "sha1": "5912b9abc7116c18df046a8c8352f26116894780"
+        },
+        {
+          "path": "Form\/Admin\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7213,
+          "sha1": "bed80ae20105d882b85e8821de6a6cfc3acc85ea"
+        },
+        {
+          "path": "Form\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5488,
+          "sha1": "6e945be741a37e472579086b2ad9dcdb75487eaa"
+        },
+        {
+          "path": "Form\/Remove.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1253,
+          "sha1": "f8e3765d8c1ea61653ba6ba5784d22fb91573382"
+        },
+        {
+          "path": "Form\/Cancel.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1300,
+          "sha1": "f2f32d5c1e484391221b9627de6e9586be7ae7b8"
+        },
+        {
+          "path": "Form\/Delete.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1332,
+          "sha1": "06bea8d35f0b56c87ff59471734a7705a90fb100"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form\/SitemobilePhoto",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/SitemobilePhoto\/Upload.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1115,
+          "sha1": "8acafdd254c21913e44c52cf235346eb8a9a63a4"
+        },
+        {
+          "path": "Form\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5083,
+          "sha1": "a8f3d3bbd1de4375f78e3f6f3f6857a2fca4880b"
+        },
+        {
+          "path": "Form\/Approve.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1279,
+          "sha1": "b432f2ced3767ae0e33ccf531f3a0e664bf01551"
+        },
+        {
+          "path": "Form\/Rsvp.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 753,
+          "sha1": "b05681c6b852564c3976f80f1dfe96d9c120af3e"
+        },
+        {
+          "path": "Form\/Searchwidget.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9919,
+          "sha1": "82af82bac765ae2ed1e0f6d01b6627adc6698e29"
+        },
+        {
+          "path": "Form\/Reject.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1293,
+          "sha1": "6e0f0b24098010fafed14b01117acedd4da244e5"
+        },
+        {
+          "path": "Form\/Request.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1288,
+          "sha1": "e07c78dcd0d7305ed8d7031b66cf12805332e9cd"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 707,
+          "sha1": "d38b991b244832a6ffa6059738122c66f515a03d"
+        }
+      ]
+    },
+    "application\/languages\/en\/sitepageevent.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/sitepageevent.csv",
+      "structure": {
+        "path": "sitepageevent.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 18718,
+        "sha1": "3252c03f591fdc6a9560cbf0fda1b9988e38ec3d"
+      }
+    }
+  }
+}

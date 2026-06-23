@@ -1,0 +1,370 @@
+{
+  "type": "module",
+  "name": "siteeventemail",
+  "version": "6.5.0p1",
+  "revision": null,
+  "path": "application\/modules\/Siteeventemail",
+  "repository": null,
+  "sku": null,
+  "date": "Wed, 27 Dec 2023 12:49:41 +0000",
+  "title": "Advanced Events - Event Reminders Extension",
+  "description": "Advanced Events - Event Reminders Extension",
+  "thumb": null,
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Wed, 27 Dec 2023 12:49:41 +0000",
+    "title": "Advanced Events - Event Reminders Extension",
+    "description": "Advanced Events - Event Reminders Extension",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Siteeventemail\/settings\/install.php",
+    "class": "Siteeventemail_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Siteeventemail": {
+      "type": "directory",
+      "path": "application\/modules\/Siteeventemail",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 533,
+          "sha1": "764000b863f97cddf8c29161239b010491bddf6a"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6853,
+          "sha1": "c67eca645843cec9ec08cce07e17dfab6869fcbb"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4147,
+          "sha1": "905211167e9bbdc0c920a993633d82bbf17f288c"
+        },
+        {
+          "path": "controllers\/AdminMailsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11319,
+          "sha1": "fc64cb492c9a9c6f3d3589e25b693f412d2d97f1"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 114,
+          "sha1": "b02146127052103a7d6424b2496ce7eef7ede7e6"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 675,
+          "sha1": "a872f2d211015c12af415b7b1f7dc5353c70f306"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10054,
+          "sha1": "e91724cb4f3a8facc6fd9f28a5c5b11f4ad2e90a"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1446,
+          "sha1": "0ba3f0cc72639ebcc2fc49cd6c2a9295c4066b97"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 349,
+          "sha1": "652d2457855adc19230cc813946a727e7f3629d0"
+        },
+        {
+          "path": "views\/scripts\/admin-mails",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-mails\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4524,
+          "sha1": "d41bcfb1e007144d9817eae7c4452d20133f3467"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Task",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Task\/FinishEvent.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10494,
+          "sha1": "510e36c8a7bea210289205d8cf236238dfb795cb"
+        },
+        {
+          "path": "Plugin\/Task\/ReminderMail.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13361,
+          "sha1": "23254a6b1cde96b06dc4b56ec1652f7cecc54b07"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 839,
+          "sha1": "cec97e0d9a24c4480b02f6937d4ba0edcb30021a"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Email.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5443,
+          "sha1": "20a09772b5c89d05fad3d86b44438e594bcce112"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 645,
+          "sha1": "a62c5b75a64bfa7fa1895344deba559ef065771b"
+        }
+      ]
+    },
+    "application\/languages\/en\/siteeventemail.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/siteeventemail.csv",
+      "structure": {
+        "path": "siteeventemail.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 3948,
+        "sha1": "e2b853b838c659a7b71146e449264d4a2d966f90"
+      }
+    }
+  }
+}

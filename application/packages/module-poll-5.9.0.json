@@ -1,0 +1,1079 @@
+{
+    "type": "module",
+    "name": "poll",
+    "version": "5.9.0",
+    "revision": "10150",
+    "path": "application\/modules\/Poll\/",
+    "repository": null,
+    "sku": null,
+    "date": "Wed, 09 Feb 2022 10:12:21 +0000",
+    "title": "Polls",
+    "description": "Polls",
+    "thumb": null,
+    "developer": null,
+    "authors": [
+        "Webligo Developments"
+    ],
+    "meta": {
+        "date": "Wed, 09 Feb 2022 10:12:21 +0000",
+        "title": "Polls",
+        "description": "Polls",
+        "developer": null,
+        "authors": [
+            "Webligo Developments"
+        ],
+        "changeLog": null
+    },
+    "actions": [
+        "install",
+        "upgrade",
+        "refresh",
+        "enable",
+        "disable"
+    ],
+    "callback": {
+        "path": "application\/modules\/Poll\/settings\/install.php",
+        "class": "Poll_Installer",
+        "priority": 100
+    },
+    "dependencies": {
+        "module-core": {
+            "type": "module",
+            "name": "core",
+            "guid": "module-core",
+            "minVersion": "5.0.0",
+            "maxVersion": null,
+            "excludeExcept": null
+        }
+    },
+    "tests": [],
+    "permissions": [],
+    "structure": {
+        "application\/modules\/Poll": {
+            "type": "directory",
+            "path": "application\/modules\/Poll",
+            "structure": [
+                {
+                    "path": "settings",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 672,
+                    "sha1": null
+                },
+                {
+                    "path": "settings\/my-upgrade-4.10.2-4.10.3.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 228,
+                    "sha1": "f2ca224b9a6309194cbe02002fd68c39892fe42a"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.0.3-4.0.4.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 606,
+                    "sha1": "8be4c6cf5b7abb260a9bb1c9b525a0ea57e22361"
+                },
+                {
+                    "path": "settings\/my-upgrade-5.5.0-5.6.0.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2456,
+                    "sha1": "7866b85c262d19c15bb4dfa93173e45e9acfa7f6"
+                },
+                {
+                    "path": "settings\/install.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 16927,
+                    "sha1": "7a233d090261f2b3d10812a58624a91f5e5dc16f"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.10.5-5.0.0b1.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 925,
+                    "sha1": "175d0a16024d69b5e8aaa2f4d6d23fdcd0160b9c"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.1.1-4.1.2.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 114,
+                    "sha1": "7fb5a183971da82666bcf884fc24b1876153c69e"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.0.5-4.1.0.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 452,
+                    "sha1": "e64186e88de6ae4e57c59d268f469d5ffc924aeb"
+                },
+                {
+                    "path": "settings\/my.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 14040,
+                    "sha1": "0f7e16ba482fc3db1a75030a127fa7deee8ea397"
+                },
+                {
+                    "path": "settings\/content.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 3591,
+                    "sha1": "ad721f392b13cd434adc1c3ee8854a9d28b4d781"
+                },
+                {
+                    "path": "settings\/manifest.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 3336,
+                    "sha1": "768ff2bca23f4095e0d6d65422b4a04598241cbe"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.0.4-4.0.5.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 2067,
+                    "sha1": "155af81c7fdf3d768bd617d5abb3f88d633720a8"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.1.4-4.1.6.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 111,
+                    "sha1": "7a220252c8cd380f1be9697ab95b99245bc86b91"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.8.11-4.9.0.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1207,
+                    "sha1": "9543fd77cec41cdf38ef3f23493ec65e3c2ebdca"
+                },
+                {
+                    "path": "settings\/my-upgrade-5.1.0-5.2.0.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 431,
+                    "sha1": "8471cbe2a432cece7f0d291417f45360d59baf5c"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.0.1-4.0.2.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 3627,
+                    "sha1": "dbfeacc633967b19a53256da77116abb783327bf"
+                },
+                {
+                    "path": "settings\/my-upgrade-5.0.0b1-5.0.0rc1.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 190,
+                    "sha1": "19697b0e9cf19be5f9ad665a6537459bfb7a17b6"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.0.0-4.0.1.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 704,
+                    "sha1": "e0464d6e03ed95450b2cb0ef77e28f4734ea560f"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.1.3-4.1.4.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 456,
+                    "sha1": "3b58163506ef6778d66c7d227e7263417c5f4169"
+                },
+                {
+                    "path": "settings\/my-upgrade-4.10.4-4.10.5.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 586,
+                    "sha1": "a3daab344d282459f548a85e9d31607181aef422"
+                },
+                {
+                    "path": "Form",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 256,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Admin",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Admin\/Settings",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Admin\/Settings\/Global.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 2454,
+                    "sha1": "c34f3116d4a3e7feb541f27e2d64b4014c38a42d"
+                },
+                {
+                    "path": "Form\/Admin\/Settings\/Level.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 8431,
+                    "sha1": "6f3d553c873583ba2b4c4840bc52470fb882012f"
+                },
+                {
+                    "path": "Form\/Admin\/Widget",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Admin\/Widget\/HomePoll.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 819,
+                    "sha1": "df6cc660b93ed0d126f43670e754474d584a3b60"
+                },
+                {
+                    "path": "Form\/Create.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 7639,
+                    "sha1": "8266675cf94f85690fce14dcd94d87e6d4c664f1"
+                },
+                {
+                    "path": "Form\/Search.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1802,
+                    "sha1": "827efa5b9ad73dbf4b54f300c50762721e42a260"
+                },
+                {
+                    "path": "Form\/Delete.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1482,
+                    "sha1": "3d7eba9565fc6a9f449d483bf6a0b4a67241d13e"
+                },
+                {
+                    "path": "Form\/Edit.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1007,
+                    "sha1": "8f010dfccb466d3f985e93414f58869ffa107e18"
+                },
+                {
+                    "path": "Form\/CoverPhoto",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/CoverPhoto\/Cover.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1069,
+                    "sha1": "e366de7457e739562433fab0f6705720579ba6da"
+                },
+                {
+                    "path": "externals",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 192,
+                    "sha1": null
+                },
+                {
+                    "path": "externals\/images",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "externals\/images\/nophoto_poll_thumb_icon.png",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1539,
+                    "sha1": "23cf5571ac6dd2e39fd637024b654561c551bc9d"
+                },
+                {
+                    "path": "externals\/images\/nophoto_poll_thumb_main.png",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1987,
+                    "sha1": "10ca4e353d2aeb8ff4debc33a8b084401a00d2a3"
+                },
+                {
+                    "path": "externals\/images\/nophoto_poll_thumb_profile.png",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1987,
+                    "sha1": "10ca4e353d2aeb8ff4debc33a8b084401a00d2a3"
+                },
+                {
+                    "path": "externals\/styles",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "externals\/styles\/admin",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "externals\/styles\/admin\/main.css",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1078,
+                    "sha1": "15d61f46432c26e97dc61d2e11a2806526e7ff2b"
+                },
+                {
+                    "path": "externals\/styles\/main.css",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 8466,
+                    "sha1": "b036d9b0e06088da6cc76ef1fcbf8bd534d22424"
+                },
+                {
+                    "path": "externals\/styles\/mobile.css",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 5383,
+                    "sha1": "b37844b2482203c79056e61457a5da2a1e7de5a2"
+                },
+                {
+                    "path": "externals\/scripts",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "externals\/scripts\/core.js",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 4378,
+                    "sha1": "40e8c297782b13ea4370bf24cbe56b81c8f253c0"
+                },
+                {
+                    "path": "externals\/.htaccess",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1042,
+                    "sha1": "6c835f103d253edf70bfd5ba2430ebe3fa8cacdd"
+                },
+                {
+                    "path": "Plugin",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "Plugin\/Menus.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 3049,
+                    "sha1": "fa7c9a52ed99fa07da9d2ce0083784525f82842e"
+                },
+                {
+                    "path": "Plugin\/Job",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Plugin\/Job\/Maintenance",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Plugin\/Job\/Maintenance\/RebuildPrivacy.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 4032,
+                    "sha1": "1965cb9d8e67fa8852c5e4579d412b7b8e713290"
+                },
+                {
+                    "path": "Plugin\/Core.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1445,
+                    "sha1": "24886de9fa86e0b79187db7c7249f590528b1c40"
+                },
+                {
+                    "path": "Bootstrap.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 657,
+                    "sha1": "5ebd443c28e1cc7ad60182afd3ff3a202fe2c48c"
+                },
+                {
+                    "path": "Model",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 192,
+                    "sha1": null
+                },
+                {
+                    "path": "Model\/DbTable",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 224,
+                    "sha1": null
+                },
+                {
+                    "path": "Model\/DbTable\/Votes.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 520,
+                    "sha1": "90ef25edbf334818aa45fb5f5341b0d09cdca4f8"
+                },
+                {
+                    "path": "Model\/DbTable\/Options.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 524,
+                    "sha1": "b0d21504f6611e926ff7beb0d3069b89b45e0829"
+                },
+                {
+                    "path": "Model\/DbTable\/Albums.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 583,
+                    "sha1": "ffc472b016212ef5ec6c56d9d01e61c95846c2a9"
+                },
+                {
+                    "path": "Model\/DbTable\/Photos.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1673,
+                    "sha1": "6eabac3d73657bd88aaff0ce7f69d41fae243b2f"
+                },
+                {
+                    "path": "Model\/DbTable\/Polls.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 9270,
+                    "sha1": "f657c246c26bd7e97754eb3a189f644f6151cc6c"
+                },
+                {
+                    "path": "Model\/Photo.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 6803,
+                    "sha1": "4402505298842f36047d6170173d830b39d4735d"
+                },
+                {
+                    "path": "Model\/Poll.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 12848,
+                    "sha1": "cc0d311bc06a274387c0f63659d177c1d4ddfb31"
+                },
+                {
+                    "path": "Model\/Album.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1729,
+                    "sha1": "aa583e1073cb92a4c81624c0f4951f1a6529b150"
+                },
+                {
+                    "path": "View",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "View\/Helper",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "View\/Helper\/VoteHash.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1003,
+                    "sha1": "13707e4947ad3f4b24cacccb0fee216880bc5fd8"
+                },
+                {
+                    "path": "Api",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Api\/Core.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 510,
+                    "sha1": "8a991ab8804cda71e4cdc0b51f071e537c357b31"
+                },
+                {
+                    "path": "controllers",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 224,
+                    "sha1": null
+                },
+                {
+                    "path": "controllers\/CoverphotoController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 23007,
+                    "sha1": "2ebff244a37d0a98dae29055a180468a577300f9"
+                },
+                {
+                    "path": "controllers\/AdminManageController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 3197,
+                    "sha1": "0bcb3cf9d0df832d3b1abc43714bf7a53327a14e"
+                },
+                {
+                    "path": "controllers\/PollController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 14195,
+                    "sha1": "87dae47239bb54215dee6ecfad43ee89d594d3e0"
+                },
+                {
+                    "path": "controllers\/IndexController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 11587,
+                    "sha1": "0dafa9d9b1b94002e7c5f907a296c524ef08db4e"
+                },
+                {
+                    "path": "controllers\/AdminSettingsController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 3271,
+                    "sha1": "9ecf5544b7ef5e8afe58641598f1ffc2a5e9d7e3"
+                },
+                {
+                    "path": "views",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 256,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/index",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 192,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/index\/create.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 2684,
+                    "sha1": "55056188e0bd48f75526b6ac4bb3e1c134353229"
+                },
+                {
+                    "path": "views\/scripts\/index\/list.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 665,
+                    "sha1": "54287a453960269bb561ccd2268aeae568adea4a"
+                },
+                {
+                    "path": "views\/scripts\/index\/manage.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 4116,
+                    "sha1": "0f3fcaf512efe04456cfdebdae817286d21bdfb5"
+                },
+                {
+                    "path": "views\/scripts\/index\/browse.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 2348,
+                    "sha1": "cc648e31ec96d39efdaa018a91e3a8146d95b3a9"
+                },
+                {
+                    "path": "views\/scripts\/_poll.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 6334,
+                    "sha1": "41a05b3a623feb845426ff9a4e92c004fc7a10d1"
+                },
+                {
+                    "path": "views\/scripts\/admin-settings",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/admin-settings\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 680,
+                    "sha1": "b4c5aa3db57ed5c847f267b2953fa5947ba20b19"
+                },
+                {
+                    "path": "views\/scripts\/admin-settings\/placeholder.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 643,
+                    "sha1": "7c5cd6b42cf75355a69d9c9424ce82be4a6a214b"
+                },
+                {
+                    "path": "views\/scripts\/admin-settings\/level.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 843,
+                    "sha1": "adcf245f77750d3e51a35058478b7288e8dec275"
+                },
+                {
+                    "path": "views\/scripts\/admin-manage",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/admin-manage\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 3771,
+                    "sha1": "bc8dc7b57eaedfbbe2c6eee5c1e65a7ab9a06ece"
+                },
+                {
+                    "path": "views\/scripts\/admin-manage\/delete.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1105,
+                    "sha1": "f3586737d48c45476fd7ac9e90541574f9d3ecb0"
+                },
+                {
+                    "path": "views\/scripts\/admin-manage\/placeholder.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 643,
+                    "sha1": "7c5cd6b42cf75355a69d9c9424ce82be4a6a214b"
+                },
+                {
+                    "path": "views\/scripts\/coverphoto",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 224,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/coverphoto\/get-main-photo.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 3924,
+                    "sha1": "6aaa0beedad6c7b0f49d683046595acf82cb4a36"
+                },
+                {
+                    "path": "views\/scripts\/coverphoto\/remove-cover-photo.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1533,
+                    "sha1": "99f93781f9270fca6c32cabb531de8582b90380a"
+                },
+                {
+                    "path": "views\/scripts\/coverphoto\/get-cover-photo.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 7528,
+                    "sha1": "5d898985bfca24563e66b28dbffc62b383b8abe4"
+                },
+                {
+                    "path": "views\/scripts\/coverphoto\/upload-cover-photo.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1313,
+                    "sha1": "40029fafe4a9732317ca81ba60dc7958cdf37d04"
+                },
+                {
+                    "path": "views\/scripts\/coverphoto\/choose-from-albums.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 4591,
+                    "sha1": "12555410121c2ad53d67ee5e8cdf0ec61ec0214e"
+                },
+                {
+                    "path": "views\/scripts\/poll",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/poll\/view.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1262,
+                    "sha1": "05f4fc6d06d3c0841f7f75621eb60b16cf680c5b"
+                },
+                {
+                    "path": "views\/scripts\/poll\/delete.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 347,
+                    "sha1": "26f32d74b68e4efb8fddc96ae7410e1805098829"
+                },
+                {
+                    "path": "views\/scripts\/poll\/edit.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 862,
+                    "sha1": "fc5da7f4e0f88063db3b7b34dd0942cce97b58c1"
+                },
+                {
+                    "path": "widgets",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 320,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/profile-polls",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/profile-polls\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 3429,
+                    "sha1": "cc7bb0081d95d1dd4c91e0874a90929782734e99"
+                },
+                {
+                    "path": "widgets\/profile-polls\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1862,
+                    "sha1": "03854d75242b47d842f3c1562b642fb3ce6fdff1"
+                },
+                {
+                    "path": "widgets\/browse-search",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/browse-search\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 208,
+                    "sha1": "5a31274b93141b348e3d966fbb8f7acf277babad"
+                },
+                {
+                    "path": "widgets\/browse-search\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1288,
+                    "sha1": "db98d70f3d38c6e85c476234754a35f98889e23e"
+                },
+                {
+                    "path": "widgets\/list-recent-polls",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/list-recent-polls\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1498,
+                    "sha1": "8fa91c09abad19e9aff1ab8cc136b0e80a52f02d"
+                },
+                {
+                    "path": "widgets\/list-recent-polls\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1911,
+                    "sha1": "f36a1e951a848f48de24423a2191fb73044d55eb"
+                },
+                {
+                    "path": "widgets\/home-poll",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/home-poll\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1200,
+                    "sha1": "54c82e8cc76e52381f7b8f0c52f27368fa73e05d"
+                },
+                {
+                    "path": "widgets\/home-poll\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1873,
+                    "sha1": "db98ccb2fc5826eeab80e4d09dc10a72754f4aac"
+                },
+                {
+                    "path": "widgets\/home-poll\/admin.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 6880,
+                    "sha1": "5a316d6850df66287b36a1707242ffa86468f344"
+                },
+                {
+                    "path": "widgets\/cover-photo",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/cover-photo\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 3857,
+                    "sha1": "cbee1db5610f89f20b877ac2547f134ebec16aea"
+                },
+                {
+                    "path": "widgets\/cover-photo\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2144,
+                    "sha1": "caa4f4c0c1a9b5db88591bc828866ff94ff9fe0f"
+                },
+                {
+                    "path": "widgets\/list-popular-polls",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/list-popular-polls\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 2091,
+                    "sha1": "771dfbe7da5a479dbde6e31e0238c8e8d4fc3150"
+                },
+                {
+                    "path": "widgets\/list-popular-polls\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 1798,
+                    "sha1": "30670c7ec8c2789c84485fdf57c049b4087114a5"
+                },
+                {
+                    "path": "widgets\/browse-menu-quick",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/browse-menu-quick\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 272,
+                    "sha1": "13fa164e7bca3d55c3015cf51214e75785618753"
+                },
+                {
+                    "path": "widgets\/browse-menu-quick\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 853,
+                    "sha1": "d0fce1812a993d094f6141a2c71d4e3c5af38768"
+                },
+                {
+                    "path": "widgets\/browse-menu",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/browse-menu\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 287,
+                    "sha1": "1af87aa99f9f7d573caa7d2a5ae3eb1e0dd9459c"
+                },
+                {
+                    "path": "widgets\/browse-menu\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0755",
+                    "size": 851,
+                    "sha1": "0169b4690746657b9bfc327d43aad60d8bd4a11b"
+                }
+            ]
+        },
+        "application\/languages\/en\/poll.csv": {
+            "type": "file",
+            "path": "application\/languages\/en\/poll.csv",
+            "structure": {
+                "path": "poll.csv",
+                "dir": false,
+                "file": true,
+                "perms": "0755",
+                "size": 9189,
+                "sha1": "c773db95c97c2f0d5812c7b61b189bec1732e9e6"
+            }
+        }
+    }
+}

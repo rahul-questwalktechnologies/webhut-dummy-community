@@ -1,0 +1,12 @@
+#sitepageevent-wrapper {
+   display: none; 
+}
+.layout_sitepageevent_profile_options ul li a {
+   background-repeat: no-repeat;
+   background-position: left center;
+   padding-left: 21px;
+}
+.dark_mode #event_create_form {
+   padding: 20px;
+   box-sizing: border-box;
+}

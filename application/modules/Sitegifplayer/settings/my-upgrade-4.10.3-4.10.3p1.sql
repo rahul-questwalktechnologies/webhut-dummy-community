@@ -1,0 +1,1 @@
+UPDATE  `engine4_authorization_permissions` SET  `name` =  'allow_gifcomment' WHERE `name` = 'allow_gif_comment';

@@ -1,0 +1,1 @@
+INSERT IGNORE INTO engine4_sitehashtag_contents (module_name, resource_type, enabled) VALUES ('siteqa', 'siteqa_question', 1);

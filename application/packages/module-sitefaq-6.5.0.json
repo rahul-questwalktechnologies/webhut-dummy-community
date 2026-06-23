@@ -1,0 +1,2923 @@
+{
+  "type": "module",
+  "name": "sitefaq",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Sitefaq",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:56:49 +0000",
+  "title": "FAQs, Knowledgebase, Tutorials & Help Center Plugin",
+  "description": "FAQs, Knowledgebase, Tutorials & Help Center Plugin",
+  "thumb": "application\/modules\/Sitefaq\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:56:49 +0000",
+    "title": "FAQs, Knowledgebase, Tutorials & Help Center Plugin",
+    "description": "FAQs, Knowledgebase, Tutorials & Help Center Plugin",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Sitefaq\/settings\/install.php",
+    "class": "Sitefaq_Installer",
+    "priority": 100
+  },
+  "dependencies": {
+    "module-core": {
+      "type": "module",
+      "name": "core",
+      "guid": "module-core",
+      "minVersion": "4.10.3",
+      "maxVersion": null,
+      "excludeExcept": null
+    }
+  },
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Sitefaq": {
+      "type": "directory",
+      "path": "application\/modules\/Sitefaq",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/AdminFieldsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2452,
+          "sha1": "0282606de8478f772c7d22dcb459ed9b6c9adeb9"
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 55756,
+          "sha1": "ff49d5b14ea8703f0ebeace159449678a66eca1e"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24725,
+          "sha1": "e83edcb5042066f5241f338b5a36f54ee77927f8"
+        },
+        {
+          "path": "controllers\/AdminSiteFaqController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10055,
+          "sha1": "658e9c125e33a84a666e2a7126119b4dbe75ebad"
+        },
+        {
+          "path": "controllers\/InstallController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1754,
+          "sha1": "f2099cfdd24b3183f75152e05dfc5b5e340fbed9"
+        },
+        {
+          "path": "controllers\/AdminImportController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 28201,
+          "sha1": "c15478482af5d9bd287cd63186a5392517760d18"
+        },
+        {
+          "path": "controllers\/AdminQuestionController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6516,
+          "sha1": "f86a3218df92dd35aa496b5c7b450479933b249c"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-view-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-view-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 863,
+          "sha1": "bb5cfadf428812853c01375fac5f37596a71ad68"
+        },
+        {
+          "path": "widgets\/featured-view-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 797,
+          "sha1": "43560b43ebdf35a207297a782c937cf12d155e45"
+        },
+        {
+          "path": "widgets\/mobi-home-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/mobi-home-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3391,
+          "sha1": "d07fc0a232176240521e9358f9a42412a82f2535"
+        },
+        {
+          "path": "widgets\/mobi-home-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2380,
+          "sha1": "2fc3a73663b658c3bc7bb35bda96474a52b27cc6"
+        },
+        {
+          "path": "widgets\/search-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/search-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5273,
+          "sha1": "7664638c418d57b888c987bc0e6bf5f9c64091e6"
+        },
+        {
+          "path": "widgets\/search-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9357,
+          "sha1": "05df60d1b315f658cba80786917fe0c340934bc1"
+        },
+        {
+          "path": "widgets\/options-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/options-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 741,
+          "sha1": "a7a54c5ef7a3fcad6811f5455fbadd4372668688"
+        },
+        {
+          "path": "widgets\/options-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 494,
+          "sha1": "1ddc792bad37212a470d8477839f595166971d73"
+        },
+        {
+          "path": "widgets\/ratings-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/ratings-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1628,
+          "sha1": "a89af3a5e45e5d4f3e73999f7304f39982171998"
+        },
+        {
+          "path": "widgets\/ratings-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5852,
+          "sha1": "1a595a42552395dd0d79e9c334a0384c2c3cea2e"
+        },
+        {
+          "path": "widgets\/manage-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/manage-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6475,
+          "sha1": "11ec25788462d8a25f4eb39c5ac3313d085ef51e"
+        },
+        {
+          "path": "widgets\/manage-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5910,
+          "sha1": "b6d0684875f297ec79c68f427f1710fd8e9f7b40"
+        },
+        {
+          "path": "widgets\/create-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/create-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 827,
+          "sha1": "682232ce635d0d2d5aa453dc0408dea4f1f4a780"
+        },
+        {
+          "path": "widgets\/create-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 589,
+          "sha1": "b36611eeb232b4c4a68181ca2c31819ef8e1982c"
+        },
+        {
+          "path": "widgets\/tagcloud-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/tagcloud-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2542,
+          "sha1": "94bf004b1e440509abd716c829585fbba2290019"
+        },
+        {
+          "path": "widgets\/tagcloud-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3135,
+          "sha1": "49c4d3e201c0bbe2a0d656d617d01ef7471b820a"
+        },
+        {
+          "path": "widgets\/sitefaq-view-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitefaq-view-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6194,
+          "sha1": "19c5b7093f3f73825cf357c9a81659c1c7b5d033"
+        },
+        {
+          "path": "widgets\/sitefaq-view-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5199,
+          "sha1": "478965991cd486574e9dc2973c4b8a8ab6009f25"
+        },
+        {
+          "path": "widgets\/related-faqs-view-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/related-faqs-view-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2750,
+          "sha1": "199f590555e0f7b84f2e467bbccded4d538a24eb"
+        },
+        {
+          "path": "widgets\/related-faqs-view-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2411,
+          "sha1": "1cea720e0f251ab7ff16375d8d8777f9a1c2146f"
+        },
+        {
+          "path": "widgets\/information-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/information-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1552,
+          "sha1": "bd357f5f3bac23ba80d30b012e25cf70a5dbc3b2"
+        },
+        {
+          "path": "widgets\/information-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3164,
+          "sha1": "7901f3e2d768b10e39a38593c758d8f6d38754c4"
+        },
+        {
+          "path": "widgets\/sidebar-categories-view-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sidebar-categories-view-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4948,
+          "sha1": "07be0e179b934dfa5b7e275146b144a56f39b41e"
+        },
+        {
+          "path": "widgets\/sidebar-categories-view-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11145,
+          "sha1": "c88efe3a5ef427d3aee8c305fb0a79e7cde1bc56"
+        },
+        {
+          "path": "widgets\/sitefaq-owner-photo-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitefaq-owner-photo-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 747,
+          "sha1": "7dab284d7ce772b135ada16cbf27540f94aaf2df"
+        },
+        {
+          "path": "widgets\/sitefaq-owner-photo-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 589,
+          "sha1": "b870024f78878448445612ba70d3dad88d74b8ea"
+        },
+        {
+          "path": "widgets\/sidebar-categories-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sidebar-categories-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5226,
+          "sha1": "e51e9e6bfbf3eb29af7ba0665091e636afbf8dca"
+        },
+        {
+          "path": "widgets\/sidebar-categories-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13775,
+          "sha1": "47f48d9884166d3ce4da4ce5c83a194ebac43906"
+        },
+        {
+          "path": "widgets\/search-box-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/search-box-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1951,
+          "sha1": "d7102df8bdfee4a9160451a2b9a14533c3600e9c"
+        },
+        {
+          "path": "widgets\/search-box-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4715,
+          "sha1": "0de32da76d36c075d04dcf5cbd8c9d00a1fbe534"
+        },
+        {
+          "path": "widgets\/browse-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/browse-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10377,
+          "sha1": "4004dd33ad710af6c82d2171c39935638913b1d6"
+        },
+        {
+          "path": "widgets\/browse-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 23085,
+          "sha1": "b36a97222075eff3af81c140302ea52ec6308bbf"
+        },
+        {
+          "path": "widgets\/mobi-search-box-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/mobi-search-box-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1835,
+          "sha1": "e92af33da188dffc6781f48ff8c2304ef3b496bc"
+        },
+        {
+          "path": "widgets\/mobi-search-box-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 942,
+          "sha1": "00bc740315d595059c06975bde6ed1efd916e523"
+        },
+        {
+          "path": "widgets\/mobi-browse-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/mobi-browse-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4691,
+          "sha1": "879419125750174cf77390bcbfa56105cf5dd2b6"
+        },
+        {
+          "path": "widgets\/mobi-browse-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4665,
+          "sha1": "da2322d65ce564a0cddf4d9ad83603868bad035a"
+        },
+        {
+          "path": "widgets\/categories-faqs-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/categories-faqs-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5232,
+          "sha1": "32b12b3f53e6b41ca5fc65dcaa23c5339c2021c4"
+        },
+        {
+          "path": "widgets\/categories-faqs-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11897,
+          "sha1": "14c4af53230310a47d5327c3a07b041e37471514"
+        },
+        {
+          "path": "widgets\/socialshare-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/socialshare-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1821,
+          "sha1": "dd1b849b315df8fdd04098fe8333a7d46faf3be6"
+        },
+        {
+          "path": "widgets\/socialshare-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 384,
+          "sha1": "19f063a0a849b6a916eb12c335ebd985a03cfffd"
+        },
+        {
+          "path": "widgets\/navigation-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/navigation-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1722,
+          "sha1": "dbea4708a8ec70020e2230e6c33b538f7f1ade31"
+        },
+        {
+          "path": "widgets\/navigation-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 510,
+          "sha1": "22791b0233445d82410b8807cac0a2c05c2105d6"
+        },
+        {
+          "path": "widgets\/faqs-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/faqs-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3127,
+          "sha1": "be2acb285d1154d9831756106cd32968446e46b3"
+        },
+        {
+          "path": "widgets\/faqs-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3467,
+          "sha1": "c600abfd6f3fbe87cf81c7a502cfedcbdf32a81b"
+        },
+        {
+          "path": "widgets\/zero-sitefaqs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/zero-sitefaqs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1685,
+          "sha1": "31165b0fd2a2801b4373450e2d29af11cf2b0451"
+        },
+        {
+          "path": "widgets\/zero-sitefaqs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 719,
+          "sha1": "d14c737cc34f9955d6cecde0c6926969e100ea49"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/style_sitefaq.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15774,
+          "sha1": "a7d3534ac4e3e80ed2bf525c5a2cbd7bf5e33695"
+        },
+        {
+          "path": "externals\/styles\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5045,
+          "sha1": "0b6bace410e85cb65ae35b5c1da66721ee277818"
+        },
+        {
+          "path": "externals\/styles\/style_sitefaq_print.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3152,
+          "sha1": "155fffc05021d3e21ff081e30428c58e6ae11bbe"
+        },
+        {
+          "path": "externals\/styles\/mobile.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1899,
+          "sha1": "b43eee028e3160b0e94e3a513d53bbf18ebf5851"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2290,
+          "sha1": "5481ee0a593c13c4a3cbb9e08ebb6df46f86b20f"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/smcore.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1863,
+          "sha1": "16b8ddcc4be075f5bce5e47da7329e4daee5f9ab"
+        },
+        {
+          "path": "externals\/scripts\/core.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3642,
+          "sha1": "7a7c199438d80bd1ba27b38f1f903d8735c983fe"
+        },
+        {
+          "path": "externals\/scripts\/categories.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5850,
+          "sha1": "cf9977241608efa595f8cef53559e0f253ff6a01"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/spinner.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1849,
+          "sha1": "dcabdd743fd3e9d7bd5647abeb86e66a3e6f9597"
+        },
+        {
+          "path": "externals\/images\/plus.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 434,
+          "sha1": "57ff0a62140b172440f74e423e16d4ae9dedbc4c"
+        },
+        {
+          "path": "externals\/images\/cross.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 547,
+          "sha1": "4dbacb84d044266a36ed527ffcd413c4318b5a10"
+        },
+        {
+          "path": "externals\/images\/forum.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3253,
+          "sha1": "40f718b8f65f9ad0d8aa9dd648a9dfc293fffa04"
+        },
+        {
+          "path": "externals\/images\/publish.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 520,
+          "sha1": "2434554f9f5f11abab641ff44812030e042052e0"
+        },
+        {
+          "path": "externals\/images\/star-img.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 684,
+          "sha1": "cb679d3916cb7a1c93ce9a90be058e6ceff960b0"
+        },
+        {
+          "path": "externals\/images\/search_faq.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1332,
+          "sha1": "5a609b3985aad3ecbe5ad28dbca4bb2695c9f74c"
+        },
+        {
+          "path": "externals\/images\/search-icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 297,
+          "sha1": "37f7218f5ef3bfad75a459578ada32138b66e8cf"
+        },
+        {
+          "path": "externals\/images\/star_big_half.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 630,
+          "sha1": "ae54130cbe91d76c5d0be719d64a0721daac41d4"
+        },
+        {
+          "path": "externals\/images\/thumbsup-disable.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 234,
+          "sha1": "35cf55494b125d6a05f231bc2fc658287de1ee40"
+        },
+        {
+          "path": "externals\/images\/import.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 596,
+          "sha1": "bfacd08b0610d36cb10595b57cba72b73b99aec0"
+        },
+        {
+          "path": "externals\/images\/minus.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 343,
+          "sha1": "7088ea9c6a21415fb22e7aaf9fec36eda462af09"
+        },
+        {
+          "path": "externals\/images\/help-icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 689,
+          "sha1": "326c71e2d0f7246a000bbd2a2b33edb427f01b77"
+        },
+        {
+          "path": "externals\/images\/thumbsup.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 268,
+          "sha1": "acdeab589a6a1b3afb0be8963dd24886c1d3ae3d"
+        },
+        {
+          "path": "externals\/images\/approved.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1012,
+          "sha1": "5c19528232d7dca4d2eb8eb55064f6d4bdcc3e69"
+        },
+        {
+          "path": "externals\/images\/star_big_disabled.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 524,
+          "sha1": "139c5041f36b423933ea961b66214d63701798d6"
+        },
+        {
+          "path": "externals\/images\/unfeatured.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 567,
+          "sha1": "ad234dcdd0a9e13200acb8681e1cec70d6a8a933"
+        },
+        {
+          "path": "externals\/images\/folder_open_yellow.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 118,
+          "sha1": "6ff05cf88c16180835bd1cc9fcc709702f3fcdda"
+        },
+        {
+          "path": "externals\/images\/folder_open_green.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 118,
+          "sha1": "f9d090e5b65f4874dfa757fce762aeb5e84a78a8"
+        },
+        {
+          "path": "externals\/images\/thumbsdown-disable.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 248,
+          "sha1": "24c64d3a9a56cf8fff8058d393f1057f00c3c9ba"
+        },
+        {
+          "path": "externals\/images\/faq-delete.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 579,
+          "sha1": "0c82ce03d194c99604de8e38aa3304f03b8a8878"
+        },
+        {
+          "path": "externals\/images\/featured.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 499,
+          "sha1": "bf7ffa625cb2a1a990d792bd3fb42bd6d1e85cf6"
+        },
+        {
+          "path": "externals\/images\/feedback.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 661,
+          "sha1": "88374f1196500a5138957a0fcbd0f28c753ed1bb"
+        },
+        {
+          "path": "externals\/images\/category_icons",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/category_icons\/report_abuse_or_policy_violation.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1345,
+          "sha1": "7c09f69eb2ee85611afa94ada72f865b9834c3f9"
+        },
+        {
+          "path": "externals\/images\/category_icons\/general.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 864,
+          "sha1": "f4cd2661c458635ba6235c9d8f25433d6ab70691"
+        },
+        {
+          "path": "externals\/images\/category_icons\/my_community_basics.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1136,
+          "sha1": "43a80ef2e810000b01ba8cae2392c524e53d5de4"
+        },
+        {
+          "path": "externals\/images\/category_icons\/login_with_your_facebook_account.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 916,
+          "sha1": "7dea11e4630899365ec532686603e363e6e3d2ed"
+        },
+        {
+          "path": "externals\/images\/category_icons\/category.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 214,
+          "sha1": "828a602a23a0aea19c846aeeb5c3b38eacfd1e35"
+        },
+        {
+          "path": "externals\/images\/category_icons\/login_with_other_services.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 825,
+          "sha1": "25efc21f10b3ebee3f82ec7907482be840aa1827"
+        },
+        {
+          "path": "externals\/images\/category_icons\/design_your_ads.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1087,
+          "sha1": "89880c6b5dfe57a0827cf584cfb5d39b3a22782f"
+        },
+        {
+          "path": "externals\/images\/category_icons\/learn_about_my_community.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 686,
+          "sha1": "d5a3ea8c0c8b91cb5d51c3d0e588be174e334df8"
+        },
+        {
+          "path": "externals\/images\/category_icons\/surface_safety_and_privacy_concerns.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 716,
+          "sha1": "174de3b6c01a7c6a8d38e928d5988e4db9c92ec5"
+        },
+        {
+          "path": "externals\/images\/category_icons\/communication_and_notification.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1357,
+          "sha1": "24fdac9dc19302a789870723ea8520c35e15c853"
+        },
+        {
+          "path": "externals\/images\/category_icons\/use_mobile.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 690,
+          "sha1": "b66cfd67adf019fc82047ea47d79051cfc09c4fb"
+        },
+        {
+          "path": "externals\/images\/category_icons\/stay_connected_with_online_friends.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 944,
+          "sha1": "cca6d95bea14ad731b1ebf4bb6c0bfd208b53bc1"
+        },
+        {
+          "path": "externals\/images\/category_icons\/ads_and_sponsored_stories.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 872,
+          "sha1": "47a773197dd1fe93ac3b0d6bd20a154a06411c78"
+        },
+        {
+          "path": "externals\/images\/category_icons\/get_help_logging_in.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 654,
+          "sha1": "628c12f1cedb3750f7db8a653f6a4392581c1679"
+        },
+        {
+          "path": "externals\/images\/category_icons\/login_with_your_twitter_account.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 615,
+          "sha1": "36fcba9860edc351368d51752314e07ca60786c1"
+        },
+        {
+          "path": "externals\/images\/category_icons\/explore_popular_features.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 555,
+          "sha1": "249059910aa449c060e8aef69c3ea1af8e770121"
+        },
+        {
+          "path": "externals\/images\/category_icons\/ads_and_business_solutions.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1099,
+          "sha1": "2a265bb010796dac5ccec3dc40fbf85342dbc889"
+        },
+        {
+          "path": "externals\/images\/category_icons\/something_is_not_working.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 857,
+          "sha1": "af1e543edc89916a8c9ce85185aebbe1642f3b9d"
+        },
+        {
+          "path": "externals\/images\/category_icons\/get_help_with_account_settings.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1017,
+          "sha1": "166108478e6d9a485ffc4290d3769ae4403e50f7"
+        },
+        {
+          "path": "externals\/images\/category_icons\/build_your_brand_with_pages.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 204,
+          "sha1": "3bcd78434d5875efce027a8524b67c9a57d48100"
+        },
+        {
+          "path": "externals\/images\/category_icons\/trouble_receiving_email_notifications.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 488,
+          "sha1": "d21347c45de7c84183a19bc75a794ec9e1283a25"
+        },
+        {
+          "path": "externals\/images\/category_icons\/learn_how_to_address_abuse.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 656,
+          "sha1": "94d4c574ef40b79c03001022bf4b74695677072a"
+        },
+        {
+          "path": "externals\/images\/category_icons\/report_a_broken_feature.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 628,
+          "sha1": "244863a37a84066bfe5cdc62115a15aebb5b5a82"
+        },
+        {
+          "path": "externals\/images\/category_icons\/manage_your_account.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 757,
+          "sha1": "e0f601bb89efe70d6781ab14e5554fad73cc568d"
+        },
+        {
+          "path": "externals\/images\/category_icons\/report_a_violation.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 613,
+          "sha1": "c1233071399cc6de7f88df949d8181c03c7b4c6c"
+        },
+        {
+          "path": "externals\/images\/category_icons\/targeting.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 742,
+          "sha1": "1765d41bdb860d114ad2929cfe1c7be0dcbd1499"
+        },
+        {
+          "path": "externals\/images\/category_icons\/advertising.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1088,
+          "sha1": "e96925cb7acadee5c43f46cb0635f5fc60ace3ca"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9258,
+          "sha1": "f1ca5cda3d3cc9afbed7264d02734da8cb4a301d"
+        },
+        {
+          "path": "externals\/images\/btn-bg.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 162,
+          "sha1": "066c220c6e2a32fe7aab60f7eb2f21ad65c2607a"
+        },
+        {
+          "path": "externals\/images\/nophoto_faq_thumb_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4588,
+          "sha1": "b5bd043e2e9f6a71379f8b3f31d793f918f812ab"
+        },
+        {
+          "path": "externals\/images\/loading.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 878,
+          "sha1": "54fc32753d51a95f7c61b10f0b8a0bfa1b2a2e57"
+        },
+        {
+          "path": "externals\/images\/box-bg.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 135,
+          "sha1": "8bcac260b862280b0cd64ab73b82c3b36b9be9ca"
+        },
+        {
+          "path": "externals\/images\/printer.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 943,
+          "sha1": "ce6d2622e953fde61de6234fc1b1d2745e5b0d5f"
+        },
+        {
+          "path": "externals\/images\/share.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 732,
+          "sha1": "f0cb7f79953c2c37f95c2b82475e5f5906f7d341"
+        },
+        {
+          "path": "externals\/images\/lab.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 224,
+          "sha1": "122a4fca4f325b8f827c341f6ba03247c89cdde7"
+        },
+        {
+          "path": "externals\/images\/lar.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 274,
+          "sha1": "4b318e115cbcfd25b93eff9f9dcb009146849768"
+        },
+        {
+          "path": "externals\/images\/bullet-bottom.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 366,
+          "sha1": "93d992c0995094b7517096a79f186045a1c5b67b"
+        },
+        {
+          "path": "externals\/images\/success.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 537,
+          "sha1": "d0a90047653afcdac85171e6b34d599538b89773"
+        },
+        {
+          "path": "externals\/images\/disapproved.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1018,
+          "sha1": "8f57c40b6a771c8695d412ca34beac2d46a7d22d"
+        },
+        {
+          "path": "externals\/images\/faq.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 437,
+          "sha1": "7d6009baddd61b4cd528bc8c96a03b4b734a9149"
+        },
+        {
+          "path": "externals\/images\/tick.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3241,
+          "sha1": "270a7639a1a0332636aab30d3d2b3b0217deeef4"
+        },
+        {
+          "path": "externals\/images\/box-bg-2.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 135,
+          "sha1": "8cd2d25e20939f418979536b20037c3ca4026e0e"
+        },
+        {
+          "path": "externals\/images\/closebox.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1910,
+          "sha1": "6227e5d22184d5f4a01aa29aa35f92717c6e838b"
+        },
+        {
+          "path": "externals\/images\/bullet-right.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 355,
+          "sha1": "fee3b477cce1b41f53364b9b9aa66f26c4173b01"
+        },
+        {
+          "path": "externals\/images\/thumbsdown.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 229,
+          "sha1": "82d9f40f566c628bf736b27d297526d990fe9136"
+        },
+        {
+          "path": "externals\/images\/folder_closed_green.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 99,
+          "sha1": "7f3ce5beb77fc2bc4345e0657a6855d35191dfdf"
+        },
+        {
+          "path": "externals\/images\/download.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 673,
+          "sha1": "ab9dafa7b254124f27cf47bd97972a4e068ae611"
+        },
+        {
+          "path": "externals\/images\/faq-add.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 579,
+          "sha1": "19464f5a6b43072e1c530a8f5d2787f26ab18ddd"
+        },
+        {
+          "path": "externals\/images\/faq-edit.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 638,
+          "sha1": "831557ca05476edd04529a919a0309f9f33b7842"
+        },
+        {
+          "path": "externals\/images\/nophoto_faq_thumb_profile.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3620,
+          "sha1": "3ff5cb1650b30a64ba35cf1ef08f614400ca26da"
+        },
+        {
+          "path": "externals\/images\/star_big.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 670,
+          "sha1": "8fd08b1c430aa569e93d7fcd42f2f03b4ce57c02"
+        },
+        {
+          "path": "externals\/images\/arrow-top.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 186,
+          "sha1": "c0113d971655d09fb7997a643f6dc6b7153987f5"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.8.12-4.9.0.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 391,
+          "sha1": "727b59f96fb9e686a10efeb633e400ed5e5f01dc"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19807,
+          "sha1": "b6ab062d401ce06ff3abaf5155c9938b1e1fe5b5"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 43070,
+          "sha1": "725ccda91eefe5753c4f23b176f196072b8bd72f"
+        },
+        {
+          "path": "settings\/import_csvs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/import_csvs\/birthday_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1113,
+          "sha1": "7caec673c030633082b7acfa1538835f391daa5b"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessmusic_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5365,
+          "sha1": "545601877fc2e21b13d8a151a3a4208209805e84"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegrouppoll_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2612,
+          "sha1": "f9f80c6001d55ed68664b7eb91ebc31adc5e75fa"
+        },
+        {
+          "path": "settings\/import_csvs\/siteeventdocument_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4378,
+          "sha1": "67fa2b14fff4a2e6c447842cbf466bf61b9ebec3"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessevent_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5267,
+          "sha1": "78ef82e84c99f9f1f0daf611c30fcbc3604654d5"
+        },
+        {
+          "path": "settings\/import_csvs\/facebooksepage_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 949,
+          "sha1": "5a3d69697ea6e057cc9fce8e4589dfd04cbbc0fe"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessform_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2960,
+          "sha1": "81e882575a75b6022ce75c284a8f5b05398d3def"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessoffer_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3551,
+          "sha1": "19203ec8da554612c7586e4356abf6dbf03f704d"
+        },
+        {
+          "path": "settings\/import_csvs\/document_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6569,
+          "sha1": "ff7c6e530a8c6c1d2a05d500910213e9996c024d"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusiness_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18337,
+          "sha1": "27365bf10838af19ecd17b835296c547b29ceed4"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupdocument_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3882,
+          "sha1": "e81e98a015afac96fea971dde08581711935ceb2"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessvideo_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4407,
+          "sha1": "cb7b36298ca218aae98bb8b09494426c178e2c73"
+        },
+        {
+          "path": "settings\/import_csvs\/feedback_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2013,
+          "sha1": "16a32ca04689ffe46e1b03076cc619ca36d48cf1"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepageform_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2900,
+          "sha1": "2d47b78e54c4dd7bc8bbc1881bc98586942a53e1"
+        },
+        {
+          "path": "settings\/import_csvs\/group_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4655,
+          "sha1": "9e1661330bebfb8c031ed80f80319131469ad15e"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupdiscussion_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2263,
+          "sha1": "a21750dff314877ca857ab072eb1fa29de3c4758"
+        },
+        {
+          "path": "settings\/import_csvs\/poke_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1384,
+          "sha1": "ae5b359b8404891da859abd180947effe7c55af8"
+        },
+        {
+          "path": "settings\/import_csvs\/sitevideo_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1889,
+          "sha1": "b2f826a641b968c15ca027bed6f5f18e40c886fb"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagealbum_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4071,
+          "sha1": "253d9e3d53c3d1b714e9eb1e28e37a6c1d7c2b9b"
+        },
+        {
+          "path": "settings\/import_csvs\/groupdocument_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2386,
+          "sha1": "692c68e1c3452eafc33bdd1b629285e199b8c08b"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessdiscussion_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2356,
+          "sha1": "3f538ed63619f82b06a4893db18a3ab4b8f17520"
+        },
+        {
+          "path": "settings\/import_csvs\/recipe_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4043,
+          "sha1": "bebefda269f314742a998a0d464fdee921c11d09"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessmember_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3557,
+          "sha1": "e4f5ed6f0aea43e6f3ee90f11fb13cdbad21c78b"
+        },
+        {
+          "path": "settings\/import_csvs\/eventdocument_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2402,
+          "sha1": "2bacbe989164c64485a00505efa5297eb2be0c12"
+        },
+        {
+          "path": "settings\/import_csvs\/forum_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1936,
+          "sha1": "f7e85f3007ddc4db1ee098e90412e2897f3a2028"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagediscussion_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2308,
+          "sha1": "7f16fbccbf988ecfbb6dfe877fd1da1f5ec0cc48"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessnote_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4405,
+          "sha1": "a6face15317cc32893fd97440e882ccb252fabeb"
+        },
+        {
+          "path": "settings\/import_csvs\/sitestore_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13332,
+          "sha1": "37823cd0c8efe56f4141c740c88c65bc31d151ba"
+        },
+        {
+          "path": "settings\/import_csvs\/poll_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1592,
+          "sha1": "a0cf1e28c099146725c5e5da50f2a80e16c8316a"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagemember_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3471,
+          "sha1": "7f384924a5078233c6710afc5a7126d3a2964fa4"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinesspoll_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3532,
+          "sha1": "9d6db7d861abc024c21e6a7a31f9a6f2a8402e3a"
+        },
+        {
+          "path": "settings\/import_csvs\/siteeventticket_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2064,
+          "sha1": "75d4ef999ff8a2267183e623674d1a7ac3c55483"
+        },
+        {
+          "path": "settings\/import_csvs\/facebooksefeed_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2397,
+          "sha1": "28105ab337cc3223e39b71f7f0cfe3e49527b993"
+        },
+        {
+          "path": "settings\/import_csvs\/sitenews_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupmusic_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3592,
+          "sha1": "9948e16e8dc8d373eadf140257151436dd747d0d"
+        },
+        {
+          "path": "settings\/import_csvs\/sitecrowdfunding_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 16900,
+          "sha1": "345e29b1209ad34b91c6c417934ad9a04333acaa"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepage_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17608,
+          "sha1": "8ea9035ec34958c526c8766b60d1bfd0b524547f"
+        },
+        {
+          "path": "settings\/import_csvs\/sitealbum_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5068,
+          "sha1": "8ab7e1ba4020156c6b3fa0fbb84bb1e871853ee4"
+        },
+        {
+          "path": "settings\/import_csvs\/siteeventrepeat_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2558,
+          "sha1": "f5ad0254346e865b52a85138080f58dc4d59d142"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessreview_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2991,
+          "sha1": "78aca11f8d9a0739bb71b3d3a24e209f7292cbe2"
+        },
+        {
+          "path": "settings\/import_csvs\/mcard_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1582,
+          "sha1": "c4cdee2784658aa3dd40f5412037ce0f12be5a36"
+        },
+        {
+          "path": "settings\/import_csvs\/sitereview_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7559,
+          "sha1": "97065a283dad376df20f2d631b063d24039885de"
+        },
+        {
+          "path": "settings\/import_csvs\/userconnection_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2123,
+          "sha1": "7c8fdae144d7f43f6a12b93506a17ca32bbeb729"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessdocument_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6463,
+          "sha1": "29e3911dec42fc42e7eebb2d7f76c8d4ece6cc67"
+        },
+        {
+          "path": "settings\/import_csvs\/facebookse_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5385,
+          "sha1": "aa88cf70d83ecdaa52159a72a837cd6ba207c28b"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepageoffer_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3411,
+          "sha1": "44a40ead204243000784688d7f1c4e2eb9d6cb54"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupform_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2866,
+          "sha1": "a6fff7cacc36a7fa4e8f28c1311b70dc96bdd083"
+        },
+        {
+          "path": "settings\/import_csvs\/list_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4633,
+          "sha1": "f9993627bc69af44a2ba9e1cb4ca8e05e1bbc38e"
+        },
+        {
+          "path": "settings\/import_csvs\/suggestion_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6940,
+          "sha1": "fc512a7e89324ad58d60646ee0e9e52d073baab5"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupnote_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2767,
+          "sha1": "fcc3c754cc647bdf1aabd3c7cdcbf2f4dacc7275"
+        },
+        {
+          "path": "settings\/import_csvs\/siteforum_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1936,
+          "sha1": "f7e85f3007ddc4db1ee098e90412e2897f3a2028"
+        },
+        {
+          "path": "settings\/import_csvs\/advancedactivity_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17290,
+          "sha1": "a45a47b5f03f81f4d405e7a15ab33b2783c1537c"
+        },
+        {
+          "path": "settings\/import_csvs\/blog_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2615,
+          "sha1": "bceb1349c74081551bca0a3c1eb02c27e5424b65"
+        },
+        {
+          "path": "settings\/import_csvs\/siteeventinvite_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1910,
+          "sha1": "314ad40932aeec46f064811cd4a359229aa8d578"
+        },
+        {
+          "path": "settings\/import_csvs\/grouppoll_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1120,
+          "sha1": "476892b01e1e07ff647f3a6671314a0e87af4156"
+        },
+        {
+          "path": "settings\/import_csvs\/album_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6563,
+          "sha1": "43cc15e7d3e3a954c3bf0e2914ecf9b83289fa32"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagevideo_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4295,
+          "sha1": "558ca5f1806095ff2238b94c58683898eeabf211"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessalbum_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4180,
+          "sha1": "52b2cd4aad69c6e67ef0788e7ace85479c89059d"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagemusic_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5232,
+          "sha1": "b54997a3fdacbc69cba5c547b951be8744137d88"
+        },
+        {
+          "path": "settings\/import_csvs\/music_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3160,
+          "sha1": "f92ecd5c1ba176a08b5e8cf20f21b63074964a74"
+        },
+        {
+          "path": "settings\/import_csvs\/sitebusinessbadge_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1554,
+          "sha1": "1f5438463088d7ed59d60d5f16d7f426a5ae6c7e"
+        },
+        {
+          "path": "settings\/import_csvs\/sitelike_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1753,
+          "sha1": "ad5f0c37e7b19f1e4ab241edd4301ccc034c742c"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupoffer_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1991,
+          "sha1": "4f14145aa552f772737983d4fae0ffaf37a3a1f4"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagedocument_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6328,
+          "sha1": "08276d5bee8eda9a261d844150a242f2efbcbd26"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepageevent_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5133,
+          "sha1": "c01e3120137f72af623b3965cccbaf284ef02747"
+        },
+        {
+          "path": "settings\/import_csvs\/siteevent_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18616,
+          "sha1": "63698e90f6e781bd90d88c8ca4b45f1205451844"
+        },
+        {
+          "path": "settings\/import_csvs\/event_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2990,
+          "sha1": "17463fdf95777415e0591ef7fc7a52b2a623950f"
+        },
+        {
+          "path": "settings\/import_csvs\/siteestore_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9328,
+          "sha1": "ea1284102d03cc8f5867c3f5fc55eae882ee0d15"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupreview_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2160,
+          "sha1": "56f17fc3f0f8b3e0e8a6a7de9d3a4fd3044f86b6"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroup_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18552,
+          "sha1": "3db20a99c25f9ad6ffa1cef0884d249dbbf50f2e"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagebadge_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1496,
+          "sha1": "a7a91d4941a1c7e25ff585bc6e3e49ac947a6d75"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupevent_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3534,
+          "sha1": "ca505216ecca3c32419db736c2488d83ecb15028"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupbadge_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1485,
+          "sha1": "e735aab4b7e2289b0acd3538bf8090f45fd8876b"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagepoll_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3448,
+          "sha1": "3c28888300037181f9d0d95e28588cff6c2451d7"
+        },
+        {
+          "path": "settings\/import_csvs\/video_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1889,
+          "sha1": "b2f826a641b968c15ca027bed6f5f18e40c886fb"
+        },
+        {
+          "path": "settings\/import_csvs\/sitegroupvideo_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2748,
+          "sha1": "b637362d45e62c051e3523c31d5cfe63fcf14bfc"
+        },
+        {
+          "path": "settings\/import_csvs\/classified_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2520,
+          "sha1": "5e5c3df0253da4293483819c2f338a892bd5c8f7"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagenote_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4285,
+          "sha1": "5ef172b3a6a87b727fb344c8611447dfafac619f"
+        },
+        {
+          "path": "settings\/import_csvs\/sitepagereview_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2922,
+          "sha1": "b2ab343ec6865feb64afe5d6e52c47ae79526733"
+        },
+        {
+          "path": "settings\/import_csvs\/general_faqs.csv",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19960,
+          "sha1": "23b609ea870030446079a4093358a41ef81a4707"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5838,
+          "sha1": "c5457456be28f3e5d6675a0b92b9017b4719f403"
+        },
+        {
+          "path": "settings\/sitemodule_install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3114,
+          "sha1": "2b611ff3dd9d27aaed2dba9f6c91d611fc771106"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4957,
+          "sha1": "9b82e08a96f7bc3a4f1dbe517018163a31716a7b"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-import",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-import\/import-plugins-faqs.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1174,
+          "sha1": "8e7c845e9673e0de1ad9c9d39df3e06b3b7ab2a8"
+        },
+        {
+          "path": "views\/scripts\/admin-import\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8900,
+          "sha1": "f82e8e289a75b5027591d5f28214777e2e2fdd03"
+        },
+        {
+          "path": "views\/scripts\/admin-import\/import-faqs.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1371,
+          "sha1": "434505c78e2580e43cd663d6fa06a244eb57ea12"
+        },
+        {
+          "path": "views\/scripts\/admin-import\/import.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1161,
+          "sha1": "bcc31e7b4db106536e2fe9ae6986c4484eadc561"
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/question.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 621,
+          "sha1": "8658a547f8e7e99af0555ed9fba0d39d7fe4a457"
+        },
+        {
+          "path": "views\/scripts\/index\/publish.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1860,
+          "sha1": "47e7956704ced11e66099899f575e91d8cb6ffff"
+        },
+        {
+          "path": "views\/scripts\/index\/print.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4537,
+          "sha1": "bec48096a583d018baf009a7d43042b9c6696af9"
+        },
+        {
+          "path": "views\/scripts\/index\/subsub-category.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 342,
+          "sha1": "6cbda0f536cc0c35846e1c1f160c0d397102faa7"
+        },
+        {
+          "path": "views\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1086,
+          "sha1": "773627ce7ac8414e1bbc94918622af2ccfe1ebef"
+        },
+        {
+          "path": "views\/scripts\/index\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10709,
+          "sha1": "a4ebe6c78fd987085c0f55e896cb2b1066e2214b"
+        },
+        {
+          "path": "views\/scripts\/index\/sub-category.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 339,
+          "sha1": "004039602bdf91a53b872dd0a11458740c3654a3"
+        },
+        {
+          "path": "views\/scripts\/index\/upload-photo.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 369,
+          "sha1": "4aac36fedc9cff57b6b1f0a8de0043dc8bb57a2c"
+        },
+        {
+          "path": "views\/scripts\/index\/print-view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3158,
+          "sha1": "ce56f7d55276d73ce4df041c3f95ffbedd2d9c35"
+        },
+        {
+          "path": "views\/scripts\/index\/helpful.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 436,
+          "sha1": "7b687a5800a557973be3424bf21177249453fa3a"
+        },
+        {
+          "path": "views\/scripts\/index\/tagscloud.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1859,
+          "sha1": "4006b7b473355c9d50c421e28787cdb054723768"
+        },
+        {
+          "path": "views\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10865,
+          "sha1": "d32685c3b85f26eee89144933ff159367014a3a0"
+        },
+        {
+          "path": "views\/scripts\/_Subcategory.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1716,
+          "sha1": "a580c1d7ca745bba931a8d9eb027743b69f0939d"
+        },
+        {
+          "path": "views\/scripts\/admin-question",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-question\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9114,
+          "sha1": "43124afc5fa0b02d840c068438221e17aba94c9a"
+        },
+        {
+          "path": "views\/scripts\/admin-question\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1099,
+          "sha1": "dc8a4c01b2a001e03430fec25b8c2ade6f0a9fd6"
+        },
+        {
+          "path": "views\/scripts\/admin-question\/answer.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 928,
+          "sha1": "df06b8d373619ce014412ee9d2fbf979444b9a29"
+        },
+        {
+          "path": "views\/scripts\/admin-fields",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-fields\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1642,
+          "sha1": "a72959c07b9b447c080a407a942416452de95fb8"
+        },
+        {
+          "path": "views\/scripts\/helpful_content.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5645,
+          "sha1": "f31cf375174ffab061660589be05060e913df7ec"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/edit-icon.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 663,
+          "sha1": "9805e729a61134bf4b26e1ca5d4d12ed4cade3fd"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1195,
+          "sha1": "47f8ff6a3e6e0772f302b4f91799e785a11f2e31"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/delete-icon.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1246,
+          "sha1": "e154488009a1edb2d1bd05fd024ecf1ac995bd60"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/form-search.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4123,
+          "sha1": "df3b71bb6aebb5fd051cc2360c37ddb833bba7ad"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1481,
+          "sha1": "e3bd8dbd69b2e1e0fe3744e139ff98e314cb7ce5"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/add-icon.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 662,
+          "sha1": "c1520a605cd1e984b89db0321d8ea19f9795b3b1"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/categories.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21761,
+          "sha1": "d07cb54bb015cd770709841a14df4e0895cd892b"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4632,
+          "sha1": "bff36d42c5f566ce3f619a0c028629bc9bf8296f"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/option.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2934,
+          "sha1": "af3dd90b6db4d65bb581e7757a5126d3ec176b14"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/level.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 943,
+          "sha1": "0a2ec5fdabdf51a0ac18f50add3f2f97fcbb41bf"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 430,
+          "sha1": "062a0c85467ff5c890e456e22b62ac6e99ade765"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 748,
+          "sha1": "0927c3f70376dbda4530234c2ec2c16272fdd9d4"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/mapping-category.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1032,
+          "sha1": "f00c0f9843e608a84b5f83f0f0b40635e67d40ea"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/helpful-report.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4984,
+          "sha1": "7de57f6d273ba4e846fa8fe8a8e0880829bee8b7"
+        },
+        {
+          "path": "views\/scripts\/admin-site-faq",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-site-faq\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24986,
+          "sha1": "c6df097a4bbda5aa6afa3e96ba9c09bb7c1837eb"
+        },
+        {
+          "path": "views\/scripts\/admin-site-faq\/weight.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 416,
+          "sha1": "30bcb498766a6aa8ae0e2b5f50ded5d527177484"
+        },
+        {
+          "path": "views\/scripts\/admin-site-faq\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1084,
+          "sha1": "977fd83c9f85cd670c3d9468cfa0b3b67e954f7f"
+        },
+        {
+          "path": "views\/scripts\/_formImagerainbow.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1974,
+          "sha1": "b2987fe9fd0f677af638f7b4bebc27ffd0d0b2dd"
+        },
+        {
+          "path": "views\/scripts\/_formCategory.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8992,
+          "sha1": "ada772c4f477074959d28b4bca189b0409954c14"
+        },
+        {
+          "path": "views\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/_Subcategory.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4476,
+          "sha1": "a68ce344dd73cf9f43337573e86e015e4f6d742c"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/helpful_content.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7053,
+          "sha1": "1c45e96e56c695e3a4ebb0355ecce18df97317c7"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8617,
+          "sha1": "26b0553ba82264f933e6861fd4fdc0044a8d9eca"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5554,
+          "sha1": "a8c258a097a7a88b946c399c37ab1ef0beea73ea"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Template.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 35499,
+          "sha1": "dbeadfdecccc67f835dca1101b11529e663e99df"
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13353,
+          "sha1": "1d532a0bfeb6a1b619f94843eb9b6bf9366c7677"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Question.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 438,
+          "sha1": "20da78a08ba17db88cd5b91f32e74391772cff43"
+        },
+        {
+          "path": "Model\/Category.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1586,
+          "sha1": "5fd7be684b1c0429a76f7d0d39ac24289db4a327"
+        },
+        {
+          "path": "Model\/Option.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 434,
+          "sha1": "2f40e8704defe2ca90337afd233f7d13ea6d7675"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Ratings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2611,
+          "sha1": "f2845a56de371edee6a6da59b7bf56e64587b4e3"
+        },
+        {
+          "path": "Model\/DbTable\/Helps.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4185,
+          "sha1": "5667fdfb1ea61613a272e4ef29be06dc1555c9e9"
+        },
+        {
+          "path": "Model\/DbTable\/Searchformsetting.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 527,
+          "sha1": "934cd249d7c64386a799869553b635395efddaa0"
+        },
+        {
+          "path": "Model\/DbTable\/Categories.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11786,
+          "sha1": "b6f682e2cfe184f533cffffa89ce8ca70a73a345"
+        },
+        {
+          "path": "Model\/DbTable\/Questions.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 452,
+          "sha1": "064f9118c5e898ccc69a1bd5d847bc33266ea3f5"
+        },
+        {
+          "path": "Model\/DbTable\/Options.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1048,
+          "sha1": "800e331e9881421838cfcc52e2f0577bb642e224"
+        },
+        {
+          "path": "Model\/DbTable\/Faqs.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 29892,
+          "sha1": "ef08f7d5d568fbbc3c0959c8c3d10816ea022692"
+        },
+        {
+          "path": "Model\/Faq.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5809,
+          "sha1": "52643d8b71dc393ea437e05e597b95b718e85ecb"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Question.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3841,
+          "sha1": "c74d9a14adde86e5e7939aebd25c7eb5eba795c0"
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Sitefaq",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Sitefaq\/Weight.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1811,
+          "sha1": "f72ad5a579d2e9071a81b64aa81e5733235b5769"
+        },
+        {
+          "path": "Form\/Admin\/Import",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Import\/Import.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3177,
+          "sha1": "d580033af14c3d1444adbcf42f61fc8c8023c986"
+        },
+        {
+          "path": "Form\/Admin\/Import\/Pluginsfaqs.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3872,
+          "sha1": "56933cab3986b528ac3b58d2ea250a39dc83a6e4"
+        },
+        {
+          "path": "Form\/Admin\/Import\/Faqs.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6240,
+          "sha1": "bfc9613e06d3e0a13289bc7ed9abf7b7894d0a8c"
+        },
+        {
+          "path": "Form\/Admin\/Settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Addicon.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1449,
+          "sha1": "3a4e975ec318013c7c45d3c88c5d91eac7fc9a40"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Mapping.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1830,
+          "sha1": "0cbabacf48f25e7d248233ec02deea99e3570bdb"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Level.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6811,
+          "sha1": "a8d58e2c7b6196940a8f0ab573bdf433f699cfdb"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Editicon.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 512,
+          "sha1": "1169480d4e55b5b338223bf7d00ad8ae11b87c39"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Settings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5808,
+          "sha1": "9297ff7c2cda12f0f8e892e2c458f316ca8aa0c5"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1400,
+          "sha1": "50085728ec1d9e008d941384c1aac0ecfffb3936"
+        },
+        {
+          "path": "Form\/Admin\/Widget",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Widget\/Rainbow.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 669,
+          "sha1": "a7ae6c3a628b07ccb7f32c27a649148df1d49761"
+        },
+        {
+          "path": "Form\/Admin\/Question",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Question\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 833,
+          "sha1": "377564c442dcd269497902402f191d4e65d66225"
+        },
+        {
+          "path": "Form\/Admin\/Question\/Answer.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2704,
+          "sha1": "8a382491c0367a6b3dafee3d513f546e0dd1b049"
+        },
+        {
+          "path": "Form\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8435,
+          "sha1": "67d734ef14a58d2d00ad6bc0164d9ea98fdae078"
+        },
+        {
+          "path": "Form\/Search.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6222,
+          "sha1": "d7e2fef1350571e713d022f887e26b55d73f4058"
+        },
+        {
+          "path": "Form\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 897,
+          "sha1": "f74c912440f4f45754a131943882a3724b3c28ac"
+        },
+        {
+          "path": "Form\/Custom",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Custom\/Search.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2259,
+          "sha1": "09b96f7f247db8205dc05e1c2976094811c2bc7e"
+        },
+        {
+          "path": "Form\/Custom\/Fields.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1047,
+          "sha1": "53564868266e2df646c870b5377cd4a14856f3e9"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 773,
+          "sha1": "22b993a6d259ec43daba33da10933f5fe87e4a1e"
+        }
+      ]
+    },
+    "application\/languages\/en\/sitefaq.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/sitefaq.csv",
+      "structure": {
+        "path": "sitefaq.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 12192,
+        "sha1": "2a3e3d07e131f1cd059ed778766e4c63cae20a42"
+      }
+    }
+  }
+}

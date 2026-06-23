@@ -1,0 +1,571 @@
+/* $Id: main.css 2016-07-12 9:40:21Z SocialEngineAddOns Copyright 2016-2017 BigStep Technologies Pvt. Ltd. $ */
+.owl-prev {
+    left: 0;
+    position: absolute;
+    top: 40%;
+    transform: translateY(-40%);
+    z-index: 9;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    background-color: $theme_button_background_color;
+}
+.owl-next {
+    position: absolute;
+    right: 0;
+    top: 40%;
+    transform: translateY(-40%);
+    z-index: 9;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    background-color: $theme_button_background_color;
+}
+[dir="rtl"] .seaocore_icon_dislike::before {margin-right:0px;}
+[dir="rtl"] .seaocore_icon_date::before{margin-left:5px;}
+/* ACTION TYPE ICONS */
+.activity_icon_comment_document::before {
+    content:"\\f0e5";
+}
+/* ICONS */
+.icon_type_document_new::before{
+    content:"\\f0f6";
+}
+.icon_type_document_edit::before{
+    content:"\\f040";
+}
+.icon_type_document_delete::before{
+    content:"\\f056";
+}
+.item_icon_document::before,
+.icon_type_document::before{
+    content:"\\f0f6";
+}
+.icon_document_publish::before{
+    content:"\\f0ac";
+}
+.icon_document_download::before{
+    content:"\\f019";
+}
+.icon_documents_email::before{
+    content:"\\f0e0";
+}
+.document_attachment::before {
+    content: "\\f0c1";
+    font-family: 'Font Awesome 5 Free','fontawesome';
+}
+
+.document_carousel{
+    +foreground;
+}
+ul.feed .feed_attachment_document{
+    display: block;
+    overflow: hidden;
+    margin: 0px 5px 5px 0px;
+    vertical-align: top;
+}
+html[dir="rtl"] ul.feed .feed_attachment_document{
+    margin: 0px 0px 5px 5px;
+}
+ul.feed .feed_attachment_document > div > a{
+    display: block;
+    float: left;
+    margin-right: 7px;
+}
+html[dir="rtl"] ul.feed .feed_attachment_document > div > a{
+    float: right;
+    margin-right: 0px;
+    margin-left: 7px;
+}
+ul.feed .feed_attachment_document > div > a > img{
+    display: inline-block;
+    max-width: 90px;
+    max-height: 90px;
+    vertical-align: top;
+}
+ul.feed .feed_attachment_document > div > div{
+    overflow: hidden;
+}
+
+
+/*Create and Edit Document*/
+#form-upload-document div.form-label{
+    float: none;
+    margin-bottom:5px;
+    text-align: left;
+    width:auto;
+}
+#form-upload-document div.form-element{
+    clear:both;
+    max-width:690px !important;
+}
+[dir="rtl"] #form-upload-document div.form-element{
+    float:right;
+    margin-right:15px;
+}
+[dir="rtl"] #form-upload-document input[type="checkbox"], [dir="rtl"] #form-upload-document input[type="radio"]{
+    clear:right;
+}
+
+[dir="rtl"] #form-upload-document input[type="checkbox"], [dir="rtl"] #form-upload-document input[type="radio"]{
+    float:right;
+    margin-right:0;
+    margin-left:10px;
+}
+[dir="rtl"] #form-upload-document input + label{
+    float: right;
+}
+#form-upload-document #search-wrapper div.form-label{
+    display:block !important;
+}
+#form-upload-document .form-element p{
+    font-size:8pt;
+    max-width:600px;
+    margin-bottom:0px;
+    padding-bottom:0px;
+}
+#form-upload-document .defaultSkin iframe {
+    height:250px !important;
+    width: 650px !important;
+}
+#form-upload-document input + label{
+    max-width:600px;
+}
+.document_uploading_white_content{
+    display: none;	
+    position: fixed;
+    left: 40%;
+    width: 30%;
+    top:25%;
+    padding:30px 16px;
+    border:4px solid #525252;
+    background-color: #fff;	
+    z-index:1002;	
+    overflow: auto;	
+    text-align:center;
+}
+.document_uploading_black_overlay{	
+    display: none;
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    z-index:1001;
+    -moz-opacity: 0.8;
+    opacity:.50;
+    filter: alpha(opacity=50);
+}
+.document_alert-message{
+    color:#FF0000;
+    font-size:11px;
+    font-weight:normal;
+    line-height:13px;
+    margin:5px 0;
+}
+.document_alert-message img{
+    vertical-align:middle;
+}
+.document_show_tooltip{
+    display: none;
+    position: absolute;
+    background: #222;
+    color: #fff;
+    text-align: left;
+    padding: 5px;
+    width: 200px;
+    font-size: .8em;
+    margin-top: -25px;
+    margin-left: -35px;
+    -moz-box-shadow:3px 3px 3px #bcbcbc;
+    -webkit-box-shadow:3px 3px 3px #bcbcbc;
+    box-shadow: 3px 3px 3px #bcbcbc;
+}
+.document_show_tooltip_wrapper:hover .document_show_tooltip{
+    display: block;
+}
+/*document view page start*/
+.layout_document_sponsored_documents {
+    position: relative;
+}
+.document_rating{
+    float:right;
+    text-align:right;
+    width:200px;
+    position:relative;
+}
+html[dir="rtl"] .document_rating{
+    float:left;
+    text-align:left;
+}
+[dir="rtl"] .layout_document_document_view_documents .seaocore_gutter_view_title h3{
+    float:none;
+    display:inline;
+}
+
+[dir="rtl"] .layout_document_document_view_documents .timestamp, [dir="rtl"] .layout_document_browse_documents .timestamp{
+    display:inline-flex;
+}
+
+[dir="rtl"] .layout_document_document_view_documents .seaocore_gutter_view_stat span, [dir="rtl"] .document_list_view_list_info_date span{
+    display:inline-flex;
+}
+
+
+.document_rating .rating_star_big_generic{
+    float:none;
+}
+html[dir="rtl"] .document_rating .rating_star_big_generic{
+    float:none;
+}
+.rating_star_big_generic {
+  display: inline-block;
+}
+.rating_star_big_disabled:before {
+    content: "\\f005";
+    color: #c3c3c3;
+}
+.rating_star_big, .rating_star_big_half {
+  color: #FFC107;
+}
+.rating_star_big:before {
+  content: "\\f005";
+}
+div .rating {
+  display: block;
+}
+.document_rating .rating_text {
+    float: none;
+    display: block;
+}
+html[dir="rtl"] .document_rating .rating_text{
+    float: none;
+}
+.document_alert_box{
+    background:#ffeaae;
+    border:1px solid #F6DC93;
+    color:#000000;
+    font-size:12px;
+    padding:5px;
+    margin:15px 0;
+}
+.document_view_ipaper{
+    margin-top:15px;
+    margin-bottom:5px;
+    *margin-top:0px;
+}
+.documents_user_options{
+    overflow:hidden;
+    clear:both;
+}
+.documents_user_options span{
+    float:right;
+}
+html[dir="rtl"] .documents_user_options span{
+    float:left;
+}
+.documents_user_options a + a.buttonlink{
+    margin-left:10px;
+}
+div.documents_user_options p{
+    padding:0px;
+    width:100%;
+    float:left;
+    clear:both;
+}
+div.documents_user_options p + p{
+    margin-top:5px;
+}
+span.documents_license{
+    font-size:11px;
+    text-align:right;
+    float:right;
+    display:inline;
+}
+.document_progile_socialshare{
+    margin-top:10px;
+}
+.layout_document_profile_doc_documents .comments,
+#global_page_document-index-view .comments{
+    margin-top:15px;
+}
+.documents_popup{
+    padding:10px;
+}
+.documents_popup h3{
+    margin-bottom:10px;
+}
+.documents_popup p{
+    clear:both;
+    margin:5px 0;
+    overflow:hidden;
+}
+.documents_popup label{
+    float:left;
+    text-align:right;
+    margin-right:10px;
+    width:70px;
+}
+html[dir="rtl"] .documents_popup label{
+    float:right;
+    margin-left:10px;
+    margin-right:0px;
+}
+.documents_popup .button{
+    +rounded;
+    padding: 5px;
+    font-weight: bold;
+    border: none;
+    background-color: $theme_button_background_color;
+    border: 1px solid $theme_button_border_color;
+    color: $theme_button_font_color;
+    background-image: url(~/application/modules/Seaocore/externals/images/buttonbg.png);
+    background-repeat: repeat-x;
+    background-position: 0px 1px;
+}
+.document_socialshare{
+    text-align:center;
+}
+html[dir="rtl"] .document_socialshare{
+    text-align:center;
+}
+.document_socialshare a{
+    text-align:center;
+    float:none !important;
+}
+.document_socialshare span {
+    margin:0 3px;
+}
+/*document view page end*/
+/*browse list pages start here*/
+.documents_browse_filters input[type="text"], 
+.documents_browse_filters select{
+    max-width:160px;
+}
+.documents_browse_filters > ul > li.browse-separator-wrapper{
+    display:none;
+}
+.document_browse_list{
+    border-top-width:1px;
+    margin-top:10px;
+    padding-top:15px;
+}
+.seaocore_search_criteria input[type="text"], 
+.seaocore_search_criteria select{
+    max-width: 150px;
+}
+
+/*browse list pages end here*/
+
+.document_profile_loading_image{
+    background-image:url(~/application/modules/Seaocore/externals/images/loading.gif);
+    width:100%;
+    height:150px;
+    background-repeat:no-repeat;
+    background-position:center;
+}
+
+
+/* Create new page */
+#form-upload-document div.form-label {
+    float: left !important;
+    margin-bottom: 5px;
+    width: 200px;
+    text-align:right;
+    font-size:14px !important;
+    /*color:#464646;*/
+}
+[dir="rtl"] #form-upload-document div.form-label{
+    float:right !important;
+    text-align:left;
+}
+#form-upload-document .form-element{
+    margin-bottom:20px !important;
+    clear:none !important;
+}
+
+/*#form-upload-document .form-wrapper >.form-element input[type="text"], #form-upload-document .form-wrapper >.form-element textarea, #form-upload-document .form-wrapper >.form-element select{
+    width:400px;
+    border-radius:4px;
+    padding:10px !important;
+    -webkit-box-shadow: 1px 1px 2px 0px rgba(0,0,0,0.18);
+    -moz-box-shadow: 1px 1px 2px 0px rgba(0,0,0,0.18);
+    box-shadow: 1px 1px 2px 0px rgba(0,0,0,0.18);
+}
+#form-upload-document .form-wrapper select{
+    max-width:inherit;
+}*/
+/*#form-upload-document input + label{
+    margin-bottom:10px;
+}*/
+
+/*#form-upload-document #submit-element button{
+    border: 1px solid #e9e9e9;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px 0 #ffffff inset;
+    font-size: 14px;
+    padding: 6px 20px;
+}*/
+/*Search Documents*/
+.document-search-box #title-label {
+	display: none;
+}
+.document-search-box #title-element > input{
+    width:100%;
+/*    padding:5px;
+    border-radius:4px;
+    box-sizing:border-box;
+    -webkit-box-shadow: 1px 1px 2px 0px rgba(0,0,0,0.18);
+    -moz-box-shadow: 1px 1px 2px 0px rgba(0,0,0,0.18);
+    box-shadow: 1px 1px 2px 0px rgba(0,0,0,0.18);*/
+}
+
+/*Popular Tags*/
+
+.layout_document_tagcloud_documents ul.seaocore_sidebar_list li div a {
+    color:$theme_link_color;
+}
+.layout_document_tagcloud_documents ul.seaocore_sidebar_list li div a:hover{color:$theme_link_color_hover;}
+
+.layout_document_tagcloud_documents ul.seaocore_sidebar_list li +li a.more_link{
+    background-color:$theme_button_background_color;
+}
+.layout_document_tagcloud_documents li div a span{color:$theme_link_color;}
+.layout_document_tagcloud_documents li div a:hover{color:$theme_link_color_hover;}
+
+.seaocore_browse_list .seaocore_browse_list_info_date {
+    margin-bottom: 5px !important;
+}
+.document_tag_cloud { +foreground; padding: 15px;}
+
+/* Document viewpage user widget*/
+.layout_document_document_owner_photo_documents .seaocore_circular_gutter_photo a img{
+    height: 174px;
+    width: 174px;
+    border-radius: 50%;
+    border:8px solid #fff;
+    -webkit-box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.25);
+    -moz-box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.25);
+    box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.25);
+}
+
+[dir="rtl"] .layout_document_document_owner_photo_documents .seaocore_gutter_photo{
+    text-align:center;
+}
+
+.seaocore_gutter_view .seaocore_gutter_view_title h3 {
+    float:left;
+}
+
+.seaocore_gutter_view .seaocore_gutter_view_title .document_rating{
+    clear:none !important;
+}
+
+
+/*popup*/
+.documents_popup p label{
+    text-align:left !important;
+}
+.documents_popup textarea{
+    width:400px !important;
+}
+/*Activity feed*/
+.feed_item_attachments .document_icon img{border:none !important;
+}
+.document_thumb_b_wrapper > img {
+    max-width: 100%;
+}
+.document_thumb_g_wrapper img{
+    /*float:left;*/
+     margin-right:15px;
+}
+.document_thumb_g_wrapper{
+    position:relative;
+}
+.document_thumb_g_wrapper .document_icon{
+    position:absolute; 
+    bottom:-105px;
+}
+.feed_item_attachments a.document_feed_thumb {
+    position:relative !important;
+}
+
+.document_icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: block;
+    position: absolute;
+    bottom: 5px;
+    left: 5px;
+    background-color: #fff;
+    -webkit-box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.25);
+    -moz-box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.25);
+    box-shadow: 1px 1px 5px 0px rgba(0,0,0,0.25);
+    z-index: 1;
+}
+
+.feed_item_attachments .document_icon {
+    background-color: #de584d;
+    border:2px solid #fff;
+    bottom: 10px;
+    left: 10px;
+}
+/*Subcategory*/
+.layout_document_search_documents #subcategory_id-label > span{font-size:14px;}
+.layout_document_search_documents .seaocore_search_criteria .browsemembers_criteria > ul > li{width:100%;}
+
+/*For all view buttons*/
+.view_button a{background-color:$theme_button_background_color;}
+.view_button a:hover{background-color:theme_button_background_color_hover;}
+/*--------*/
+
+/*Link color*/
+.seao_cat_gd_title a:hover, .layout_document_tagcloud_documents li div a:hover {
+    color: $theme_link_color_hover;
+}
+/*category*/
+.seaocore_browse_category li div.cat{
+    border-color:$theme_border_medium_color;
+}
+.tab_icon_list_view.active, .tab_icon_grid_view.active {
+    color: $theme_link_color_hover;
+}
+.document_options_dropdown {
+  background-color:$theme_list_background_color;
+  }
+a.featured_document_carousel {
+    border: 5px solid $theme_border_dark_color!important;
+}
+
+/*Document views filter*/
+.document_views_filterbar {
+	border-bottom: 1px solid $theme_border_medium_color;
+	padding: 5px;
+	overflow: hidden;
+}
+
+/*================== Responsive CSS ========================*/
+@media only screen and (max-width: 980px) {
+/*Create doc form*/
+#form-upload-document div.form-label{width:100%; text-align:left !important;}
+#form-upload-document .form-wrapper >.form-element input[type="text"], #form-upload-document .form-wrapper >.form-element textarea, #form-upload-document .form-wrapper >.form-element select{
+    width:400px !important;
+}
+}
+
+@media only screen and (max-width: 600px) {
+/*Create doc form*/
+#form-upload-document .form-wrapper > .form-element input[type="text"], #form-upload-document .form-wrapper > .form-element textarea, #form-upload-document .form-wrapper > .form-element select{
+    width:100% !important;
+    padding-left:5px !important;
+}
+}
+ 

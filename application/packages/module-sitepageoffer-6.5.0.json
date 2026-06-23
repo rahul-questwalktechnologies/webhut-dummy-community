@@ -1,0 +1,1674 @@
+{
+  "type": "module",
+  "name": "sitepageoffer",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Sitepageoffer",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:27:36 +0000",
+  "title": "Directory \/ Pages - Offers Extension",
+  "description": "Directory \/ Pages - Offers Extension",
+  "thumb": "application\/modules\/Sitepageoffer\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:27:36 +0000",
+    "title": "Directory \/ Pages - Offers Extension",
+    "description": "Directory \/ Pages - Offers Extension",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Sitepageoffer\/settings\/install.php",
+    "class": "Sitepageoffer_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Sitepageoffer": {
+      "type": "directory",
+      "path": "application\/modules\/Sitepageoffer",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/AdminController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2102,
+          "sha1": "fd6cfa9c9ea8ff39f9856a269e0a1346a5f750b0"
+        },
+        {
+          "path": "controllers\/AdminFieldsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2393,
+          "sha1": "e42309a1ada2f035bc3d6133912379263e92f5c9"
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 47949,
+          "sha1": "04cdc5f2716c219adf1af3a6f21aab8fd4b5048d"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11150,
+          "sha1": "943b983ed4a233fdedfed78e4c92fff4c814b14b"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6193,
+          "sha1": "f98365741052fcf1e81c3593d4b8496922d152b6"
+        },
+        {
+          "path": "controllers\/license\/license1.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 34789,
+          "sha1": "68faf93a2b0f3e3c6945104d1d154ebcc54a8b1a"
+        },
+        {
+          "path": "controllers\/license\/widgetSettings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 20441,
+          "sha1": "27c30f80ed01d93ccc87d65a172df8dcc27bb135"
+        },
+        {
+          "path": "controllers\/license\/license.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7307,
+          "sha1": "8a6e17ed339f27d1bd4f65082bb2ae0719f0830d"
+        },
+        {
+          "path": "controllers\/license\/README.txt",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 456,
+          "sha1": "0ae94f034c0d2d2010470a40e64e3bd5eeb5e0bd"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4258,
+          "sha1": "386b905a1bd911873aff770675d3b0433bbfbe2a"
+        },
+        {
+          "path": "controllers\/license\/mobileLayoutCreation.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2608,
+          "sha1": "a1733347dd5474bbc2d6640f966e599f5a09329e"
+        },
+        {
+          "path": "controllers\/AdminManageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3584,
+          "sha1": "bbcc45558eeea5f6cc2ddfdd03d8febe820ed3ef"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredoffer",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredoffer\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1155,
+          "sha1": "1c2100f3989ebefc904c998c3ca40f9a2de2dbef"
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredoffer\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6842,
+          "sha1": "281f87a58c3db4172dba42541d77de02febb67cf"
+        },
+        {
+          "path": "widgets\/hot-offers-carousel",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/hot-offers-carousel\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1815,
+          "sha1": "6ce2cd364accd106fa35b0487906a8ac7bdc87fc"
+        },
+        {
+          "path": "widgets\/hot-offers-carousel\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14374,
+          "sha1": "fd1bb7eb283d1e2f15c78d7360bfa21241f79b6e"
+        },
+        {
+          "path": "widgets\/sitepage-dateoffer",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-dateoffer\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2430,
+          "sha1": "ac9915e20204c4e79ee4f058b860acb2fdc8fc92"
+        },
+        {
+          "path": "widgets\/sitepage-dateoffer\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13539,
+          "sha1": "5f91fc4b77357ab95ce714b267ccb5f82cc518bf"
+        },
+        {
+          "path": "widgets\/sitepage-offer",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-offer\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6844,
+          "sha1": "38bb6f2eda01555d82073ec81af28fe407bc1588"
+        },
+        {
+          "path": "widgets\/sitepage-offer\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9446,
+          "sha1": "b22241e370255492d6826a327c6bfea212b3b3bc"
+        },
+        {
+          "path": "widgets\/sitepage-offer\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-offer\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7189,
+          "sha1": "a1f2d553895019249532aec3d28924e097fc1f7c"
+        },
+        {
+          "path": "widgets\/sitepage-latestoffer",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-latestoffer\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1406,
+          "sha1": "07f2a0b9559ca73c9db4da706f5f3e636adb7181"
+        },
+        {
+          "path": "widgets\/sitepage-latestoffer\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 629,
+          "sha1": "275cc1fd15ce57970b4f50a7be5cb2c757c6e6c2"
+        },
+        {
+          "path": "widgets\/profile-sitepageoffers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-sitepageoffers\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5800,
+          "sha1": "93e2a91d4eda5d38cdcff95726c63fa042ba2424"
+        },
+        {
+          "path": "widgets\/profile-sitepageoffers\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18500,
+          "sha1": "ea80c709d0d9ce17a4296923d8a2366ef908da24"
+        },
+        {
+          "path": "widgets\/offer-of-the-day",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/offer-of-the-day\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 784,
+          "sha1": "4077e28ed88bbf8134803604b88ffbc45c8c3cf2"
+        },
+        {
+          "path": "widgets\/offer-of-the-day\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6093,
+          "sha1": "e26dbdf9bcabfceb2224b41dfe4927afba32c453"
+        },
+        {
+          "path": "widgets\/list-offers-tabs-view",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/list-offers-tabs-view\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4830,
+          "sha1": "b2e6fbe23dae43bedca8e2b8fd37ddff97b6432c"
+        },
+        {
+          "path": "widgets\/list-offers-tabs-view\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13838,
+          "sha1": "6f48287a95c832944724bbf1cbfb707621c2bb01"
+        },
+        {
+          "path": "widgets\/offers-sitepageoffers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/offers-sitepageoffers\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1220,
+          "sha1": "8df6b5760b5aaf27df9ed8c7a09ce66217571957"
+        },
+        {
+          "path": "widgets\/offers-sitepageoffers\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 478,
+          "sha1": "bf156c695f1c4622d6777e644795b307ab71254c"
+        },
+        {
+          "path": "widgets\/search-sitepageoffer",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/search-sitepageoffer\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7527,
+          "sha1": "b1b16d4800ba3eddbf2daadbaa2a939d8fe51cc2"
+        },
+        {
+          "path": "widgets\/search-sitepageoffer\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11350,
+          "sha1": "cfba6b535831726363040d30cfae107a201b82f5"
+        },
+        {
+          "path": "widgets\/topcreators-sitepageoffer",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/topcreators-sitepageoffer\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 866,
+          "sha1": "d27c726aeb8791d36f10f5bcb1d817cd72abb4ef"
+        },
+        {
+          "path": "widgets\/topcreators-sitepageoffer\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2208,
+          "sha1": "e5410571b526c563f7291a3db08b142ff5bf4a40"
+        },
+        {
+          "path": "widgets\/hot-offers-slideshow",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/hot-offers-slideshow\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1235,
+          "sha1": "2559c5a94662bd2d106bc11ecc2b03efdca1975b"
+        },
+        {
+          "path": "widgets\/hot-offers-slideshow\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11290,
+          "sha1": "47e51ae2c7ab01abf88006dda27b1db1f2038a0e"
+        },
+        {
+          "path": "widgets\/sitepageofferlist-link",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepageofferlist-link\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 480,
+          "sha1": "5d82a3cac09e816888827561a634ee7bc1918fb0"
+        },
+        {
+          "path": "widgets\/sitepageofferlist-link\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 686,
+          "sha1": "1bb02f2caef65058026265d802a0e8633162ec09"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepageoffers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepageoffers\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2859,
+          "sha1": "661af86307126902a648ee92b8cca8d89af23aef"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepageoffers\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3180,
+          "sha1": "d732737e23fb6d4ca7833b52283a0d0298f88608"
+        },
+        {
+          "path": "widgets\/offer-content",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/offer-content\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7049,
+          "sha1": "c3659f0abec1d615f0314cb8b120fcafc548f7bd"
+        },
+        {
+          "path": "widgets\/offer-content\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14761,
+          "sha1": "35a93c8e2c5f825b18ac971085aff267473bc261"
+        },
+        {
+          "path": "widgets\/offer-content\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/offer-content\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7797,
+          "sha1": "12e990902a09aed65529641b5beb3a1758ae460a"
+        },
+        {
+          "path": "widgets\/sitepage-hotoffer",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-hotoffer\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1300,
+          "sha1": "165ffae3204ec0f3d3acee190f9b319e93b7e8cd"
+        },
+        {
+          "path": "widgets\/sitepage-hotoffer\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 477,
+          "sha1": "e7bf6d700ee81e8a54f7bcb2d2b5544cc5f93de2"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/style_sitepageoffer.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3003,
+          "sha1": "5c458de5db0fb41647bbb42183011d8aa1c60d13"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1576,
+          "sha1": "1c52f3839fb25fbd27b1a556aa94c4a449f264c7"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/ajaxupload.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2748,
+          "sha1": "8b0b882a009c4bc76eed11a99f24ceb0f8dbffc5"
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/invite.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 772,
+          "sha1": "81b1777a7ff493dac44cd63e103f683ab9e2d078"
+        },
+        {
+          "path": "externals\/images\/offer_add.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 819,
+          "sha1": "7e2b00b2e2a1c1810b0bdce3138e4ede9719ffa8"
+        },
+        {
+          "path": "externals\/images\/nophoto_offer_thumb_profile.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9622,
+          "sha1": "fa14fe392b992632cffb5c2928c06e250459fec1"
+        },
+        {
+          "path": "externals\/images\/sitepageoffer_approved1.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1012,
+          "sha1": "5c19528232d7dca4d2eb8eb55064f6d4bdcc3e69"
+        },
+        {
+          "path": "externals\/images\/offer_delete.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 775,
+          "sha1": "51b4f7fdd64e15cd1486008f3ad9bf590893e805"
+        },
+        {
+          "path": "externals\/images\/loader.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 723,
+          "sha1": "a1fc210946a90dc13ee4f74c3c8f2cb7fca9bd7d"
+        },
+        {
+          "path": "externals\/images\/unfeatured.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 567,
+          "sha1": "ad234dcdd0a9e13200acb8681e1cec70d6a8a933"
+        },
+        {
+          "path": "externals\/images\/mail.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2087,
+          "sha1": "ac9a042902c2f6ff24f879c54bec0c49aaedfb57"
+        },
+        {
+          "path": "externals\/images\/offer.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 580,
+          "sha1": "6fdded87e2c5df5550391c43097326d11881092d"
+        },
+        {
+          "path": "externals\/images\/featured.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 499,
+          "sha1": "bf7ffa625cb2a1a990d792bd3fb42bd6d1e85cf6"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17101,
+          "sha1": "76596cd5dbc07e87064ed7cfc80c0aa7e9f81efc"
+        },
+        {
+          "path": "externals\/images\/sitepageoffer_approved0.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1018,
+          "sha1": "8f57c40b6a771c8695d412ca34beac2d46a7d22d"
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/images\/nophoto_offer_thumb_normal.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7550,
+          "sha1": "382ceca534f6fff878f556e8eec1e9ef60da77c2"
+        },
+        {
+          "path": "externals\/images\/nophoto_offer_thumb_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3125,
+          "sha1": "6099a83924ffd1cad41942bad2695370533456a4"
+        },
+        {
+          "path": "externals\/images\/offer_thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3125,
+          "sha1": "6099a83924ffd1cad41942bad2695370533456a4"
+        },
+        {
+          "path": "externals\/images\/offer_edit.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 779,
+          "sha1": "07fbab840a8510f669535063fa75e3846775cb24"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.5-4.1.5p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 122,
+          "sha1": "7f5f3be5fb63356b9057cb0f16f852c24d874f2a"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.7p2-4.1.7p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 230,
+          "sha1": "77631a8a448044ab493f2301a30a215016a66411"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.5p2-4.1.5p5.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3028,
+          "sha1": "3f23b64dc1ddebc10573cb177e01619b6e329b73"
+        },
+        {
+          "path": "settings\/content_user.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 984,
+          "sha1": "a45d786554d4963302e64c85b81da7621eb10050"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.3-4.2.6.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2454,
+          "sha1": "247eabe1ea4bad017f843041957ca2d6bdd7b2d2"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4932,
+          "sha1": "bc6fcbdf53c51df876292b3abda65a9d9a7e0d17"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18196,
+          "sha1": "be5a910d2d0d37f7cb09ff418926d0a24edc83fd"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 55134,
+          "sha1": "24514c877a8c3072b6b5d7f0d5229e4540e435a1"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.7-4.2.9.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 476,
+          "sha1": "0885f0a4fb38638830820f78719beed0a735aa75"
+        },
+        {
+          "path": "settings\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/sitemobile\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2267,
+          "sha1": "c29f7fe4ba3633c0add2799b721d0f88025cc19c"
+        },
+        {
+          "path": "settings\/sitemobile\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2620,
+          "sha1": "086b0a5a9f4f4a92a754dc7be9ec33dad92d9707"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.8p3-4.2.0.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 721,
+          "sha1": "b8d5eeb4bef369e2e1c9deb348040f121091d113"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.0-4.2.1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 319,
+          "sha1": "ea437f379f3bdf97824488ed748e2be53881d7c8"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.7-4.1.7p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5111,
+          "sha1": "998ce64f919695519ff7419f0626bb46bdfcfbfb"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/getoffer.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1661,
+          "sha1": "f909ca9ab29982203af927ea8fab06a4f1c3a3eb"
+        },
+        {
+          "path": "views\/scripts\/index\/offerlist.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4553,
+          "sha1": "4b3197f42132de8cd721fa28275c5abc100f1e53"
+        },
+        {
+          "path": "views\/scripts\/index\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10345,
+          "sha1": "1387fee0d01dddb8654d110c8c10ee981316a745"
+        },
+        {
+          "path": "views\/scripts\/index\/preview.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4506,
+          "sha1": "4e1f933b21c0844bac66d9fa0dc580f5781ce0a7"
+        },
+        {
+          "path": "views\/scripts\/index\/add-offer-of-day.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1973,
+          "sha1": "bbe99e20acc3605583d2df6987b59ae46968d475"
+        },
+        {
+          "path": "views\/scripts\/index\/print.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2727,
+          "sha1": "44862f3225e2798c5e91a1ce7597c018b0882fd3"
+        },
+        {
+          "path": "views\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2443,
+          "sha1": "9bbeb59df68a85092f68f18cbb120ff633c89efe"
+        },
+        {
+          "path": "views\/scripts\/index\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2465,
+          "sha1": "a677a751ede86bbd95f35f24c2fdc326f60da9af"
+        },
+        {
+          "path": "views\/scripts\/index\/resendoffer.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1683,
+          "sha1": "a7d2910a2ad53eea9ef2b261d24140addaf79d77"
+        },
+        {
+          "path": "views\/scripts\/index\/hot-offers-carousel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18403,
+          "sha1": "d583f998138a0314b27cce8ff676047a75ab042d"
+        },
+        {
+          "path": "views\/scripts\/index\/sticky.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1794,
+          "sha1": "50c273e0ef1b562221aaa5e4af66c29e0fb2de47"
+        },
+        {
+          "path": "views\/scripts\/index\/upload.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 346,
+          "sha1": "ad1590b7d83638c0bdeaba9e21b81a32fcc7005b"
+        },
+        {
+          "path": "views\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6515,
+          "sha1": "d6a9dfc19b9585efe4a9e12a8afc75430e27c573"
+        },
+        {
+          "path": "views\/scripts\/index\/sendoffer.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1232,
+          "sha1": "b3bda0c032345414bfa09fb39cad8e8629efe8e3"
+        },
+        {
+          "path": "views\/scripts\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin\/detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1393,
+          "sha1": "dea8e306f5f92e0f622601abbeec4f51540d1dfb"
+        },
+        {
+          "path": "views\/scripts\/admin\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1070,
+          "sha1": "0050cdb448c4c7f34439ae58c1bdc270e9cf60fb"
+        },
+        {
+          "path": "views\/scripts\/admin-fields",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-fields\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1705,
+          "sha1": "bf51f975dc10bebb964177e288b796e0db97e78a"
+        },
+        {
+          "path": "views\/scripts\/offerWidget.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9912,
+          "sha1": "11e16f205bc813dab28d1adefcd9c1e9ef5cf2b7"
+        },
+        {
+          "path": "views\/scripts\/_set-mail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4304,
+          "sha1": "54913dba6a02db3c63ba9697de2b4557fefce147"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1209,
+          "sha1": "368e1779844835ba6ceac4fef5c564ce6ee659d8"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1901,
+          "sha1": "4306f35ba2a722bc12f069230bb43fb5a5977c8b"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/add-offer-of-day.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4579,
+          "sha1": "997f573f37dd6fbf105915783e438a16fd52f613"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6986,
+          "sha1": "695f8b72678ecce84b5c4e2d4147e7b10d0d498b"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/edit-tab.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 452,
+          "sha1": "ef244ccaaceb3459dc8bb850a321f1808ec2eea3"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1120,
+          "sha1": "f11d552d8e897487bc29f8e394c450a1e99b0a75"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/widget.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5294,
+          "sha1": "0a5741f2755d21c51fdcfe4f21db86883207cc1d"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/form.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 530,
+          "sha1": "3b71a951b2efcb058473fcbe4b99692b814aed5c"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 817,
+          "sha1": "6bf9d5df7582b3c51b2bfd11f4ff40f071b29cda"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/manage-day-items.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7755,
+          "sha1": "91e28aeb8ca7e4f5d2eaff692de2fc0974a08c81"
+        },
+        {
+          "path": "views\/scripts\/_formButtonCancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 714,
+          "sha1": "8e71ea0fedd4d4499959c94c1918ab29f2ceb38d"
+        },
+        {
+          "path": "views\/scripts\/pagination",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/pagination\/pagination.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1451,
+          "sha1": "423ee32cb564e861f61f156b9a2c94d800a9e24e"
+        },
+        {
+          "path": "views\/scripts\/admin-manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10690,
+          "sha1": "2a07a8279ce23860562b7c417363209bdb89c981"
+        },
+        {
+          "path": "views\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/getoffer.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1446,
+          "sha1": "6f01465eaf9ef5ee67184d88ac10ee9414e98e4c"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/offerlist.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4553,
+          "sha1": "4b3197f42132de8cd721fa28275c5abc100f1e53"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10200,
+          "sha1": "32de385c919ad4deec3f3f2298716ce9853d38d4"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/preview.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4206,
+          "sha1": "f7d071fd67176e3b82644b879830c70c908db6d3"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2277,
+          "sha1": "66d223d2963f2067bfa4bc82c8728603fafb6aeb"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1775,
+          "sha1": "60178b40aa485e0394b27cd9de1c7c08701421d8"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/resendoffer.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1585,
+          "sha1": "56c9e0164de6ac74c30f2e3f3c4b8ca21ea76008"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/sticky.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1919,
+          "sha1": "ed502bd396cda6c294acd30b594fda6b781adce6"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/upload.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 346,
+          "sha1": "ad1590b7d83638c0bdeaba9e21b81a32fcc7005b"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1886,
+          "sha1": "6ec9eff8af8f2fe8e262a23616c33b4bfe8a2794"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/sendoffer.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1155,
+          "sha1": "deda2861e1bd7a402b9b9bb57a7d176616b10dfd"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7217,
+          "sha1": "101a0047ad4e3494b069cf83f806f43a907ce6d5"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 985,
+          "sha1": "f48164c31d4ee4669e43a19dd5129093d6aa2f9a"
+        },
+        {
+          "path": "Plugin\/Sitemobile.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8343,
+          "sha1": "9b6130a8366b69bb5dedcea2fce3c4700772efe0"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5225,
+          "sha1": "de682753cd4c4c66a2111045790949e2a81d1329"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Claim.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 512,
+          "sha1": "94904cce7637638649817e4d7a989ccc21623edd"
+        },
+        {
+          "path": "Model\/Album.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1184,
+          "sha1": "db8287db8471f57d51131f576ce969ea5c9eac68"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Claims.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1156,
+          "sha1": "d7195a2dd17803b7c8f4f706862265e20ce646a4"
+        },
+        {
+          "path": "Model\/DbTable\/Offers.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24706,
+          "sha1": "fa3a5d6e4c4e2e9070c15030c759d662dcfa2ed9"
+        },
+        {
+          "path": "Model\/DbTable\/Albums.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 463,
+          "sha1": "649ee16b62f47be2d85b42c530f66b3cf69bdba7"
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/DbTable\/Photos.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 463,
+          "sha1": "f8337d41b3e1f69a22249f54d85fd32d69dfd6c4"
+        },
+        {
+          "path": "Model\/Offer.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15632,
+          "sha1": "1ebc84989172ef757f70d4e2bb9de0e4cd5057f7"
+        },
+        {
+          "path": "Model\/Photo.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 961,
+          "sha1": "3e94304a1e006600e21194a4cab8a95d953504f7"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/ItemOfDayday.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2270,
+          "sha1": "c8a42e147fcbc7e05f4e47a48e4278f00af4d0ef"
+        },
+        {
+          "path": "Form\/SitemobileCreate.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5579,
+          "sha1": "8a57977dfdfb3eb57d7f1c27f6fa4d4c3997fb3a"
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 847,
+          "sha1": "2458c17555b599e1151efc01c4c1dad296585fae"
+        },
+        {
+          "path": "Form\/Admin\/ItemOfDayday.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2546,
+          "sha1": "b089dc07b86561165c21194472b5984835865504"
+        },
+        {
+          "path": "Form\/Admin\/EditTab.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2182,
+          "sha1": "e9a79859b39a848cbeb5c901a8be64614ca4b2af"
+        },
+        {
+          "path": "Form\/Admin\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6472,
+          "sha1": "f1bdc3e8a0ea26d4ff45ae8826e1e8b7f6ec9e96"
+        },
+        {
+          "path": "Form\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6716,
+          "sha1": "764dd86b18f37d74fa5d124324e0e96011ff796f"
+        },
+        {
+          "path": "Form\/Search.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13554,
+          "sha1": "191cb6a6809400551464b485205d703f28fa016a"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7153,
+          "sha1": "d54b6787168e3e5188b8b1d65011bcc43718e6dd"
+        },
+        {
+          "path": "Form\/Custom",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Custom\/Search.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2342,
+          "sha1": "0870ee07e17041bf7c1ca2853a398544b5f06e61"
+        },
+        {
+          "path": "Form\/Custom\/Fields.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1122,
+          "sha1": "64bc237580d380374230ce7f66780472841e30bb"
+        },
+        {
+          "path": "View",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper\/Pageoffermail.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 586,
+          "sha1": "cc42214d81c56ad4d9b433e7f9eb9e8c27ff7869"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1060,
+          "sha1": "b90475256114306cef56934d8a5fdbf02779e56b"
+        }
+      ]
+    },
+    "application\/languages\/en\/sitepageoffer.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/sitepageoffer.csv",
+      "structure": {
+        "path": "sitepageoffer.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 12281,
+        "sha1": "e193ef665b70a7a65e4682d21bba60818aed06d4"
+      }
+    }
+  }
+}

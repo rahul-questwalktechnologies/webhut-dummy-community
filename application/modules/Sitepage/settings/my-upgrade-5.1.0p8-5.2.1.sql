@@ -1,0 +1,1 @@
+INSERT INTO `engine4_core_jobtypes` (`title`, `type`, `module`, `plugin`, `form`, `enabled`, `priority`, `multi`) VALUES ('Page Notifications', 'sitepage_page_notifications', 'sitepage', 'Sitepage_Plugin_Job_PageNotifications', NULL, '1', '100', '1');

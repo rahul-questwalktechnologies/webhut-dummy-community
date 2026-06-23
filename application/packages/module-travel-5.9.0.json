@@ -1,0 +1,951 @@
+{
+    "type": "module",
+    "name": "travel",
+    "version": "5.9.0",
+    "revision": "10111",
+    "path": "application\/modules\/Travel\/",
+    "repository": null,
+    "sku": null,
+    "date": "Wed, 09 Feb 2022 10:12:24 +0000",
+    "title": "Travel",
+    "description": "Travel",
+    "thumb": null,
+    "developer": null,
+    "authors": [
+        "SocialEngine"
+    ],
+    "meta": {
+        "date": "Wed, 09 Feb 2022 10:12:24 +0000",
+        "title": "Travel",
+        "description": "Travel",
+        "developer": null,
+        "authors": [
+            "SocialEngine"
+        ],
+        "changeLog": null
+    },
+    "actions": [
+        "install",
+        "upgrade",
+        "refresh",
+        "enable",
+        "disable"
+    ],
+    "callback": {
+        "path": "application\/modules\/Travel\/settings\/install.php",
+        "class": "Travel_Installer",
+        "priority": 100
+    },
+    "dependencies": {
+        "module-core": {
+            "type": "module",
+            "name": "core",
+            "guid": "module-core",
+            "minVersion": "5.0.0",
+            "maxVersion": null,
+            "excludeExcept": null
+        }
+    },
+    "tests": [],
+    "permissions": [],
+    "structure": {
+        "application\/modules\/Travel": {
+            "type": "directory",
+            "path": "application\/modules\/Travel",
+            "structure": [
+                {
+                    "path": "settings",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 224,
+                    "sha1": null
+                },
+                {
+                    "path": "settings\/install.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 21851,
+                    "sha1": "045e0e72a21a7773bb27fb558c3a31d089d565d9"
+                },
+                {
+                    "path": "settings\/my-upgrade-5.8.0-5.8.1.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 88,
+                    "sha1": "a4ea67760e2912658c780b4c50469515ae9e983a"
+                },
+                {
+                    "path": "settings\/my.sql",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 19374,
+                    "sha1": "33c26aa53396e31b328a8c03f0a59ccc3826417f"
+                },
+                {
+                    "path": "settings\/content.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 5575,
+                    "sha1": "f844abba6d740644368541c2c0a95de43737c538"
+                },
+                {
+                    "path": "settings\/manifest.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 3090,
+                    "sha1": "cf90eed0ba98124d16f8e98d8482541d473c6267"
+                },
+                {
+                    "path": "Form",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 288,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Admin",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Admin\/Category.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1924,
+                    "sha1": "3ff9db777568fa36a060f838c0a42915b56e3c71"
+                },
+                {
+                    "path": "Form\/Admin\/Settings",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Admin\/Settings\/Level.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 8597,
+                    "sha1": "f63f0e34b5c52e2d834345d88b9cf443f6363805"
+                },
+                {
+                    "path": "Form\/Admin\/Global.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1716,
+                    "sha1": "7433ca0a30a458b9739f44d053b4641e2c109774"
+                },
+                {
+                    "path": "Form\/Create.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 8570,
+                    "sha1": "bff58b8b180a70f56c829c0196d292d27316434e"
+                },
+                {
+                    "path": "Form\/Search.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 4949,
+                    "sha1": "1595c0d95c97aae38093e887485f7aeed99237b6"
+                },
+                {
+                    "path": "Form\/Delete.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1463,
+                    "sha1": "5b63cd14a098e47d1ba69ed384174004de412774"
+                },
+                {
+                    "path": "Form\/Edit.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1122,
+                    "sha1": "a005f2a6490df58f2dbe377b4295fe48e44d5d60"
+                },
+                {
+                    "path": "Form\/Custom",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Custom\/Fields.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1163,
+                    "sha1": "f9ea5ff3b05640ee27fe901dac4241d5220c6903"
+                },
+                {
+                    "path": "Form\/Custom\/Search.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2392,
+                    "sha1": "530899dcf7a90fdbea4bba080fa459c539ea37b0"
+                },
+                {
+                    "path": "Form\/Photo",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "Form\/Photo\/Upload.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1816,
+                    "sha1": "c9990f509c481f76e2cae29e304aca8e86168092"
+                },
+                {
+                    "path": "Form\/Photo\/Edit.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2011,
+                    "sha1": "6dc691f0453d1aa6d2a1f18e19c346eadb10b5fe"
+                },
+                {
+                    "path": "externals",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "externals\/styles",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 192,
+                    "sha1": null
+                },
+                {
+                    "path": "externals\/styles\/slick.css",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1776,
+                    "sha1": "a94a059b3178b4adec09e3281ace2819a30095a4"
+                },
+                {
+                    "path": "externals\/styles\/main.css",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 14491,
+                    "sha1": "302a69dfb18aa48a24e9e98e438230b2e6b17e1f"
+                },
+                {
+                    "path": "externals\/styles\/simpleLightbox.css",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 6394,
+                    "sha1": "6f6c746eb7e7054250e75edf87ec214612ae757b"
+                },
+                {
+                    "path": "externals\/styles\/mobile.css",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 5606,
+                    "sha1": "009bfb2ac31cd3814808e31ff1d1148181aafe5d"
+                },
+                {
+                    "path": "externals\/scripts",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "externals\/scripts\/simpleLightbox.js",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 14363,
+                    "sha1": "5f5675bf45afab007adc6cf0806c21826488664c"
+                },
+                {
+                    "path": "externals\/scripts\/slick.min.js",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 42863,
+                    "sha1": "3b41b3bc956685015a347a2238e71db29dfa0dbb"
+                },
+                {
+                    "path": "externals\/.htaccess",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 144,
+                    "sha1": "47bb36a5f03278d4b6ea5804e494c00ccb02e8e1"
+                },
+                {
+                    "path": "Plugin",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 160,
+                    "sha1": null
+                },
+                {
+                    "path": "Plugin\/Menus.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 3105,
+                    "sha1": "21c19db4312aae47b4d657e4854c5479d6cf7c76"
+                },
+                {
+                    "path": "Plugin\/Job",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Plugin\/Job\/Maintenance",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Plugin\/Job\/Maintenance\/RebuildPrivacy.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 4026,
+                    "sha1": "8ee7b4813be8b519f1d56d9981b1533547fecd76"
+                },
+                {
+                    "path": "Plugin\/Core.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1255,
+                    "sha1": "ca991b2b0033fc0f42934265fb5d0ad6d57b7c93"
+                },
+                {
+                    "path": "Bootstrap.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 80,
+                    "sha1": "3e4b8a0c8af5635ae006c0386cdec539ff320e96"
+                },
+                {
+                    "path": "Model",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 256,
+                    "sha1": null
+                },
+                {
+                    "path": "Model\/Category.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1302,
+                    "sha1": "7c900c4eed7bbd47dfeb7a305d53c6131b6ec617"
+                },
+                {
+                    "path": "Model\/Travel.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 8033,
+                    "sha1": "26b76f3dafaf95a4b8f3b770b299a6dc8376e21b"
+                },
+                {
+                    "path": "Model\/DbTable",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 192,
+                    "sha1": null
+                },
+                {
+                    "path": "Model\/DbTable\/Travels.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 5116,
+                    "sha1": "c7a1b30fa1bce7eb3c4c046e07533e2be7bbbe6b"
+                },
+                {
+                    "path": "Model\/DbTable\/Albums.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 558,
+                    "sha1": "dadd508b0ae1a0cb8ccb85e139522a4a2e7e15af"
+                },
+                {
+                    "path": "Model\/DbTable\/Categories.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1782,
+                    "sha1": "04b44086a5072b1ed973971abb37a8216dc694fc"
+                },
+                {
+                    "path": "Model\/DbTable\/Photos.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 558,
+                    "sha1": "1a4aff6611961a1db1cfdeaec7f2ddd86ab479e5"
+                },
+                {
+                    "path": "Model\/Photo.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 5760,
+                    "sha1": "58e7b468417086f620bbbfb9634dc6de099774f7"
+                },
+                {
+                    "path": "Model\/Album.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1304,
+                    "sha1": "ba969c2d6a755ecb49f9d5c930c5bfd970e67af6"
+                },
+                {
+                    "path": "Model\/Exception.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 509,
+                    "sha1": "b68b9194cc07fe69e82d10a6c79b915396bf9a45"
+                },
+                {
+                    "path": "Api",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "Api\/Core.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2426,
+                    "sha1": "1324b3ecc5e7f58c52edc9fa489e835316ae30c0"
+                },
+                {
+                    "path": "controllers",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 256,
+                    "sha1": null
+                },
+                {
+                    "path": "controllers\/AdminLevelController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2333,
+                    "sha1": "0f63cb0e60a3be1c2dd65fbc5597e667d793978a"
+                },
+                {
+                    "path": "controllers\/PhotoController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 8370,
+                    "sha1": "472cd9f29c8da7f4eb529eb7ced4b12bb50cbed8"
+                },
+                {
+                    "path": "controllers\/AdminManageController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2170,
+                    "sha1": "8dfec269dadd0a310cee84fbb2651cf4788fe203"
+                },
+                {
+                    "path": "controllers\/AdminFieldsController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2353,
+                    "sha1": "a28d1199e6ae31041b94459ee002f2c3e5f4a3e8"
+                },
+                {
+                    "path": "controllers\/IndexController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 30316,
+                    "sha1": "45a510a2e551700122e5ca25ede570826412f602"
+                },
+                {
+                    "path": "controllers\/AdminSettingsController.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 5558,
+                    "sha1": "ac9f8c0e3ca7965df965b8190f15c076e30246ab"
+                },
+                {
+                    "path": "views",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 288,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/_FancyUpload.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 10331,
+                    "sha1": "290cfa462c7f0910e51b7d71edba249d19a62fb8"
+                },
+                {
+                    "path": "views\/scripts\/index",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 320,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/index\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 3363,
+                    "sha1": "304f6315c71944e67d24935d792b4f7391108493"
+                },
+                {
+                    "path": "views\/scripts\/index\/create.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2631,
+                    "sha1": "a66512b4c85d2995cd05567115206f251335812a"
+                },
+                {
+                    "path": "views\/scripts\/index\/view.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 10258,
+                    "sha1": "2ca5ceacaaab36b8822ee2c684292b902915f310"
+                },
+                {
+                    "path": "views\/scripts\/index\/delete.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 328,
+                    "sha1": "7963ca99c380c7524f696dc15322b5052bfa5509"
+                },
+                {
+                    "path": "views\/scripts\/index\/success.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1190,
+                    "sha1": "d2be4a903eaf5aad2d995acfb7bb0af13bb11f23"
+                },
+                {
+                    "path": "views\/scripts\/index\/manage.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 6371,
+                    "sha1": "e5b53f99d7cc834ca9032f7705e45e5c1e228516"
+                },
+                {
+                    "path": "views\/scripts\/index\/upload-photo.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1069,
+                    "sha1": "835190ab361906ff04c80e555394283cfa35ab05"
+                },
+                {
+                    "path": "views\/scripts\/index\/edit.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 5622,
+                    "sha1": "d470c4fdc524b2633d9141260644dc07c2a03134"
+                },
+                {
+                    "path": "views\/scripts\/admin-settings",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 192,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/admin-settings\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 700,
+                    "sha1": "c3550d057cc1f1334521ba770f93a91a72ac9c3d"
+                },
+                {
+                    "path": "views\/scripts\/admin-settings\/delete.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1037,
+                    "sha1": "7c26a691c420336379e4b63630d6712487e70a17"
+                },
+                {
+                    "path": "views\/scripts\/admin-settings\/categories.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2874,
+                    "sha1": "6d7c18d8c0d665123db3981d32365fb484c45f59"
+                },
+                {
+                    "path": "views\/scripts\/admin-settings\/form.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 475,
+                    "sha1": "ec92ed793a68f2d47333682aae9e0a1ed3571da0"
+                },
+                {
+                    "path": "views\/scripts\/admin-manage",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/admin-manage\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 3545,
+                    "sha1": "1176f9c2c0790358285e33b9dce1c9cb1f2da067"
+                },
+                {
+                    "path": "views\/scripts\/admin-manage\/delete.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1043,
+                    "sha1": "75154d7415ee3ddbbeb3f9781ef03cbffcbdf416"
+                },
+                {
+                    "path": "views\/scripts\/admin-fields",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/admin-fields\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1342,
+                    "sha1": "b04e92b2843b98eaaf57072189c2c356a8dc86f9"
+                },
+                {
+                    "path": "views\/scripts\/photo",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/photo\/upload.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1070,
+                    "sha1": "b2a1124f09d8e4e1b95c78d9cdc60cf9c8f11fbd"
+                },
+                {
+                    "path": "views\/scripts\/admin-level",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 96,
+                    "sha1": null
+                },
+                {
+                    "path": "views\/scripts\/admin-level\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 881,
+                    "sha1": "7fd2df97a1aa28501f0c120546195886b69e4c89"
+                },
+                {
+                    "path": "widgets",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 320,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/hashtag-search-results",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/hashtag-search-results\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2208,
+                    "sha1": "aef8fb5c3db5443693b7b007b2f9019337f25e9d"
+                },
+                {
+                    "path": "widgets\/hashtag-search-results\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2077,
+                    "sha1": "02db7d201e3a11acef6ff9a18a16c0bff6c959ad"
+                },
+                {
+                    "path": "widgets\/browse-search",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/browse-search\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1681,
+                    "sha1": "61d7728f837e0d1232a2c5fb81e7de7d26a95e04"
+                },
+                {
+                    "path": "widgets\/browse-search\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2713,
+                    "sha1": "5c7589d3eab95ed936016fc4d0a958ad507e29bb"
+                },
+                {
+                    "path": "widgets\/list-popular-travels",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/list-popular-travels\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2792,
+                    "sha1": "61f9722cfa0e42752d66b6a239c0b6c9ddb194e8"
+                },
+                {
+                    "path": "widgets\/list-popular-travels\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2472,
+                    "sha1": "d8f54c06eadf2e1fc296d1231bb0b4f35cf2eae1"
+                },
+                {
+                    "path": "widgets\/list-recent-travels",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/list-recent-travels\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2767,
+                    "sha1": "8ef3a5570c89948b6b0377909f7f2082b39d18a5"
+                },
+                {
+                    "path": "widgets\/list-recent-travels\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 2670,
+                    "sha1": "0c4bab658bb33bef16233b56197f7cf64bf79834"
+                },
+                {
+                    "path": "widgets\/browse-menu-quick",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/browse-menu-quick\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 260,
+                    "sha1": "961ac25f2d0fde143edeab39eed6f895ef54ee6e"
+                },
+                {
+                    "path": "widgets\/browse-menu-quick\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 845,
+                    "sha1": "ec926802c239075df2d82cd85d641e5fe84e7bd3"
+                },
+                {
+                    "path": "widgets\/list-categories",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/list-categories\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 391,
+                    "sha1": "791005f785d8d9ecf71ea8bbeb14b97892e3c4de"
+                },
+                {
+                    "path": "widgets\/list-categories\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 782,
+                    "sha1": "5fc93c415a19b7412f2700c7078c3e82c9cd3fe6"
+                },
+                {
+                    "path": "widgets\/profile-travels",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/profile-travels\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 3168,
+                    "sha1": "78a761d5644618a1b7a35052c9adce04b0816af7"
+                },
+                {
+                    "path": "widgets\/profile-travels\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 1935,
+                    "sha1": "06a0c607919f05a86bd42ce53e510d0eb100b700"
+                },
+                {
+                    "path": "widgets\/browse-menu",
+                    "dir": true,
+                    "file": false,
+                    "perms": "0755",
+                    "size": 128,
+                    "sha1": null
+                },
+                {
+                    "path": "widgets\/browse-menu\/index.tpl",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 282,
+                    "sha1": "8f4091857d5ab471e6597aeeb2532fa33d6a7d76"
+                },
+                {
+                    "path": "widgets\/browse-menu\/Controller.php",
+                    "dir": false,
+                    "file": true,
+                    "perms": "0644",
+                    "size": 845,
+                    "sha1": "a355f47093e19eedb4d54eb7856cafc3bbe3df50"
+                }
+            ]
+        },
+        "application\/languages\/en\/travel.csv": {
+            "type": "file",
+            "path": "application\/languages\/en\/travel.csv",
+            "structure": {
+                "path": "travel.csv",
+                "dir": false,
+                "file": true,
+                "perms": "0755",
+                "size": 17862,
+                "sha1": "d5c7a80a0e2d58c27ebf0d9fcd7b19cf312e6a53"
+            }
+        }
+    }
+}

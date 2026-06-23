@@ -1,0 +1,95 @@
+.siteverify_admin_popup
+{
+  +rounded(5px);
+  background-color: #E9F4FA;
+  float: left;
+  padding: 7px;
+  margin:10px;
+}
+.siteverify_admin_popup > div
+{
+  background: none repeat scroll 0 0 #FFFFFF;
+  border: 1px solid #D7E8F1;
+  overflow: hidden;
+  padding: 10px;
+}
+.siteverify_admin_popup > div .global_form_popup
+{
+  padding:5px;
+}
+#global_page_siteverify-admin-approve-edit .settings textarea,
+#global_page_siteverify-admin-manage-edit .settings textarea{
+	height:70px;
+	min-height:inherit;
+	max-height:inherit;
+}
+.admin_member_stats li {
+ overflow: hidden;
+}
+
+/*ADMIN FAQ PAGES START HERE*/
+.siteverify_faq_tabs ul li a {
+  font-size:11px !important;
+}
+.admin_siteverify_files_wrapper {
+ +rounded;
+  background: #e9f4fa;
+  padding: 10px;
+}
+.admin_siteverify_files {
+ +rounded;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #ccc;
+  overflow-y: auto;
+  list-style:decimal !important;
+  padding-left:10px;
+}
+.admin_siteverify_files > li {
+  margin-left: 20px;
+  padding: 7px 12px 7px 1px;
+}
+.admin_siteverify_files > li + li {
+  border-top: 1px solid #eee;
+}
+.siteverify_faq li > div {
+  clear:both;
+  border-left:3px solid #ccc;
+  padding:5px 5px 5px 10px;
+  margin:5px;
+  font-family:arial;
+  line-height:18px;
+}
+.siteverify_faq li > div b {
+  font-weight:bold;
+}
+.siteverify_faq li div ul li ul {
+  list-style: circle;
+  padding-left: 10px;
+  margin-left:5px;
+}
+.siteverify_faq li div ul {
+  list-style: disc;
+  padding-left: 10px;
+}
+/*ADMIN FAQ PAGES END HERE*/
+
+/*ADMIN SETTING FORM CSS START HERE*/
+.siteverify_settings_form {
+  clear:both;
+}
+.siteverify_settings_form .settings form {
+  float: none !important;
+  width:auto !important;
+}
+.siteverify_settings_form .settings .form-description {
+  max-width: none !important;
+  width:auto !important;
+}
+.siteverify_settings_form .settings .form-element, .siteverify_settings_form .settings .form-element .description {
+  max-width: 680px !important;
+}
+.siteverify_settings_form .settings .form-element .description > a {
+  cursor: pointer;
+}
+/*ADMIN SETTING FORM CSS END HERE*/

@@ -1,0 +1,30 @@
+
+.feedback_tabs ul li a{
+	font-size:12px !important;
+}
+table.feedback_admin_table thead tr th,
+table.feedback_admin_table tbody tr td {
+	padding:10px 1px !important;
+	font-size:11px !important;
+}
+#global_page_feedback-admin-fields-field-create span > div{
+	padding:0px !important;
+}
+#global_page_feedback-admin-fields-field-create span > div > h3{
+	display:none;
+}
+td.feedback-edit-style-admin .minicolors {
+	position: absolute;
+	left: 0;
+	top: 0;
+}
+td.feedback-edit-style-admin > input {
+	padding-left: 50px;
+}
+td.feedback-edit-style-admin .minicolors-position-bottom .minicolors-panel {
+	top: 0;
+	bottom: auto;
+}
+#global_page_feedback-admin-settings-form-search .seaocore_admin_order_list > ul {
+	width: 50% !important;
+}

@@ -1,0 +1,123 @@
+/* $Id: mobile.css 2010-08-17 9:40:21Z SocialEngineAddOns Copyright 2009-2010 BigStep Technologies Pvt. Ltd. $ */
+
+/* NOTIFICATION TYPE ICONS */
+.notification_type_group_suggestion::before {
+	content:"\f0c0";
+}
+.notification_type_page_album_suggestion::before, .notification_type_album_suggestion::before {
+	content:"\f03e";
+}
+.notification_type_blog_suggestion::before {
+	content:"\f0f6";
+}
+.notification_type_page_event_suggestion::before, .notification_type_event_suggestion::before {
+	content:"\f073";
+}
+.notification_type_classified_suggestion::before {
+	content:"\f1ea";
+}
+.notification_type_page_video_suggestion::before, .notification_type_video_suggestion::before {
+	content:"\f03d";
+}
+.notification_type_page_music_suggestion::before, .notification_type_music_suggestion::before {
+	content:"\f001";
+}
+.notification_type_recipe_suggestion::before {
+	content:"\f0f5";
+}
+.notification_type_picture_suggestion::before {
+	content:"\f03e";
+}
+.notification_type_friend_suggestion::before {
+	content:"\f0eb";
+}
+.notification_type_page_poll_suggestion::before, .notification_type_poll_suggestion::before {
+	content:"\f080";
+}
+.notification_type_forum_suggestion::before {
+	content:"\f086";
+}
+.notification_type_page_document_suggestion::before, .notification_type_document_suggestion::before {
+	content:"\f0f6";
+}
+.notification_type_listing_suggestion::before {
+	content:"\f0ca";
+}
+.notification_type_page_suggestion::before {
+	content:"\f0f6";
+}
+.notification_type_page_note_suggestion::before {
+	content:"\f24a";
+}
+.notification_type_page_review_suggestion::before {
+	content:"\f040";
+}
+.notification_type_document_popup_suggestion::before, .icon_list_friend_suggestion .icon_recipe_friend_suggestion::before {
+	content:"\f0eb";
+}
+
+.suggestion_find_friend::before {content: "\\f0c0";}
+.suggestion_explore_suggestion::before {content: "\\f002";}
+.suggestion_friend_profile::before {content: "\\f0c0";}
+.notification_type_list_suggestion::before { content: "\\f0eb"; }
+
+/* SUGGESTION WIDGETS */
+.generic_suggestion_widget{
+	+foreground;
+	+rounded;
+	padding: 5px;
+	margin-bottom:15px;
+	overflow:hidden;
+}
+.generic_suggestion_widget img.loader{
+	margin:15px 0;
+}
+.suggest_cancel{
+	float:right;
+	height:11px;
+	width:11px;
+	background:url(~/application/modules/Suggestion/externals/images/close_icon.png) no-repeat right;
+}
+.suggest_cancel:hover{
+	background:#3b5998 url(~/application/modules/Suggestion/externals/images/close_icon.png) no-repeat left;
+}
+.view_all {
+	float:right;
+	font-weight:normal;
+}
+.generic_suggestion_widget .tip > span{
+	margin-bottom:0 !important;
+}
+.suggestion_list{
+	padding:5px 0;
+	clear:both;
+}
+.suggestion_list .item_photo{
+	float:left;
+	margin-right:6px;
+}
+.suggestion_list .item_photo img{
+	width:48px;
+	height:48px;
+}
+.suggestion_list .item_details {
+	overflow:hidden;
+}
+.suggestion_list .item_details  .item_title{
+	font-weight:bold;
+	overflow:hidden;
+}
+.suggestion_list .item_details .item_stats{
+	margin:3px 0;
+}
+.suggestion_list .item_details .item_stats,
+.suggestion_list .item_details .item_stats div{
+	color:$theme_font_color_light;
+	font-size:11px;
+}
+.suggestion_list .item_details .item_stats .confirm_tip{
+	font-weight:bold;
+}
+.suggestion_list .item_details .item_stats .buttonlink{
+	line-height:16px;
+}

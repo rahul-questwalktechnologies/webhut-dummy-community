@@ -1,0 +1,127 @@
+/* We are not use this css file because we are not want to load in full site mode.*/
+.sitepwa_layout_widget.layout_user_login_or_signup .user_showhidepassword > i {
+    margin-top: -25px;
+    position: relative;
+}
+.sitepwa_layout_widget.layout_sitecontest_popular_contest_sitecontest .tabs_alt ul li.fright{ float: none }
+/*ul.sitecontest_contests_list_view > li, .entries.seaocore_browse_list > li{ padding: 0!important; }*/
+.edit_email_setting {
+    top: 25px;
+}
+.sitepwa_layout_container .profile_cover_head_section .profile_main_photo_wrapper {
+    margin: 0 auto !important;
+    margin-left: 20px !important;
+}
+[dir=rtl] .sitepwa_layout_container .profile_cover_head_section .profile_main_photo_wrapper {
+    margin-left: 0 !important;
+    margin-right: 20px !important;
+}
+.sitepwa_layout_container .profile_cover_head_section .cover_photo_profile_options .coverphoto_navigation ul {
+    left: auto;
+}
+[dir=rtl] .sitepwa_layout_container .profile_cover_head_section .cover_photo_profile_options .coverphoto_navigation ul {
+    right: auto;
+}
+.sitepwa_layout_widget #searchBox .form-elements .form-wrapper .selectize-control {
+    min-width: 100%;
+    max-width: 100%;
+}
+.owl-prev:before,
+.owl-next:before{ position: absolute; top:50%; left:50%; color: #fff; transform: translate(-50%, -50%); font-weight: 900; }
+.layout_sitecontest_entry_sitecontest video,
+.layout_sitecontest_entry_sitecontest img
+{ width: 100%; }
+.sitepwa_layout_widget.layout_sitecontest_entry_sitecontest h2,
+.sitepwa_layout_widget.layout_sitecontest_entry_sitecontest h4
+ {text-align: center;}
+
+ /*.layout_core_menu_mini #core_menu_mini_menu > ul > li a.show_icons i {
+ 	display: none !important;
+ }*/
+ /*.layout_core_menu_mini #core_menu_mini_menu > ul > li a.show_icons {
+ 	width: 20px !important;
+ 	height: 20px !important;
+ }*/
+ /*.guest-user .layout_core_menu_mini #core_menu_mini_menu > ul > li a.show_icons {
+ 	width: auto !important;
+ }*/
+ ul.sitevideo_sitevideos .sitevideo_sitevideos_lastreply{
+ 	margin-bottom: 20px;
+ 	float: none;
+ }
+
+.layout_calendar_schedule_search #find-element {
+	margin-top: 16px;
+}
+#calendar .fc-state-default {
+    height: 35px;
+    line-height: 15px;
+    margin-bottom: 15px;
+}
+.bottom_content button {
+    margin-bottom: 10px;
+}
+.cal-users-head a:before {
+	font-family: 'Font Awesome 5 Free';
+}
+
+.sitepwa_layout_page_calendar_index_index #calendar .fc-button-group button,
+.sitepwa_layout_page_calendar_index_index #calendar .fc-left button
+{ height: auto; }
+
+
+#global_page_calendar-schedule-create #buttons-wrapper #buttons-element #submit-wrapper {
+	margin:0;
+}
+
+#global_page_calendar-schedule-create #buttons-wrapper #buttons-element{ display: flex; align-items: center;}
+#global_page_calendar-schedule-create #buttons-wrapper #buttons-element #cancel{ margin-left: 5px; }
+.sitepwa_core_mini_update{ position: relative;}
+/*.sitepwa_minimenu .generic_layout_container.layout_core_menu_mini,
+.sitepwa_minimenu .generic_layout_container.layout_core_menu_mini ul,
+.sitepwa_minimenu .generic_layout_container.layout_core_menu_mini ul >li
+{overflow: visible;}*/
+
+.sitepwa_minimenu .generic_layout_container.layout_core_menu_mini ul >li .minimenu_update_count_bubble{ top: -8px;}
+#calendar_create ul.form-errors > li:before{ content: "" }
+
+/*#buttons-wrapper #buttons-element{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}*/
+#buttons-wrapper #buttons-element a#cancel {
+    margin-left: 10px;
+}
+#user_form_auth_forgot #buttons-wrapper {
+	vertical-align: top;
+}
+
+h3.sep{ height: auto !important; }
+h3.sep > span {
+  position: static !important;
+}
+
+#buttons-element a.buttonlink.seaocore_icon_add.se_create_more {
+    flex: 0 0 85%;
+    max-width: 85%;
+    text-align: center;
+}
+#buttons-wrapper #buttons-element{ flex-wrap: wrap; }
+.sitepwa_layout_widget .seaocore_searchform_criteria.seaocore_search_horizontal.seaocore_searchform_criteria_advanced .browsesitemembers_criteria ul li {
+    margin-left: 0;
+}
+.sitepwa_logged_in_member .user_profile_edit .form-elements .form-wrapper .form-label {
+  width: auto !important;
+}
+.sitepwa_logged_in_member .global_form div.form-wrapper {
+    overflow: visible !important;
+}
+
+@media only screen and (max-width: 600px){
+
+  #activity-post-container.adv_post_container_activator_buttons .composer_activator_expand_more_options > span.compose-activator {
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+}

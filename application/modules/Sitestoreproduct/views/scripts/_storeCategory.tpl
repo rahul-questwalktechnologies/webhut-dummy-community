@@ -1,0 +1,114 @@
+<?php
+/**
+ * SocialEngine
+ *
+ * @category   Application_Extensions
+ * @package    Sitestoreproduct
+ * @copyright  Copyright 2012-2013 BigStep Technologies Pvt. Ltd.
+ * @license    http://www.socialengineaddons.com/license/
+ * @version    $Id: _storeCategory.tpl 2013-09-02 00:00:00Z SocialEngineAddOns $
+ * @author     SocialEngineAddOns
+ */
+ ?>
+
+<div class="form-wrapper" id="subcategory_id-wrapper" style='display:none;'>
+	<div class="form-label" id="subcategory_id-label">
+		<label class="optional" for="subcategory_id"><?php echo $this->translate('Sub-Category');?></label>
+	</div>
+	<div class="form-element" id="subcategory_id-element">
+		<select id="subcategory_id" name="subcategory_id" onchange='addOptions(this.value, "subcat_dependency", "subsubcategory_id", 0); setHiddenValues("subcategory_id");'></select>
+	</div>
+</div>
+
+<div class="form-wrapper" id="subsubcategory_id-wrapper" style='display:none;'>
+	<div class="form-label" id="subsubcategory_id-label">
+		<label class="optional" for="subsubcategory_id"><?php echo $this->translate('3%s Level Category', "<sup>rd</sup>") ?></label>
+	</div>
+	<div class="form-element" id="subsubcategory_id-element">
+		<select id="subsubcategory_id" name="subsubcategory_id" onchange='setHiddenValues("subsubcategory_id")' ></select>
+	</div>
+</div>
+
+<script type="text/javascript">
+  
+  function setHiddenValues(element_id) {
+    scriptJquery('#hidden_'+element_id).val(scriptJquery(element_id).val());
+  }
+  
+	function addOptions(element_value, element_type, element_updated, DOMContentLoaded) {
+
+		var element = scriptJquery("#" + element_updated);
+    if(DOMContentLoaded == 0){
+			switch(element_type){
+			case 'cat_dependency':
+				scriptJquery('#subcategory_id'+'-wrapper').css( 'display', 'none' );
+				clear(scriptJquery('#subcategory_id'));
+					scriptJquery('#subcategory_id').val(0);
+          scriptJquery('#hidden_subcategory_id').val(0);
+			case 'subcat_dependency':
+				scriptJquery('#subsubcategory_id'+'-wrapper').css( 'display', 'none' );
+				clear(scriptJquery('#subsubcategory_id'));
+					scriptJquery('#subsubcategory_id').val(0);
+          scriptJquery('#hidden_subsubcategory_id').val(0);
+     }
+    }
+    
+    if(element_value <= 0) return;  
+  
+  	var url = '<?php echo $this->url(array('module' => 'sitestoreproduct', 'controller' => 'general', 'action' => 'store-categories'), "admin_default", true);?>';
+    en4.core.request.send(scriptJquery.ajax({      	
+      url : url,
+      data : {
+        format : 'json',
+        element_value : element_value,
+				element_type : element_type
+      },
+
+      success : function(responseJSON) {
+				var categories = responseJSON.categories;
+					var option = document.createElement("OPTION");
+					option.text = "";
+					option.value = 0;
+					element.options.add(option);
+				for (i = 0; i < categories.length; i++) {
+					var option = document.createElement("OPTION");
+					option.text = categories[i]['category_name'];
+					option.value = categories[i]['category_id'];
+					element.options.add(option);
+				}
+
+				if(categories.length  > 0 )
+					document.getElementById(element_updated+'-wrapper').style.display = 'block';
+				else
+					document.getElementById(element_updated+'-wrapper').style.display = 'none';
+        if(categories.length<=0)
+          scriptJquery('#hidden_'+element_updated).val(0);
+        if(DOMContentLoaded == 1 && scriptJquery('#hidden_'+element_updated).val()){
+          document.getElementById(element_updated).val(scriptJquery('#hidden_'+element_updated).val());
+        }
+			}
+
+		}),{'force':true});
+	}
+
+	function clear(element)
+	{ 
+		for (var i = (element.options.length-1); i >= 0; i--)	{
+			element.options[ i ] = null;
+		}
+	}
+  
+  window.addEventListener('DOMContentLoaded', function() {
+		scriptJquery('#hidden_category_id-wrapper').css( 'display', 'none' );
+    scriptJquery('#hidden_subcategory_id-wrapper').css( 'display', 'none' );
+    scriptJquery('#hidden_subsubcategory_id-wrapper').css( 'display', 'none' );
+    
+    if(scriptJquery("#hidden_category_id").val()) {
+     addOptions(scriptJquery("#hidden_category_id").val(),'cat_dependency', 'subcategory_id',1);
+    
+     if(scriptJquery("#hidden_subcategory_id").val()) {
+      addOptions(scriptJquery("#hidden_subcategory_id").val(),'subcat_dependency', 'subsubcategory_id',1);
+     }
+    }   
+	});
+</script>

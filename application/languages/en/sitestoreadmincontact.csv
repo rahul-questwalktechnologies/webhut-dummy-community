@@ -1,0 +1,28 @@
+"_EMAIL_SITESTOREADMINCONTACT_CONTACTS_EMAIL_NOTIFICATION_TITLE";"Contact Store
+Owners Email Notification"
+"_EMAIL_SITESTOREADMINCONTACT_CONTACTS_EMAIL_NOTIFICATION_DESCRIPTION";"This
+email is sent to Store Admins when Site Admin contact them through emails or
+messages."
+"_EMAIL_SITESTOREADMINCONTACT_CONTACTS_EMAIL_NOTIFICATION_SUBJECT";"[subject]"
+"_EMAIL_SITESTOREADMINCONTACT_CONTACTS_EMAIL_NOTIFICATION_BODY";"
+[template_header]
+[header]
+
+[message]
+
+[footer]
+[template_footer]"
+"Status";"Status"
+"Hold down the CTRL key to select or de-select specific Store Status for which Admins of corresponding Stores need to be sent emails.";"Hold down the CTRL key to select or de-select specific Store Status for which Admins of corresponding Stores need to be sent emails."
+"All Stores";"All Stores"
+"Draft Stores";"Draft Stores"
+"Published Stores";"Published Stores"
+"Open Stores";"Open Stores"
+"Closed Stores";"Closed Stores"
+"Featured Stores";"Featured Stores"
+"Sponsored Stores";"Sponsored Stores"
+"Approved Stores";"Approved Stores"
+"Dis-approved Stores";"Dis-approved Stores"
+"Running Stores";"Running Stores"
+"Expired Stores";"Expired Stores"
+"Hold down the CTRL key to select or de-select specific Store Status for which Admins of corresponding Stores need to be sent messages.";"Hold down the CTRL key to select or de-select specific Store Status for which Admins of corresponding Stores need to be sent messages."

@@ -1,0 +1,1346 @@
+{
+  "type": "module",
+  "name": "sitepagepoll",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Sitepagepoll",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:27:36 +0000",
+  "title": "Directory \/ Pages - Polls Extension",
+  "description": "Directory \/ Pages - Polls Extension",
+  "thumb": "application\/modules\/Sitepagepoll\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:27:36 +0000",
+    "title": "Directory \/ Pages - Polls Extension",
+    "description": "Directory \/ Pages - Polls Extension",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Sitepagepoll\/settings\/install.php",
+    "class": "Sitepagepoll_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Sitepagepoll": {
+      "type": "directory",
+      "path": "application\/modules\/Sitepagepoll",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/AdminWidgetsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 721,
+          "sha1": "ab9d61c29d3c222a9572ae4a1865afea2a7086c2"
+        },
+        {
+          "path": "controllers\/AdminController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1921,
+          "sha1": "dbb08abb7c2a5f4e67302affed59921eebb4f222"
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19304,
+          "sha1": "b45d1925536673fbdccb112a1f2ffa758c018848"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1828,
+          "sha1": "a8f56c8c76f0f948af0732a85eab7d588b65a1b5"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7469,
+          "sha1": "0ea530f8ff8cd9cf4b7a35aee5a51d2118884a64"
+        },
+        {
+          "path": "controllers\/license\/license1.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 35496,
+          "sha1": "91ec6e4a6873bc2f95a168cf9c7b2e61bd096bb7"
+        },
+        {
+          "path": "controllers\/license\/widgetSettings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11333,
+          "sha1": "d9efde73f5b5b9c1d41b7b35ffbf4c8b55a7b8c7"
+        },
+        {
+          "path": "controllers\/license\/license.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7306,
+          "sha1": "b1b2b53a4aaf6b3e5613f83e2d1b8f90dcded73c"
+        },
+        {
+          "path": "controllers\/license\/README.txt",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 456,
+          "sha1": "0ae94f034c0d2d2010470a40e64e3bd5eeb5e0bd"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4261,
+          "sha1": "323d750fb51f89f28e29c8a687e4c10208a9e497"
+        },
+        {
+          "path": "controllers\/license\/mobileLayoutCreation.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2600,
+          "sha1": "265ba5889fa9e8ef71a18b0c2a989b3fba0dac3a"
+        },
+        {
+          "path": "controllers\/MobiController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2095,
+          "sha1": "3f310e7450e57983e931bac50bb37664752a1f5a"
+        },
+        {
+          "path": "controllers\/AdminManageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2914,
+          "sha1": "5920c85d70b12b29f24624d6e165c2e01ee6d015"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homevote-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homevote-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1207,
+          "sha1": "720a6111fcc879325d15a7392eeca2685a5e206b"
+        },
+        {
+          "path": "widgets\/homevote-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 986,
+          "sha1": "113a43599dd096282ea8dcfffcf5c3b97c3dd179"
+        },
+        {
+          "path": "widgets\/topcreators-sitepagepoll",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/topcreators-sitepagepoll\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 861,
+          "sha1": "1820751fdd24eb10dcbc650815b1f92ebee01413"
+        },
+        {
+          "path": "widgets\/topcreators-sitepagepoll\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2291,
+          "sha1": "b91c2e95ab6733ef1303e06cf236dd2ea153ca41"
+        },
+        {
+          "path": "widgets\/homerecent-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homerecent-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 985,
+          "sha1": "bad7151855dbe835f1c3941c248cbe5a88969e64"
+        },
+        {
+          "path": "widgets\/homerecent-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 792,
+          "sha1": "b4ab9dd23cd5552c0e0578af336a99679e6c5df7"
+        },
+        {
+          "path": "widgets\/sitepage-poll",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-poll\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4628,
+          "sha1": "ff5fc4b826d4bbd47b789b7391db1b67f61dea5f"
+        },
+        {
+          "path": "widgets\/sitepage-poll\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4058,
+          "sha1": "e42d12f85b2456496525e9f8556c215102fc3c2f"
+        },
+        {
+          "path": "widgets\/sitepage-poll\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-poll\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2734,
+          "sha1": "4e436166a695882c10829a2e7aab1f54255299f7"
+        },
+        {
+          "path": "widgets\/view-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/view-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2049,
+          "sha1": "e99b752e711cb9442733bf5216e6042ccf8b1626"
+        },
+        {
+          "path": "widgets\/view-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1520,
+          "sha1": "bc398808a1f912b8e1ca1a6a2853be9ea05846df"
+        },
+        {
+          "path": "widgets\/homelike-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homelike-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 978,
+          "sha1": "dac156606d974bf8f7a509ed192a80ad148d8327"
+        },
+        {
+          "path": "widgets\/homelike-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2370,
+          "sha1": "2144376899930e6aeab90713aadf7778a376c1d9"
+        },
+        {
+          "path": "widgets\/search-sitepagepoll",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/search-sitepagepoll\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7435,
+          "sha1": "31696b6d0515a95a6cac8f2a0e721633e0f2fdc5"
+        },
+        {
+          "path": "widgets\/search-sitepagepoll\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11004,
+          "sha1": "5113fb1d264112fab4f91546510f881c75830f21"
+        },
+        {
+          "path": "widgets\/like-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/like-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1831,
+          "sha1": "8f8cf316282a90c6472b6d57d85480081a8a255f"
+        },
+        {
+          "path": "widgets\/like-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1529,
+          "sha1": "80fcadb5c2d2c93873c638145e71477fcf7736e3"
+        },
+        {
+          "path": "widgets\/vote-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/vote-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2060,
+          "sha1": "e8b6226553afeae13d962b625f945ed4edd57b71"
+        },
+        {
+          "path": "widgets\/vote-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 792,
+          "sha1": "fc850179803d0a96a191cc4f89e8522001e647b2"
+        },
+        {
+          "path": "widgets\/sitepagepoll-content",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepagepoll-content\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5962,
+          "sha1": "3918a2ea2314b6ec59caf7edf8e3ee3a411fc722"
+        },
+        {
+          "path": "widgets\/sitepagepoll-content\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3272,
+          "sha1": "a8f48f9118e543636dd643d40aaf12f00d13cbdb"
+        },
+        {
+          "path": "widgets\/sitepagepoll-content\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepagepoll-content\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1761,
+          "sha1": "73e7ee1ebd1f2820f0f507b011138bcb3c0ca67d"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3673,
+          "sha1": "d96220e008eccc00bc132ad957775238faceceac"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2218,
+          "sha1": "c44f3350da9a455cec3974de51e3e300ec8cc6ee"
+        },
+        {
+          "path": "widgets\/comment-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/comment-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1785,
+          "sha1": "afb00f278fa89f00a5802ed86049c1fa61ec2e4d"
+        },
+        {
+          "path": "widgets\/comment-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 794,
+          "sha1": "ec8445574b9006d8b2eb76f8ed462fcac11efd69"
+        },
+        {
+          "path": "widgets\/homecomment-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homecomment-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 966,
+          "sha1": "0e7cec2ddd7f510790cf1fa2da61ae0bd283674a"
+        },
+        {
+          "path": "widgets\/homecomment-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 992,
+          "sha1": "118deb159c8b84f98738f7ee7519db44d5155e5c"
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredpoll",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredpoll\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1110,
+          "sha1": "db6a32158d453194516436ba75ae92bd129246df"
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredpoll\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 988,
+          "sha1": "20ec448fe0669fd0e1b36d26a33d9eda0893666e"
+        },
+        {
+          "path": "widgets\/recent-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/recent-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1837,
+          "sha1": "29fe7c6e8df295f53236bb641a77c34881e0bfc7"
+        },
+        {
+          "path": "widgets\/recent-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 793,
+          "sha1": "07fd4aa41381b256b76661a954ffe61c95dd460e"
+        },
+        {
+          "path": "widgets\/profile-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6572,
+          "sha1": "d6a7d512ee192cf575ebd616a3f308d6a89e5215"
+        },
+        {
+          "path": "widgets\/profile-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21360,
+          "sha1": "818606b3793e9a09a1611a8f2c40d188c777533a"
+        },
+        {
+          "path": "widgets\/homeview-sitepagepolls",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homeview-sitepagepolls\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 981,
+          "sha1": "825a179b67852d2ffcd27165b2957d40f7b07e10"
+        },
+        {
+          "path": "widgets\/homeview-sitepagepolls\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2362,
+          "sha1": "97b41cbb9ed3f4b61ba2abad7c0ffcda3646dd33"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/mobile_tablet.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1605,
+          "sha1": "e4b118e123cbfeebbde087060e47747ff74d4c79"
+        },
+        {
+          "path": "externals\/styles\/mobile.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2911,
+          "sha1": "b6db1487dfef4408fe8dcbc4c123c9f701de9330"
+        },
+        {
+          "path": "externals\/styles\/style_sitepagepoll.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1843,
+          "sha1": "9944234575ffe3bec7a7390077c81f9e80173f5e"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3066,
+          "sha1": "0fd22e97832ffbc198e929092f0fb29654d10bf3"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/smcore.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4058,
+          "sha1": "ef050362157ed50293404ae845d1945574e862cc"
+        },
+        {
+          "path": "externals\/scripts\/core.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4857,
+          "sha1": "8471f6250d3098c0fa567eb7b5fad5f122a999c7"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/nophoto_poll_thumb_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 243,
+          "sha1": "f2f76f70cf5b5f5eaea48b791709e314380dfdfa"
+        },
+        {
+          "path": "externals\/images\/sitepagepoll_approved1.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1012,
+          "sha1": "5c19528232d7dca4d2eb8eb55064f6d4bdcc3e69"
+        },
+        {
+          "path": "externals\/images\/spinner_temp.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 404,
+          "sha1": "d5f3b09999556ecb5da33466f4233d1d31b885d0"
+        },
+        {
+          "path": "externals\/images\/nophoto_poll_thumb_profile.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1317,
+          "sha1": "b699240d017052135f1c1243bfa4a77daf49644c"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13615,
+          "sha1": "380b3c77f09066050738fdd8d8f7098a30458d45"
+        },
+        {
+          "path": "externals\/images\/sitepagepoll_approved0.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1018,
+          "sha1": "8f57c40b6a771c8695d412ca34beac2d46a7d22d"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.5-4.1.5p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 296,
+          "sha1": "9ed0e297bd546375c7d54cbeece967a8861a2b9c"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.7p2-4.1.7p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 564,
+          "sha1": "36183b8be847e6ac91c6a34e403ef00d5de78711"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.5p2-4.1.5p5.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 456,
+          "sha1": "ae370b087448eab39ac054c35844eb1b3c54bfca"
+        },
+        {
+          "path": "settings\/content_user.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3245,
+          "sha1": "140941c7dc97bfce222c248380a0eb28772e3d69"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.6-4.2.9.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 471,
+          "sha1": "835ef90371dd63915f63abcf5b8acf0b8ddb05e7"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1534,
+          "sha1": "324050419e48ecfb8b8c893a97903ce6bb457f48"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.6-4.1.6p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1015,
+          "sha1": "e56c0ba1eb70576300759c9e9794c7b64bb1aae1"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15107,
+          "sha1": "af1810272dbdfd9e25bd3a6b9fa9f561232aa3fd"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 30340,
+          "sha1": "ee4a205e5544926fd401efcbdf6f9f4b5af67828"
+        },
+        {
+          "path": "settings\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/sitemobile\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2121,
+          "sha1": "6d9c6f29730c83681a6a73c559ba6b5bf69ae02c"
+        },
+        {
+          "path": "settings\/sitemobile\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2511,
+          "sha1": "dfd852712e6a2c8ffc09a39740c2875d5fe61e9e"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.8p3-4.2.0.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 538,
+          "sha1": "098a31035f2c8814ff6f20f9c536e46818d51db2"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.0-4.2.1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 314,
+          "sha1": "0db6586bdaacf52c6f93d058e30be52a9015441c"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5418,
+          "sha1": "fd95317fd373121915db4fafd9dc1ccf5ab33636"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/_sitemobile_sitepagepoll.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5716,
+          "sha1": "d8ac290b1b553af8c849c322eeaa9a397769f259"
+        },
+        {
+          "path": "views\/scripts\/partialpol.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1544,
+          "sha1": "de71f5c511006352225df95fe1b1532a912a5fbb"
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2518,
+          "sha1": "a7166c112e05918155a3ab92bb7dcd06a9ee2b0a"
+        },
+        {
+          "path": "views\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5900,
+          "sha1": "4d20e5887ffa55eb8837907fd969e4b37e450fe5"
+        },
+        {
+          "path": "views\/scripts\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1065,
+          "sha1": "0194c84a82599500b6f2a8640256bfa9d05f98ce"
+        },
+        {
+          "path": "views\/scripts\/pollWidgetsCode.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 921,
+          "sha1": "12f84ac036b513aa1324aa6bf4d592748ab8d1ce"
+        },
+        {
+          "path": "views\/scripts\/_sitepagepoll.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8464,
+          "sha1": "0862d1123c99e368314783349e3be76686619cec"
+        },
+        {
+          "path": "views\/scripts\/admin-widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-widgets\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 914,
+          "sha1": "aca4d4aa56512b815fb3f535387df529c90c843e"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1205,
+          "sha1": "07bcfe8651d4facef35c456b6861d1485312d61b"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 930,
+          "sha1": "740c921238650c205b4ed7a5cb0407769d2f7337"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5078,
+          "sha1": "aa03192edf6225fdb70d509488b4efafd2000cf5"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/form.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 529,
+          "sha1": "a4f7e9253ecc2f147f03ecb40fea2685e0d96a0e"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 815,
+          "sha1": "e7ad378b8629976bfe4c95486a65af639c1667e3"
+        },
+        {
+          "path": "views\/scripts\/pollWidgets.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 912,
+          "sha1": "9fcd2dbd967cbb6ba03d952e5d8bb22c1c9b6a79"
+        },
+        {
+          "path": "views\/scripts\/_formButtonCancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 714,
+          "sha1": "fe596e7ab92b23ca8a347218dad9d711b8d06ed4"
+        },
+        {
+          "path": "views\/scripts\/pagination",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/pagination\/pagination.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1486,
+          "sha1": "2bf38423134266e007c8d2e4e8fcb8dba3dc6f5f"
+        },
+        {
+          "path": "views\/scripts\/admin-manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8406,
+          "sha1": "c56870872cd507eeb30e82364d57305a40312aa5"
+        },
+        {
+          "path": "views\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/_sitemobile_sitepagepoll.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5704,
+          "sha1": "cf63627ab4d088f700965f2da855f620771086c7"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1536,
+          "sha1": "6016028931e88167f0c112ca6ec222185f5b14d6"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4273,
+          "sha1": "45fa84d022323909106036648d5e5ca8305d295a"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/_formButtonCancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 728,
+          "sha1": "e32b24bc643361b38472751b08c8a444fb74edc4"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4794,
+          "sha1": "a8fc5a5c1fe18146400fff5177557dda760ca1c2"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 930,
+          "sha1": "65967761fe0592da0663c9a4409403ff553cdc91"
+        },
+        {
+          "path": "Plugin\/Sitemobile.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9027,
+          "sha1": "babec4129590f02d9a2576b5702e5326ac2ef086"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2446,
+          "sha1": "e025c54ae4ae9822c8a3eaef209997f356de56ec"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Votes.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 401,
+          "sha1": "f25b3fe4e5eb86fafd0b20a9f0130da323bd6251"
+        },
+        {
+          "path": "Model\/DbTable\/Options.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 405,
+          "sha1": "e8bd3da480e27bf8f53da5d02e6a330f498def48"
+        },
+        {
+          "path": "Model\/DbTable\/Polls.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14405,
+          "sha1": "01534d0ed4e03b821bae0fe6814a79f27d2e6f39"
+        },
+        {
+          "path": "Model\/Poll.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9268,
+          "sha1": "67eee99c44944efb0f348167a831d5d6937eab33"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 846,
+          "sha1": "9b47638f295dc86c59cf405c5690089836aea5de"
+        },
+        {
+          "path": "Form\/Admin\/Widget.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3522,
+          "sha1": "85c81029f2ccc774d78c843bc129b0f074760ed3"
+        },
+        {
+          "path": "Form\/Admin\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6592,
+          "sha1": "9daa291e65a4eef27e96d429bcea41fea206558d"
+        },
+        {
+          "path": "Form\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3162,
+          "sha1": "883c21d81ccd38c977419c9b96cb60e80e906490"
+        },
+        {
+          "path": "Form\/Searchwidget.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9236,
+          "sha1": "a35db1c3b6d4a848d610e1d35d335c99f20516db"
+        },
+        {
+          "path": "View",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper\/PagePollVoteHash.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 916,
+          "sha1": "e03fdacea557e71d7707236ccf91924916e8e469"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 710,
+          "sha1": "5fab9f77b82c395e223bf11659b8285448fccfa2"
+        }
+      ]
+    },
+    "application\/languages\/en\/sitepagepoll.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/sitepagepoll.csv",
+      "structure": {
+        "path": "sitepagepoll.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 12514,
+        "sha1": "80538e03007d386d5005bac84a9d0debfba6b363"
+      }
+    }
+  }
+}

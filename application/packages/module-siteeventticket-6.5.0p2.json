@@ -1,0 +1,3356 @@
+{
+  "type": "module",
+  "name": "siteeventticket",
+  "version": "6.5.0p2",
+  "revision": null,
+  "path": "application\/modules\/Siteeventticket",
+  "repository": null,
+  "sku": null,
+  "date": "Wed, 27 Dec 2023 12:49:41 +0000",
+  "title": "Advanced Events - Events Booking, Tickets Selling & Paid Events Extension",
+  "description": "Advanced Events - Events Booking, Tickets Selling & Paid Events Extension",
+  "thumb": "application\/modules\/Siteeventticket\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Wed, 27 Dec 2023 12:49:41 +0000",
+    "title": "Advanced Events - Events Booking, Tickets Selling & Paid Events Extension",
+    "description": "Advanced Events - Events Booking, Tickets Selling & Paid Events Extension",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Siteeventticket\/settings\/install.php",
+    "class": "Siteeventticket_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Siteeventticket": {
+      "type": "directory",
+      "path": "application\/modules\/Siteeventticket",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/AdminCouponController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6772,
+          "sha1": "a0990ded91983a02d8724e3f321bd1fba2d17df4"
+        },
+        {
+          "path": "controllers\/AdminMigrateController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9543,
+          "sha1": "4ed02992daa6f4b627f299e7fd1ffc42d6a6d1e4"
+        },
+        {
+          "path": "controllers\/AdminTransactionController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21589,
+          "sha1": "9ab32a7499a256a3061ff41206674bdc93a39116"
+        },
+        {
+          "path": "controllers\/AdminReportController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11678,
+          "sha1": "8881c23ea01fda91087ab6b1acf15f3e2dba3a72"
+        },
+        {
+          "path": "controllers\/siteapi",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/siteapi\/PaymentController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7128,
+          "sha1": "253b71cc1aab77abedf4fe2e14e0836e2602949b"
+        },
+        {
+          "path": "controllers\/siteapi\/TicketController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 25560,
+          "sha1": "8041e4638be8626ee3d6738a069dd56ca1587e28"
+        },
+        {
+          "path": "controllers\/siteapi\/OrderController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 45981,
+          "sha1": "587ea1af5e8f61c8b164efc6a3f389fe78dc6d62"
+        },
+        {
+          "path": "controllers\/siteapi\/CouponController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3542,
+          "sha1": "490730c48ea506e43666137ed084c9ccb950a423"
+        },
+        {
+          "path": "controllers\/PaymentController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11349,
+          "sha1": "c713ac4b180f436510c19dfcefd38e94072a0314"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18708,
+          "sha1": "5413dfeed0d7318367bf1bdcce9262de9dc5a2a7"
+        },
+        {
+          "path": "controllers\/TicketController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 34282,
+          "sha1": "59ce4b5b8227ea5e1c04010c8ef684d200cb771b"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19409,
+          "sha1": "654204f2e50b6e4884993cda9c5284f77c5d33d8"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8319,
+          "sha1": "e2786f31806947bb5b45c19f1adfe2062160e1ce"
+        },
+        {
+          "path": "controllers\/OrderController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 138865,
+          "sha1": "025f83425efca864dda45e7ed2d837b43f9acb15"
+        },
+        {
+          "path": "controllers\/CouponController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 31924,
+          "sha1": "f3af49c7b9d4066b840cb091cc4b3edf3d502055"
+        },
+        {
+          "path": "controllers\/ReportController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14182,
+          "sha1": "106ec9f70c5fd95f5e0b8918b5ba49646bc6a9a5"
+        },
+        {
+          "path": "controllers\/AdminDompdfController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5501,
+          "sha1": "e07816937d4da6efe0715ef0ae0463e5ef709946"
+        },
+        {
+          "path": "controllers\/TaxController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4404,
+          "sha1": "b3c95f45a41086a83f2a400572390c3763577ef4"
+        },
+        {
+          "path": "controllers\/AdminPaymentController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24754,
+          "sha1": "407796e70405cb43b517b6d2a4b02cf6d825190d"
+        },
+        {
+          "path": "controllers\/AdminManageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 29456,
+          "sha1": "cbaaa30aee9ba39f943257eebb79856c475d5e05"
+        },
+        {
+          "path": "controllers\/EventBillPaymentController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8439,
+          "sha1": "17866c6e23cf313544851584062a50dcc8dd5406"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/my-tickets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/my-tickets\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3442,
+          "sha1": "3d23e9bdbea9125b7f992602422c3b2fccb3af13"
+        },
+        {
+          "path": "widgets\/my-tickets\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6840,
+          "sha1": "630c63a1ccf8d55c33db509a6cd3d0cea2902197"
+        },
+        {
+          "path": "widgets\/tickets-buy",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/tickets-buy\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7159,
+          "sha1": "24917086b89e5a25e1f70019c8c9756f238fe896"
+        },
+        {
+          "path": "widgets\/tickets-buy\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24183,
+          "sha1": "f3e051201f7ea8098dc3932f2913c480a2a74824"
+        },
+        {
+          "path": "widgets\/search-coupons",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/search-coupons\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6745,
+          "sha1": "4299946842c467a22751c651a32918f21eaea85b"
+        },
+        {
+          "path": "widgets\/search-coupons\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5607,
+          "sha1": "3b3905d61578a8cc1731c9970c43b8c597fe3b27"
+        },
+        {
+          "path": "widgets\/browse-coupons",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/browse-coupons\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5031,
+          "sha1": "27a925dd59fe93a55181357f907371e8d6b72533"
+        },
+        {
+          "path": "widgets\/browse-coupons\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7571,
+          "sha1": "2ded46920716fd1b30b44a5a4e0c950e0addabe5"
+        },
+        {
+          "path": "widgets\/members-bought-ticket",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/members-bought-ticket\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3517,
+          "sha1": "3adbb0b7bd848e629706137fe2955fb1fce4b9bc"
+        },
+        {
+          "path": "widgets\/members-bought-ticket\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6897,
+          "sha1": "4b9edce81c82dfd0ac803eefab0987d622575af6"
+        },
+        {
+          "path": "widgets\/event-tickets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/event-tickets\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4452,
+          "sha1": "d6f059803305b1461bd7d1069cfe26aecc27357f"
+        },
+        {
+          "path": "widgets\/event-tickets\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3856,
+          "sha1": "bcaa4eda82c353ff567254b41782afbed5e1b8c0"
+        },
+        {
+          "path": "widgets\/latest-orders",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/latest-orders\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1796,
+          "sha1": "821db7717bd58b0240cb8a1dffd9461bc499a4db"
+        },
+        {
+          "path": "widgets\/latest-orders\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2945,
+          "sha1": "530b70c518220ac0929619fcd97bf56e09ebd2c6"
+        },
+        {
+          "path": "widgets\/sales-figures",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sales-figures\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2326,
+          "sha1": "5574f7f865ab017eb45df935ba0b7ca4b0577661"
+        },
+        {
+          "path": "widgets\/sales-figures\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1640,
+          "sha1": "b37b3d6c0638c2f3a16f4e6c527d8db0c8ee1c2b"
+        },
+        {
+          "path": "widgets\/coupon-content",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/coupon-content\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2462,
+          "sha1": "dd6870e3174183637726386f287a561b0c62c63e"
+        },
+        {
+          "path": "widgets\/coupon-content\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10028,
+          "sha1": "b73e527797b3772f686de547352a9673d0f7b623"
+        },
+        {
+          "path": "widgets\/ticket-statistics",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/ticket-statistics\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2678,
+          "sha1": "c2eb754c698e4f533492587f8f451840766c5bf3"
+        },
+        {
+          "path": "widgets\/ticket-statistics\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3104,
+          "sha1": "3b7ec036195014da4721b35cbb7ed08b7ba002b0"
+        },
+        {
+          "path": "widgets\/event-profile-coupons",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/event-profile-coupons\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3454,
+          "sha1": "ef861dcc82960237faa9ad2a61b706b661dcf222"
+        },
+        {
+          "path": "widgets\/event-profile-coupons\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10694,
+          "sha1": "c822a07606a5a3e95b0157727167dea260b91cf2"
+        },
+        {
+          "path": "widgets\/terms-of-use",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/terms-of-use\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1153,
+          "sha1": "85b301e743f770a0816a58d06bcffcac2f680e45"
+        },
+        {
+          "path": "widgets\/terms-of-use\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 383,
+          "sha1": "862c84c7a2d7937abdb7a36a9aa5adff7fc1b6eb"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/style_siteeventticket.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8636,
+          "sha1": "a7e3bc58807a442f369de4f9453b2db8790589df"
+        },
+        {
+          "path": "externals\/styles\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1590,
+          "sha1": "96238e37dea3053cfffcae076fd51faeac8bdc6d"
+        },
+        {
+          "path": "externals\/styles\/style_siteeventticket_print.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3006,
+          "sha1": "57135c8ef022b3ae69eed2cd307aa723993ee374"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4556,
+          "sha1": "428ca05b240c70872a27419b3af18ea4fdffde93"
+        },
+        {
+          "path": "externals\/styles\/style_siteeventcoupon.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7643,
+          "sha1": "3274a09ac46dec020c51a57a50dbdf2a7adef2b1"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/core.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10785,
+          "sha1": "0a8a106446f6c053df71b01aefb2d6075ea7c905"
+        },
+        {
+          "path": "externals\/scripts\/ajaxupload.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2869,
+          "sha1": "fdbe046ccdaf1d2f2813ffdddd138a1819852945"
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/ticket.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1358,
+          "sha1": "927b11827b53bb23f8516977cb309b513e3fdaf7"
+        },
+        {
+          "path": "externals\/images\/view.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14836,
+          "sha1": "ec2a7ce6e87968f4a310f2d258e0478ac33d75ac"
+        },
+        {
+          "path": "externals\/images\/bg2.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 135,
+          "sha1": "8cd2d25e20939f418979536b20037c3ca4026e0e"
+        },
+        {
+          "path": "externals\/images\/bank.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1319,
+          "sha1": "4e45b759b538fd5c73680f1b384e5119685fae57"
+        },
+        {
+          "path": "externals\/images\/tip-bg.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 117,
+          "sha1": "29206903780cb8129b2c9813c280dcaee30ee842"
+        },
+        {
+          "path": "externals\/images\/money.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 741,
+          "sha1": "a07f9423cbd81ad481e69f3c4211e4e43951d5cd"
+        },
+        {
+          "path": "externals\/images\/nophoto_coupon_thumb_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3998,
+          "sha1": "5952e6b4206be6b95279138c75c7316ec93ae80c"
+        },
+        {
+          "path": "externals\/images\/send.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3305,
+          "sha1": "d66e7354fcfe133d9d00f86757170a1cccc733d2"
+        },
+        {
+          "path": "externals\/images\/paypal.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1856,
+          "sha1": "74605e953e743d187e6864b376b7298373e88e57"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21402,
+          "sha1": "9d0fbbf1b5ad87ca79d2dcf85c22e32ffda5a0a4"
+        },
+        {
+          "path": "externals\/images\/loading.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1849,
+          "sha1": "dcabdd743fd3e9d7bd5647abeb86e66a3e6f9597"
+        },
+        {
+          "path": "externals\/images\/printer.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 943,
+          "sha1": "ce6d2622e953fde61de6234fc1b1d2745e5b0d5f"
+        },
+        {
+          "path": "externals\/images\/2-checkout.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2723,
+          "sha1": "c8f3ec37c50ef444f995846a3e0f5e63d05aab46"
+        },
+        {
+          "path": "externals\/images\/arrow-bottom.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 206,
+          "sha1": "c4b0449f98c44b0e885fe8ce13500db498a087aa"
+        },
+        {
+          "path": "externals\/images\/back.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 345,
+          "sha1": "cc0eecde5d7e957071a9d72f751384ca974631fa"
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/images\/coupon_thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4230,
+          "sha1": "929a7e8e285aa8bff0a034ed966ba672448f0e62"
+        },
+        {
+          "path": "externals\/images\/cod.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3275,
+          "sha1": "b0b47781d42530f1a89514b30a32920b7d69d53a"
+        },
+        {
+          "path": "externals\/images\/nophoto_coupon_thumb_normal.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10789,
+          "sha1": "ed73a0a7def550a026f0436c85530bdcc3924ee3"
+        },
+        {
+          "path": "externals\/images\/actlinks.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2901,
+          "sha1": "5339696c47f20c817909c05f111772aa93bf48f6"
+        },
+        {
+          "path": "externals\/images\/nophoto_coupon_thumb_profile.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 29384,
+          "sha1": "656f2951f18700fd9dba98c5726e55d379e59ca4"
+        },
+        {
+          "path": "externals\/images\/dis-bg.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1538,
+          "sha1": "d28736e679477779b65a06954caf64b01f4f0fff"
+        },
+        {
+          "path": "externals\/images\/check.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1925,
+          "sha1": "7736e47f17dbeac41f4dca36c2ce0d24ce0f12f7"
+        },
+        {
+          "path": "externals\/images\/arrow-top.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 220,
+          "sha1": "79760c01aa8240bbde66fb449b57e75c75874335"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6292,
+          "sha1": "84ab6bc77f1bafe2bf1eeedf2012fddad8b7d9e5"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14658,
+          "sha1": "884a8c6bc8f5494324e52365e4e43166cec0a32a"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 81748,
+          "sha1": "f7678083fcc0064905c1034bb8219263dad340cf"
+        },
+        {
+          "path": "settings\/my-upgrade-5.4.1p1-5.6.0p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 807,
+          "sha1": "217dcc91a218138f0cf56e1309041e960927c7f7"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6328,
+          "sha1": "9d0e8f83cd40cf170280b800ac9b8a7b696ac1a7"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/coupon",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/coupon\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11056,
+          "sha1": "6ca9d886e79a1149ad2e39086e7733a3df3453ea"
+        },
+        {
+          "path": "views\/scripts\/coupon\/print.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3214,
+          "sha1": "eb81f5a10f100f01ad72a9e85eee30c7be6a32cf"
+        },
+        {
+          "path": "views\/scripts\/coupon\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1270,
+          "sha1": "5392dc305e62fdbe5f47ee4e008a3d901c5e2e2b"
+        },
+        {
+          "path": "views\/scripts\/coupon\/send-coupon.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1171,
+          "sha1": "cb908b4440d9cca6f4c2e6c03e36135bf7cb2463"
+        },
+        {
+          "path": "views\/scripts\/coupon\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5279,
+          "sha1": "8a7af413b03f0d9936ff8425c30aade64d4d0127"
+        },
+        {
+          "path": "views\/scripts\/coupon\/_set-mail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3093,
+          "sha1": "472d7014145acb6653f223883b2eb73444f59866"
+        },
+        {
+          "path": "views\/scripts\/coupon\/enable-disable.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1835,
+          "sha1": "d6518441cb89391d4ce0f24f592889ef9c1ae96d"
+        },
+        {
+          "path": "views\/scripts\/coupon\/upload.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 349,
+          "sha1": "5995419a8a8d6e5dc7c2373d33703366d131ab78"
+        },
+        {
+          "path": "views\/scripts\/coupon\/resend-coupon.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1646,
+          "sha1": "6d1fc1be3f27d072c10b39703845069574323bea"
+        },
+        {
+          "path": "views\/scripts\/coupon\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7080,
+          "sha1": "c5a995b91e9aebbf07726e635795fc8834a2c691"
+        },
+        {
+          "path": "views\/scripts\/admin-transaction",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-transaction\/detail-order-commission-transaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4332,
+          "sha1": "a7b2b42e1de6142ebea99a1616382d83cc3fb879"
+        },
+        {
+          "path": "views\/scripts\/admin-transaction\/view-admin-transaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2454,
+          "sha1": "6177e9b6ad2bceb0060a1f9d15ab383374fea121"
+        },
+        {
+          "path": "views\/scripts\/admin-transaction\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10303,
+          "sha1": "216ec7234933c8f3bc78b237f7f32c3c0102570d"
+        },
+        {
+          "path": "views\/scripts\/admin-transaction\/order-commission-transaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11247,
+          "sha1": "a888c2595af033e88f95bae676173ffdf587663e"
+        },
+        {
+          "path": "views\/scripts\/admin-transaction\/detail-user-transaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5115,
+          "sha1": "3ae8b5fde62dbb7bc09f8ad9dce6caa78f44796f"
+        },
+        {
+          "path": "views\/scripts\/admin-transaction\/admin-transaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11918,
+          "sha1": "73532b32d433049154a891108671cdfaff52bf16"
+        },
+        {
+          "path": "views\/scripts\/_formSetDivAddress.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 527,
+          "sha1": "02210687e5c6bc8010ba53d77459937dced40802"
+        },
+        {
+          "path": "views\/scripts\/payment",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/payment\/process.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1768,
+          "sha1": "d031c036ed7ab3bb3805fa0542df93c50ab4c09c"
+        },
+        {
+          "path": "views\/scripts\/tax",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/tax\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4929,
+          "sha1": "91c2c74b77ee1331eb740cebf59524c81fb97e1a"
+        },
+        {
+          "path": "views\/scripts\/_orderRelatedTransaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19237,
+          "sha1": "a0f2dd49a907d39a768eafc16b61b14abbbdcd49"
+        },
+        {
+          "path": "views\/scripts\/_taxLoadingImage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 668,
+          "sha1": "8bb52c13645a0c347b62655e8ec9108b7beb4830"
+        },
+        {
+          "path": "views\/scripts\/admin-migrate",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-migrate\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3411,
+          "sha1": "64cc583002ecab3a2ed41805a91f825a8c72807c"
+        },
+        {
+          "path": "views\/scripts\/order",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/order\/non-payment-order.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 482,
+          "sha1": "fd1d457c01ed59cfe128412a1676becd3b504047"
+        },
+        {
+          "path": "views\/scripts\/order\/payment-approve.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2147,
+          "sha1": "b46533da7630fe803513c2e54efde159a4dbcb69"
+        },
+        {
+          "path": "views\/scripts\/order\/your-bill.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6740,
+          "sha1": "75bc03900a06117cb696e9a1cac180709d51c56f"
+        },
+        {
+          "path": "views\/scripts\/order\/payment-to-me.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18933,
+          "sha1": "5e7cea4ce661ceb37b103312b7a20459e65cc177"
+        },
+        {
+          "path": "views\/scripts\/order\/edit-payment-request.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3705,
+          "sha1": "df9d90de66060ede9d5efcb51252b75d00216a5f"
+        },
+        {
+          "path": "views\/scripts\/order\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 23312,
+          "sha1": "79357ed0a936473bc8b4bffa0d2e98ff312d0eae"
+        },
+        {
+          "path": "views\/scripts\/order\/detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7802,
+          "sha1": "85b6a3c55485d10ed33a81f42f1381a9cda86e19"
+        },
+        {
+          "path": "views\/scripts\/order\/event-cheque-detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 914,
+          "sha1": "5263eab933fa95bbafe53bc5a1a8736bc81b15c4"
+        },
+        {
+          "path": "views\/scripts\/order\/payment-request.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2679,
+          "sha1": "541ed16596c11cfa0bf716c7533e4e5ada6bc72f"
+        },
+        {
+          "path": "views\/scripts\/order\/transaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12925,
+          "sha1": "409fe6642cf3eac272fec28df6bf00e2fbe89cba"
+        },
+        {
+          "path": "views\/scripts\/order\/success.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2560,
+          "sha1": "bad25d7810615ea7a59ef22637487edae7ed6216"
+        },
+        {
+          "path": "views\/scripts\/order\/view-transaction-detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3377,
+          "sha1": "694fb62b4654fddeeab3d90cd96b648a315ab607"
+        },
+        {
+          "path": "views\/scripts\/order\/bill-details.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3664,
+          "sha1": "dcd82eb0e21bd48fce2dc6d4744392c2c6846fb9"
+        },
+        {
+          "path": "views\/scripts\/order\/print-invoice.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10880,
+          "sha1": "0e4c1a6a5a856773bfdd4baef1441ad571ee45e1"
+        },
+        {
+          "path": "views\/scripts\/order\/order-cancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1158,
+          "sha1": "2d574b125e2057e110b742f6b2a539165900f2f8"
+        },
+        {
+          "path": "views\/scripts\/order\/delete-payment-request.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2508,
+          "sha1": "85b421abc3bbfa5a9ef2411fea6eabf3be887e55"
+        },
+        {
+          "path": "views\/scripts\/order\/send-email.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1205,
+          "sha1": "fc6eb0c39d232da36996335694bb3ae1edf3b7ce"
+        },
+        {
+          "path": "views\/scripts\/order\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18182,
+          "sha1": "8e13a5893546e32b5924445bbc28adfaa9448964"
+        },
+        {
+          "path": "views\/scripts\/order\/buyer-details.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11664,
+          "sha1": "e49525b5ac6385d62c5caf03b631bf12d4c83371"
+        },
+        {
+          "path": "views\/scripts\/order\/my-tickets.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 350,
+          "sha1": "f302b64f75d82eeb8e36378cde1af408f174f2b9"
+        },
+        {
+          "path": "views\/scripts\/order\/view-payment-request.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4751,
+          "sha1": "860dd283bebec796ffe78778e35413d32747da78"
+        },
+        {
+          "path": "views\/scripts\/order\/checkout.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 32460,
+          "sha1": "f67f3325ef40abeb881ab21c0a18f049a31d76e9"
+        },
+        {
+          "path": "views\/scripts\/order\/monthly-bill-detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7201,
+          "sha1": "b3785c696415c7210df1e3f14aa645cc9c96dc49"
+        },
+        {
+          "path": "views\/scripts\/order\/admin-cheque-detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 921,
+          "sha1": "f943c5bd03d1875eb9651e687d5e1c4331e82a90"
+        },
+        {
+          "path": "views\/scripts\/order\/payment-info.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 50066,
+          "sha1": "75c83ff4bd36f8b46dd8a065907cd0be51579e9f"
+        },
+        {
+          "path": "views\/scripts\/order\/view-order-transaction-detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3715,
+          "sha1": "772c0e69a9f1c0fa837f2f2479d39c3d0fa0c427"
+        },
+        {
+          "path": "views\/scripts\/order\/bill-payment.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 785,
+          "sha1": "eac2c8540112319c1965748fed73dc46a16cfe25"
+        },
+        {
+          "path": "views\/scripts\/order\/event-transaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2725,
+          "sha1": "8b152aca74cc9d6f4a90de7f79e8a7b332e51496"
+        },
+        {
+          "path": "views\/scripts\/order\/print-ticket.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3235,
+          "sha1": "af464da9711f25abdab10bec31968a4660ada402"
+        },
+        {
+          "path": "views\/scripts\/_formpreviewbuttons.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 690,
+          "sha1": "13e949c46e4333940a7bc68311fd87dcb0e44f56"
+        },
+        {
+          "path": "views\/scripts\/admin-payment",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/finish.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2049,
+          "sha1": "2c649807fa6cdd14f2f27ff86da6e931f6f1383f"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13653,
+          "sha1": "62b4614c8d64591656cf34068cfa854137ca6ae1"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/delete-payment-request.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 891,
+          "sha1": "c3ca8518bb1d354cd13cfaedc02402518373b559"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/view-payment-request.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4116,
+          "sha1": "9cc78a764401e57c6e3202d86e3654439b94726e"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/process.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1732,
+          "sha1": "c435016a54c35663776be03f6a1880c9485cd809"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/process-payment.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3829,
+          "sha1": "b996a2ffa51269278d4c277bffc4ef110be597e1"
+        },
+        {
+          "path": "views\/scripts\/admin-coupon",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-coupon\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11724,
+          "sha1": "cd98a9918649c1febd3f2b8cb3f6fc2b0349c366"
+        },
+        {
+          "path": "views\/scripts\/admin-coupon\/detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5146,
+          "sha1": "a9bd25ee5ee50a3479a18c7438d45f28f31c8367"
+        },
+        {
+          "path": "views\/scripts\/admin-coupon\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2722,
+          "sha1": "a6e38c7e1c86c7f3680e30cba2d256f06cacb3f5"
+        },
+        {
+          "path": "views\/scripts\/admin-coupon\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1066,
+          "sha1": "17345272f577a4718db6ad6c2a039f744d9f653e"
+        },
+        {
+          "path": "views\/scripts\/_formElementsHeading.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 417,
+          "sha1": "df4a7703c8e87e9834755ab2fb1f4d976c070541"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/show-attachment-preview.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 352,
+          "sha1": "7e71638a8c956bd87bb4abf70b4c18def4169eb8"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/format.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2085,
+          "sha1": "27e703554b0c16f892de5ab2f2f67c136da466e6"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/save-format-preview.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 349,
+          "sha1": "c4c25480ad5ab2a06e33bbca756ef2450f136f85"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/payment.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7893,
+          "sha1": "b8ca47fc64662c7cc61911b3a0648eee7d250309"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4369,
+          "sha1": "d21b3afd1b1b910ae7ae571839816df1da8b7e49"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/print-preview.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1561,
+          "sha1": "3a1731f8a836cd5a45607434efca0225730100bb"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/tax.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1457,
+          "sha1": "37b10efdb989f87b0c76e4154b0b08b1edffbbe4"
+        },
+        {
+          "path": "views\/scripts\/event-bill-payment",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/event-bill-payment\/process.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1523,
+          "sha1": "8b6d1f6593ee021f1e9757ef83e89d034fcdda40"
+        },
+        {
+          "path": "views\/scripts\/admin-report",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-report\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12301,
+          "sha1": "8bc5f00e668f781ee499f8a2851fba6a4238edfd"
+        },
+        {
+          "path": "views\/scripts\/admin-report\/export-webpage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6648,
+          "sha1": "2588facc124282f401ed53dad33407be2cb23671"
+        },
+        {
+          "path": "views\/scripts\/admin-report\/export-excel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4213,
+          "sha1": "c1cb0eb49b7f335f9f8b7d97a7c38c2554f96a9a"
+        },
+        {
+          "path": "views\/scripts\/_siteAdminRelatedTransaction.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14024,
+          "sha1": "f9173d3497b7485ef0e98fb06d8799faf0f9d810"
+        },
+        {
+          "path": "views\/scripts\/report",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/report\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2207,
+          "sha1": "8bc3f72e6f0214462cc457006de3a1143d342ac5"
+        },
+        {
+          "path": "views\/scripts\/report\/export-webpage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5924,
+          "sha1": "34700b1da527a58af9f34f37d0f65c6d39e01006"
+        },
+        {
+          "path": "views\/scripts\/report\/_salesReport.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13663,
+          "sha1": "f6a41f765e6b4ecb2da2fcc30c8b8b4807f7220b"
+        },
+        {
+          "path": "views\/scripts\/report\/sales-statistics.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2182,
+          "sha1": "549f82da15cc933039e6ecac43f93d348ad16e7d"
+        },
+        {
+          "path": "views\/scripts\/report\/export-excel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4273,
+          "sha1": "42bf9b8e5f832169154801c0c229699811d0b714"
+        },
+        {
+          "path": "views\/scripts\/admin-dompdf",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-dompdf\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10123,
+          "sha1": "8320945140eb613c7ec00816a5a9fd401e23cce1"
+        },
+        {
+          "path": "views\/scripts\/admin-dompdf\/upload.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 515,
+          "sha1": "2b84950a6729741d02049477542afb784ecee23c"
+        },
+        {
+          "path": "views\/scripts\/ticket",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/ticket\/member-list.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11688,
+          "sha1": "a2103e3afe31688ae709dbc52701b8654cca1375"
+        },
+        {
+          "path": "views\/scripts\/ticket\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5993,
+          "sha1": "0cb9b2310815abc3b98915b40ad27052ca0ee996"
+        },
+        {
+          "path": "views\/scripts\/ticket\/detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4032,
+          "sha1": "c89a335c25ce9e949d2bcb6a216011ae03a2838b"
+        },
+        {
+          "path": "views\/scripts\/ticket\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1427,
+          "sha1": "3b18311de24cf2d6e0fe7c94af32c2e5e25f8006"
+        },
+        {
+          "path": "views\/scripts\/ticket\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3219,
+          "sha1": "7a749a98a74982baed738cc58f92aca51734aa6e"
+        },
+        {
+          "path": "views\/scripts\/ticket\/add.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3209,
+          "sha1": "f90dcbce675138f11c4b0ccc43d650f16ed8450f"
+        },
+        {
+          "path": "views\/scripts\/ticket\/terms-of-use.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 963,
+          "sha1": "111cbc37a5993c4552f54fc4fab96bad9d53c997"
+        },
+        {
+          "path": "views\/scripts\/ticket\/export-excel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4196,
+          "sha1": "c66cc9300145f2f9813324c19ee59292a95b5627"
+        },
+        {
+          "path": "views\/scripts\/admin-manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/receipt.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 759,
+          "sha1": "f930abb940c64319b62e8b580096f50897e2734c"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/commission.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21525,
+          "sha1": "3d267e3847dd7e0ff191dc06acc187c3d9af521e"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/payment-approve.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1791,
+          "sha1": "d20bc8d8eda4839899afa14b07f54be005a9f119"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4055,
+          "sha1": "6c995a2c739e919d4052d4db487e8e2f71417fbc"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12352,
+          "sha1": "c0e7360779fdbfbe55d7282c9f94986f7335fc88"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 993,
+          "sha1": "0f6c861c05ccf44b2c19a133c7133cdcaec5ecad"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/orders.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19126,
+          "sha1": "3ebbad9674b035236c08cac8d7e984ef0dc52ffb"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/view-event-details.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4056,
+          "sha1": "09be70c98c4e97ec972269113e91e5e9d123c5f8"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/reversal-commission.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6511,
+          "sha1": "07f3bdfaf2ee21929868d0e88eefe0bfee282664"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Dashboardmenus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12371,
+          "sha1": "144bd6ed776463e32680a78aa4ff8d63a5c17453"
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5621,
+          "sha1": "635073d8852fce67966ab0dc1ff3a858f28e0589"
+        },
+        {
+          "path": "Plugin\/Gateway",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Gateway\/PayPal.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 30102,
+          "sha1": "3f0c84dbd2e4e4ad2ab6508e880a57ee2c1eef78"
+        },
+        {
+          "path": "Plugin\/Gateway\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Gateway\/Admin\/PayPal.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 32477,
+          "sha1": "f3dabfdcaad25001ab733ef730da53e7b28cc77b"
+        },
+        {
+          "path": "Plugin\/Gateway\/2Checkout.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 20941,
+          "sha1": "af9b4e824ae9b20e7248e8c9e7fc9a5e9d32eb7e"
+        },
+        {
+          "path": "Plugin\/Gateway\/Event",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Gateway\/Event\/PayPal.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 30279,
+          "sha1": "47a62747879dc50250ef8fa951bd0eb7a6ba294a"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Siteapi",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Siteapi\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18592,
+          "sha1": "26e908716be5ce2bbfcaf07fd166a3bcaf59d52b"
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 40716,
+          "sha1": "925a1561bd52c829c2d5b64ee3b65716684528d7"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Buyerdetail.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 421,
+          "sha1": "7f6dadb156c95aa68a430d768d1de78178403114"
+        },
+        {
+          "path": "Model\/Claim.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 521,
+          "sha1": "829581b6efe66203a577631cd2b0b99319cbf37a"
+        },
+        {
+          "path": "Model\/Ticket.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1279,
+          "sha1": "56650294df9620694cc2876e55fb767d6aed819b"
+        },
+        {
+          "path": "Model\/Paymentreq.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1919,
+          "sha1": "4fcf4d16a48b3e8271aa8022e227eb0cb8ca338b"
+        },
+        {
+          "path": "Model\/Eventpaypalbill.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1914,
+          "sha1": "ca016c7fa00055273d5084831a71bdb7318abc1c"
+        },
+        {
+          "path": "Model\/Usergateway.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1911,
+          "sha1": "6f9a9133de2196623942fb3a41a1d40308358fe9"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Usergateways.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4073,
+          "sha1": "7c5fc5941ec5cd74ec481cec1b384dcd7d0664b1"
+        },
+        {
+          "path": "Model\/DbTable\/Gateways.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 16202,
+          "sha1": "8dbfbe40803dd2c6d3762fe03e16b05599d27ff1"
+        },
+        {
+          "path": "Model\/DbTable\/Transactions.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6352,
+          "sha1": "d6a47783803f75bf08ebf6df6358daba902f5654"
+        },
+        {
+          "path": "Model\/DbTable\/Claims.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 465,
+          "sha1": "efff2c0ca6b6eb5966e909fc1192cf807b5fd362"
+        },
+        {
+          "path": "Model\/DbTable\/Tickets.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5752,
+          "sha1": "f75e97ebe4206236c0a25b13fd03fc1012bb3080"
+        },
+        {
+          "path": "Model\/DbTable\/Paymentreqs.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4078,
+          "sha1": "d823008db8eb9092da9723ade468d01e37110a74"
+        },
+        {
+          "path": "Model\/DbTable\/EventGateways.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2212,
+          "sha1": "1d299fc988597fab78215ed88b23f9a3c1c8f52e"
+        },
+        {
+          "path": "Model\/DbTable\/Remainingamounts.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 487,
+          "sha1": "be7f7410945bd977b8fc6dac3f0be388c75cfb65"
+        },
+        {
+          "path": "Model\/DbTable\/Paymentrequests.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6166,
+          "sha1": "a8fb5824275803a0e215d7c7e9a62b411900946f"
+        },
+        {
+          "path": "Model\/DbTable\/Couponalbums.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 484,
+          "sha1": "cede7b3f56c661ee20a6e2b46f7fcd27ceff7ca3"
+        },
+        {
+          "path": "Model\/DbTable\/Coupons.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8439,
+          "sha1": "645e85b17d3280d2cf61b7cc8221ef75f8d441b7"
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/DbTable\/Orders.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 28642,
+          "sha1": "913a53bf1ba890e3c1b7d6a37c29380b5fba9d76"
+        },
+        {
+          "path": "Model\/DbTable\/Sellergateways.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4529,
+          "sha1": "2cc31d94951d5278013ab7b639a3a35f75b0a1ea"
+        },
+        {
+          "path": "Model\/DbTable\/Buyerdetails.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2369,
+          "sha1": "4aceb3671496de491db4346b46f1b3235069367f"
+        },
+        {
+          "path": "Model\/DbTable\/Eventpaypalbills.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4085,
+          "sha1": "cbfa6c0de2fa76df714633becc3fee2cc22e1d23"
+        },
+        {
+          "path": "Model\/DbTable\/OrderTickets.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2814,
+          "sha1": "735cd6a7b85f3f9bfbd5abb298a83f6325855895"
+        },
+        {
+          "path": "Model\/DbTable\/Couponphotos.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 484,
+          "sha1": "a2f84226e236cf6d2713beeaf9cc79a14072fc49"
+        },
+        {
+          "path": "Model\/DbTable\/Ordercheques.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 808,
+          "sha1": "e957c7ce5fe54691a6274f6ed096205526b2a5a9"
+        },
+        {
+          "path": "Model\/DbTable\/Remainingbills.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 921,
+          "sha1": "a20c5458bcabbd008a1f7d3fa1c63d928c5a56d9"
+        },
+        {
+          "path": "Model\/DbTable\/Eventbills.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7244,
+          "sha1": "498db8b04bf8707f45dbf9d0b7af0c1efc467b9d"
+        },
+        {
+          "path": "Model\/Order.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7714,
+          "sha1": "99e512da47d569e316f962e3745bc77be483e98c"
+        },
+        {
+          "path": "Model\/Transaction.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 458,
+          "sha1": "810ab1392b65b65674d138ea85f39b9aed264ab0"
+        },
+        {
+          "path": "Model\/Eventbill.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2975,
+          "sha1": "9826152483e66ab4f95dd746ef022442a6b2d0a9"
+        },
+        {
+          "path": "Model\/Orderticket.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 421,
+          "sha1": "a0333df48f1bb5e8714c34096000b489d9e09fbe"
+        },
+        {
+          "path": "Model\/Couponphoto.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1061,
+          "sha1": "adbc6988d054afa148a625cae8847eca7829b450"
+        },
+        {
+          "path": "Model\/Ordercoupon.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 545,
+          "sha1": "e961e05c0656add1f5e794929cd44db230326514"
+        },
+        {
+          "path": "Model\/Coupon.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8372,
+          "sha1": "9ccdf5122524cd715694f13830ebb355fcbfb388"
+        },
+        {
+          "path": "Model\/Couponalbum.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1314,
+          "sha1": "bfadc15159550a1c5e140950da8c8065b419ca76"
+        },
+        {
+          "path": "Model\/Sellergateway.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1858,
+          "sha1": "e56d11fccdf8fe241a2b251ec72583eeadd94736"
+        },
+        {
+          "path": "Model\/Gateway.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2735,
+          "sha1": "81fe3c7e3718d34c1f87673a7e61a6ec8c284306"
+        },
+        {
+          "path": "Model\/Paymentrequest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4562,
+          "sha1": "cf5160d6438f4c449bec112c59dc75849a6ba7bc"
+        },
+        {
+          "path": "Model\/Eventgateway.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1758,
+          "sha1": "adb9d708da6ae2336f998891d7817bdba99bd8c0"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/MangoPayBankDetail.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12590,
+          "sha1": "f47244fd823b75b3e2dd5241b2a80f909d317e87"
+        },
+        {
+          "path": "Form\/BillPayment.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2681,
+          "sha1": "d8e24a14504c0ec2e724edcf0edd565d91c1faa1"
+        },
+        {
+          "path": "Form\/Coupon",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Coupon\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9055,
+          "sha1": "4123d2488d8d119dc361519738d6c0acb946f0d6"
+        },
+        {
+          "path": "Form\/Coupon\/Search.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6571,
+          "sha1": "b5dd724c4578fa8001156ef8159fb03fcf5cb24f"
+        },
+        {
+          "path": "Form\/Coupon\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 658,
+          "sha1": "189764a85cd87fa6f99281482c0aa974a5eead0b"
+        },
+        {
+          "path": "Form\/MangoPay.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6804,
+          "sha1": "5741b855930562d0d89d833cc99ef7dd290e28a7"
+        },
+        {
+          "path": "Form\/PaymentApprove.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3814,
+          "sha1": "4cd86169b66d93fddedb240f0c532288866b86d5"
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 895,
+          "sha1": "f19ac962be5df186864cacb523613dab89d5865d"
+        },
+        {
+          "path": "Form\/Admin\/Coupon",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Coupon\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2285,
+          "sha1": "c639e89ea13fd85b8098754a32ed0db9705e3aa1"
+        },
+        {
+          "path": "Form\/Admin\/Migrate",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Migrate\/Migrate.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1407,
+          "sha1": "0e7ba77559bab46a720bdbdf54d0af965767cb2e"
+        },
+        {
+          "path": "Form\/Admin\/Settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Format.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7891,
+          "sha1": "c721f39851058e573fb206c4b26b3213fbebaa4e"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Payment.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10763,
+          "sha1": "47733835609b348b14ca08fc1e901e7c7359dfb3"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3296,
+          "sha1": "47285138b0633d9e9e35bbaf77183ade951b02fd"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Tax.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1942,
+          "sha1": "bfb3b224d45c20f0b77fddf8dd2a7853ebe89ab9"
+        },
+        {
+          "path": "Form\/Admin\/Report.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8341,
+          "sha1": "81c171e2dd3991da7796d1e98419c7bd194f5f64"
+        },
+        {
+          "path": "Form\/Admin\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 855,
+          "sha1": "28956e23a14c96b3b9e3c2bbd3b4b5ff0044221e"
+        },
+        {
+          "path": "Form\/Admin\/Payment",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Payment\/PaymentApprove.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3324,
+          "sha1": "c79b0af137cd8a730e3798610908cb474322c775"
+        },
+        {
+          "path": "Form\/Admin\/Payment\/PaymentTransfer.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2390,
+          "sha1": "23beacde48799f26420a7e6baf1a46ddb37acd3a"
+        },
+        {
+          "path": "Form\/Ticket",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Ticket\/Delete.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1417,
+          "sha1": "f5251c31a1c316ec1b372a24565d21b48dfae33b"
+        },
+        {
+          "path": "Form\/Ticket\/Add.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13182,
+          "sha1": "807c1e765acc0831d91aed03e46f71f0e29b177b"
+        },
+        {
+          "path": "Form\/Ticket\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 727,
+          "sha1": "31cd474c922a90b0f7ecaa6cc5ec044390ba854f"
+        },
+        {
+          "path": "Form\/Ticket\/Termsofuse.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1625,
+          "sha1": "72d40f8c08ebe51e022bd4ea9c35f919d89e339b"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form\/Report.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9159,
+          "sha1": "d9751ee2a791318c37adb951ed0b65844b2c2d59"
+        },
+        {
+          "path": "Form\/Tax.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2672,
+          "sha1": "cb95ff673e8bf1ffac6e3437b93ce6635e1e25c3"
+        },
+        {
+          "path": "Form\/Order",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Order\/NonPayment.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2231,
+          "sha1": "272129c021e0d47cbd3c439bbdc9a2d6b5cd3700"
+        },
+        {
+          "path": "Form\/Order\/PayPal.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5132,
+          "sha1": "9a8285b477d1582a8890487a2d069c8275d322a1"
+        },
+        {
+          "path": "Form\/Paymentrequest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4393,
+          "sha1": "4ea2bbbd665d99d5d221bc419412c72f94d700bc"
+        },
+        {
+          "path": "View",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper\/Couponmail.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 587,
+          "sha1": "ded50c270bda961ca177b44d556377f625fdb0c1"
+        },
+        {
+          "path": "View\/Helper\/TicketOrderInvoice.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14149,
+          "sha1": "3238349d7f543c9b190d4ae8f1c137b8d8196913"
+        },
+        {
+          "path": "View\/Helper\/GetTicketOrderStatus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2480,
+          "sha1": "e1b79d22e9c2b1c3a1a82caef46bf71de6bc39c4"
+        },
+        {
+          "path": "View\/Helper\/FormCalendarDateTimeElement.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6482,
+          "sha1": "f9fd9d7923fd90241970280ef77f52ccf84f2112"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 741,
+          "sha1": "c15752ef12b81ca4346855892cfeea42521f9df2"
+        }
+      ]
+    },
+    "application\/modules\/Siteeventpaid": {
+      "type": "directory",
+      "path": "application\/modules\/Siteeventpaid",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/PackageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13512,
+          "sha1": "65f2bc55a06ae5b8af8000ce53d55afedde8b38c"
+        },
+        {
+          "path": "controllers\/PaymentController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14861,
+          "sha1": "ea38f4764fe49a00db6054d81cfd0912e857c8b1"
+        },
+        {
+          "path": "controllers\/IpnController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3652,
+          "sha1": "6d239400acae0aa0717ed0494fef4b6504c54e39"
+        },
+        {
+          "path": "controllers\/AdminPackageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 25305,
+          "sha1": "f6bac49fc81859dc9551360e9a108a98b9ab95e6"
+        },
+        {
+          "path": "controllers\/AdminPaymentController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17567,
+          "sha1": "a17bd5f525c50ffc4b08f93cfa243dd66a0458a9"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/list-packages",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/list-packages\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2737,
+          "sha1": "d9a5e0ca9fcd2497d2d9575289786976be9ef978"
+        },
+        {
+          "path": "widgets\/list-packages\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3891,
+          "sha1": "acd6dca3fd7b1cff091ce06a64ec7071f11b6289"
+        },
+        {
+          "path": "widgets\/list-packages\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/list-packages\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3411,
+          "sha1": "45c11032bb696ebb67e2a233fe6c08e69c2d9c97"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3915,
+          "sha1": "f22575d121b25511ff2a345463d8091635c91f39"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7106,
+          "sha1": "7936e1a72f5d875d5bd7007d3cf3594da61124c2"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1062,
+          "sha1": "529e185dc5eb96ec9618842a9c40a69f29393f32"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 756,
+          "sha1": "30359a65ad052a8d73df2d997865513c224e0e96"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3105,
+          "sha1": "a71ad0d981c4db29f824135216773c03cd9fecc9"
+        },
+        {
+          "path": "settings\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/sitemobile\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 756,
+          "sha1": "30359a65ad052a8d73df2d997865513c224e0e96"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4425,
+          "sha1": "b10da85c70704ce8abb703b0ae963d5f3b66a65c"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/payment",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/payment\/finish.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4823,
+          "sha1": "81967d437dfe4320ce07ec35841acb810b8089d4"
+        },
+        {
+          "path": "views\/scripts\/payment\/gateway.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11562,
+          "sha1": "6ae739a715b2ba3c6f517eff328459fe72ab00e0"
+        },
+        {
+          "path": "views\/scripts\/payment\/show-error.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1046,
+          "sha1": "6e9c4aceaba9d743291645d83dbe85b7dad02b69"
+        },
+        {
+          "path": "views\/scripts\/payment\/process.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3153,
+          "sha1": "60ce5be193f09b42d860b078779b89dce7cd1874"
+        },
+        {
+          "path": "views\/scripts\/admin-package",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-package\/packge-detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1052,
+          "sha1": "0871fbf07c3e2c39a7e5031eb065b7daa310a083"
+        },
+        {
+          "path": "views\/scripts\/admin-package\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14016,
+          "sha1": "9c6a21c183d181b818f34cd0a834924da83e0e36"
+        },
+        {
+          "path": "views\/scripts\/admin-package\/enabled.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1130,
+          "sha1": "a47a55c0bbb2f8d6e2180dfb410a51af06f59016"
+        },
+        {
+          "path": "views\/scripts\/admin-package\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 995,
+          "sha1": "094c9528f486f5a4f9335b5d97d676c0d3307e42"
+        },
+        {
+          "path": "views\/scripts\/admin-package\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3034,
+          "sha1": "a81757f57e6dc9d5d71efda846e765c75172c0d1"
+        },
+        {
+          "path": "views\/scripts\/admin-package\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5359,
+          "sha1": "9d600ff6b088637bc265bc4117a7c266b69efe03"
+        },
+        {
+          "path": "views\/scripts\/admin-payment",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/raw-order-detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 839,
+          "sha1": "958ecfbd3968d877f3fd00157f6c5c496cd57da4"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/receipt.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 763,
+          "sha1": "4875ab9a8d62ee9eaae91285efd5bde57349533a"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4796,
+          "sha1": "f56035f47390dbf467dc259f22fdef58a88652de"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/approve.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1076,
+          "sha1": "b124132202d3ce3a93c3033c2d61d94a7f7708a4"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11071,
+          "sha1": "1ebd7a9e0a7daa435cbe9322bdb469072b563a2b"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/raw-transaction-detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 851,
+          "sha1": "37dff1375fb482817a1611d3c471d06a359e82f2"
+        },
+        {
+          "path": "views\/scripts\/admin-payment\/cancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1018,
+          "sha1": "b98eb5a1c9e86071add6ac6078d7fbd22afb99d0"
+        },
+        {
+          "path": "views\/scripts\/_profilefield.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5367,
+          "sha1": "6b577c4f21a3c1d047b7303c0cc03d0d04c0f71b"
+        },
+        {
+          "path": "views\/scripts\/package",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/package\/detail.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1695,
+          "sha1": "e908e4e5d34cfd5b10836a43cbb646dc9f9c1c81"
+        },
+        {
+          "path": "views\/scripts\/package\/update-package.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6308,
+          "sha1": "f904d5ab2e9cb3fcade32b613325a88b5ee8b354"
+        },
+        {
+          "path": "views\/scripts\/package\/_packageInfo.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6835,
+          "sha1": "c944c86048d4cee9d31ce8e5c7e97bb6785090fb"
+        },
+        {
+          "path": "views\/scripts\/package\/update-confirmation.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1186,
+          "sha1": "0ed478caa445e6ae5b877a4478d4adf29d2ddb21"
+        },
+        {
+          "path": "views\/scripts\/package\/_verticalPackageInfo.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17484,
+          "sha1": "6fada4a72c3908279b648368afaac1fa1090a8cf"
+        },
+        {
+          "path": "views\/scripts\/package\/cancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1097,
+          "sha1": "967d5a39a476bd8972cc6dfd09a8bde86a5bec38"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Gateway",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Gateway\/Cheque.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11669,
+          "sha1": "87e434185060da08dab8064682aa87fbfc610a0a"
+        },
+        {
+          "path": "Plugin\/Gateway\/PayPal.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 47490,
+          "sha1": "9e016f38ceac7561e99f54d53e6765d54766d6db"
+        },
+        {
+          "path": "Plugin\/Gateway\/2Checkout.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24773,
+          "sha1": "83fca35d09add5f13693cc0b4c1034eb7a7b3ada"
+        },
+        {
+          "path": "Plugin\/Gateway\/Cash.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11664,
+          "sha1": "abce3df7aa90f2cef721fb90b61707fc7e3f112b"
+        },
+        {
+          "path": "Plugin\/Gateway\/Bank.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11673,
+          "sha1": "5dfeb98e96ad8de9dace1a08aea2ef6b55b827ec"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9057,
+          "sha1": "ad44f6001c789377b085419b8643536855a8fd9c"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Gateways.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4047,
+          "sha1": "c22fd01316dcde63074bd9530ae176ec4cc8f529"
+        },
+        {
+          "path": "Model\/DbTable\/Transactions.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1566,
+          "sha1": "66d8a8984d6a36c4a5ad1cdc35663e5c42bdc23a"
+        },
+        {
+          "path": "Model\/DbTable\/Packages.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4523,
+          "sha1": "3fa42a63f03251f2eac421eb3fddc8b9fd2a4a00"
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/Transaction.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3207,
+          "sha1": "c28398a32ce99d5b0b21b7d861922444d3d78e88"
+        },
+        {
+          "path": "Model\/Gateway.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1848,
+          "sha1": "01f0fa2ea3862a7d938d94138522b64977023287"
+        },
+        {
+          "path": "Model\/Package.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11942,
+          "sha1": "ec30b9744d21c9d426f97bf66b32ae9b6aa7a99c"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Transaction",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Transaction\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4853,
+          "sha1": "66887a78ae8a88b0c017327a09c445a0d6cb5f49"
+        },
+        {
+          "path": "Form\/Admin\/Package",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Package\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12992,
+          "sha1": "542162a5a69f3b94fa6064b828780538c514280c"
+        },
+        {
+          "path": "Form\/Admin\/Package\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1766,
+          "sha1": "ab943ccc5822aafe458ef22b099508c550900f7a"
+        },
+        {
+          "path": "Form\/Admin\/Package\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2362,
+          "sha1": "827b80a5a1cca1bdfbe60f92e24f5795a6f85331"
+        },
+        {
+          "path": "Form\/Package",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Package\/Cancel.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1481,
+          "sha1": "feb5697a75f9f437b07064c67f7ed3d4f8141007"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 435,
+          "sha1": "61f996fc0911e84b424d6b27ea219bbbf4ab6c66"
+        }
+      ]
+    },
+    "application\/languages\/en\/siteeventticket.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/siteeventticket.csv",
+      "structure": {
+        "path": "siteeventticket.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 57228,
+        "sha1": "896b5c5aa1cf10d78bc9a0b63b38b28cf9ed552a"
+      }
+    },
+    "application\/languages\/en\/siteeventpaid.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/siteeventpaid.csv",
+      "structure": {
+        "path": "siteeventpaid.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 9471,
+        "sha1": "d3ea1f725dbe800032cf90507fa3be8432a5814e"
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+"{actors:$subject:$object}:\r\n{body:$body}";"{actors:$subject:$object}:\r\n{body:$body}"
+"ADMIN_ACTIVITY_TYPE_BIRTHDAY_POST";"When a user (subject) posts a message to another user's (oblect) profile on his birthday."
+
+# Admin Global page
+"You wrote on %s s wall.";"You wrote on %s s wall."
+"Birthdays Plugin";"Birthdays Plugin"
+"Global Settings";"Global Settings"
+"These settings affect all members in your community.";"These settings affect all members in your community."
+"Enter License key";"Enter License key"
+"Please enter your license key that was provided to you when you purchased this plugin. If you do not know your license key, please contact the Support Team of SocialEngineAddOns from the Support section of your Account Area.(Key Format: XXXXXX-XXXXXX-XXXXXX )";"Please enter your license key that was provided to you when you purchased this plugin. If you do not know your license key, please contact the Support Team of SocialEngineAddOns from the Support section of your Account Area.(Key Format: XXXXXX-XXXXXX-XXXXXX )"
+"Enter the licence for the plugin";"Enter the licence for the plugin"
+"Birthday entries in widget";"Birthday entries in widget"
+"Enter the number of members to be shown in the Birthday widget.";"Enter the number of members to be shown in the Birthday widget."
+"Birthdays Link";"Birthdays Link"
+"Do you want to show the Birthdays link on the Member Homepage in the left-side menu? This link will point to the birthdays listing page.";"Do you want to show the Birthdays link on the Member Homepage in the left-side menu? This link will point to the birthdays listing page."
+"Listings Per Page";"Listings Per Page"
+"How many birthday listings will be shown per page? (Enter a number between 1 and 999)";"How many birthday listings will be shown per page? (Enter a number between 1 and 999)"
+"Save Changes";"Save Changes"
+"Birthdays Widget Format";"Birthdays Widget Format"
+"Select how you want information to be shown in the Birthdays widget. While the Calendar format display makes the widget to be always visible, and shows birthdays in the previous, current and next years, the other formats make the widget to be visible only if there are birthdays in the current date, and show birthdays in the current date with a link to the birthdays listing page. All formats have good-looking tooltips allowing you to easily wish or message the persons having their birthdays.";"Select how you want information to be shown in the Birthdays widget. While the Calendar format display makes the widget to be always visible, and shows birthdays in the previous, current and next years, the other formats make the widget to be visible only if there are birthdays in the current date, and show birthdays in the current date with a link to the birthdays listing page. All formats have good-looking tooltips allowing you to easily wish or message the persons having their birthdays."
+"Names only layout";"Names only layout"
+"Profile pictures only layout";"Profile pictures only layout"
+"Profile pictures and names layout";"Profile pictures and names layout"
+"Calendar format";"Calendar format"
+"Yes";"Yes"
+"No";"No"
+"Calender Format";"Calender Format"
+"Select a format for the calender in the Birthdays widget.";"Select a format for the calender in the Birthdays widget."
+"First day of week as Sunday, and last as Saturday";"First day of week as Sunday, and last as Saturday"
+"First day of week as Monday, and last as Sunday";"First day of week as Monday, and last as Sunday"
+"This widget will be always visible to members if they have friends with birthdays anytime in the year.";"This widget will be always visible to members if they have friends with birthdays anytime in the year."
+"This widget will be visible to a member only if he/she has friends with birthday on the current date.";"This widget will be visible to a member only if he/she has friends with birthday on the current date."
+
+#Admin Email Page
+"Email Settings";"Email Settings"
+"This page contains settings for the Automatic Birthday Wish and the Automatic Birthday Reminder emails. Below, you can enable / disable these emails and configure the design of their templates. You can also send sample emails to yourself to see the content.";"This page contains settings for the Automatic Birthday Wish and the Automatic Birthday Reminder emails. Below, you can enable / disable these emails and configure the design of their templates. You can also send sample emails to yourself to see the content."
+"Automatic Birthday Wishes";"Automatic Birthday Wishes"
+"Do you want the site to send automatic wishes to members on their birthdays? (The design of the email template for this can be customized below, and the content of this email template can be customized from the Mail Templates section in Settings.)";"Do you want the site to send automatic wishes to members on their birthdays? (The design of the email template for this can be customized below, and the content of this email template can be customized from the Mail Templates section in Settings.)"
+"Yes";"Yes"
+"No";"No"
+"Birthday Wish Image";"Birthday Wish Image"
+"Upload the birthday wish image. This image gets embedded in the birthday wish email that goes out. The existing image that is set can be seen below.";"Upload the birthday wish image. This image gets embedded in the birthday wish email that goes out. The existing image that is set can be seen below."
+"Automatic Birthday Reminders";"Automatic Birthday Reminders"
+"Do you want the site to send automatic birthday reminders to members for their friends' birthdays? (The design of the email template for this can be customized below, and the content of this email template can be customized from the Mail Templates section in Settings.)";"Do you want the site to send automatic birthday reminders to members for their friends' birthdays? (The design of the email template for this can be customized below, and the content of this email template can be customized from the Mail Templates section in Settings.)"
+"Duration before birthday for reminder";"Duration before birthday for reminder"
+"Select the duration before a friend’s birthday when the member should get its reminder.";"Select the duration before a friend’s birthday when the member should get its reminder."
+"1 day";"1 day"
+"1 week";"1 week"
+"1 month";"1 month"
+"Email Template Header Background Color";"Email Template Header Background Color"
+"Select the color of the header background of email template. (Click on the rainbow below to choose your color.)";"Select the color of the header background of email template. (Click on the rainbow below to choose your color.)"
+"Email Template Header Title Text Color";"Email Template Header Title Text Color"
+"Select the color of the header title text of email template. (Click on the rainbow below to choose your color.)";"Select the color of the header title text of email template. (Click on the rainbow below to choose your color.)"
+"Send me test emails for birthday reminder and birthday wish to check the above settings.";"Send me test emails for birthday reminder and birthday wish to check the above settings."
+"Email ID for Testing";"Email ID for Testing"
+"Save Changes";"Save Changes"
+# notifications
+"ACTIVITY_TYPE_BIRTHDAY_REMINDER";"When there are upcoming friends’ birthdays."
+
+# mail templates
+"November";"November"
+"tomorrow";"tomorrow"
+"this week";"this week"
+"this month";"this month"
+"Sample Friend";"Sample Friend"
+"years old";"years old"
+"Write on wall";"Write on wall"
+
+# birthday_reminder
+"_EMAIL_BIRTHDAY_REMINDER_TITLE";"Birthday Reminder"
+"_EMAIL_BIRTHDAY_REMINDER_DESCRIPTION";"This is the email that gets sent to members as reminders for upcoming birthdays of friends."
+"_EMAIL_BIRTHDAY_REMINDER_SUBJECT";"You have [count_friends] friend(s) with Birthday(s) [days]."
+"_EMAIL_BIRTHDAY_REMINDER_BODY";"[template_header]
+[header]
+
+You have [count_friends] friend(s) with Birthday(s) [days]. Help them celebrate!
+
+[friend_list]
+
+[footer]
+[template_footer]"
+
+# birthday_wish
+"_EMAIL_BIRTHDAY_WISH_TITLE";"Birthday Wish"
+"_EMAIL_BIRTHDAY_WISH_DESCRIPTION";"This is the email that gets sent to members as birthday wish from the site."
+"_EMAIL_BIRTHDAY_WISH_SUBJECT";"Happy Birthday from [site_title]!"
+"_EMAIL_BIRTHDAY_WISH_BODY";"[template_header]
+[header]
+
+We wish you many happy returns of the day! Happy Birthday!
+
+[wish_image]
+
+[footer]
+[template_footer]"
+"ACTIVITY_CATEGORY_TYPE_BIRTHDAYEMAIL";"Birthday"
+
+#Admin Faq page
+
+"FAQ";"FAQ"
+"Q.What all formats can I choose from for the Birthdays Widget layout?";"Q.What all formats can I choose from for the Birthdays Widget layout?"
+"You can choose your Birthdays Widget to be one of these types: 'Names only', 'Profile pictures only', 'Profile pictures and names', 'Calendar'. While the Calendar format display makes the widget to be always visible, and shows birthdays in the previous, current and next years, the other formats make the widget to be visible only if there are birthdays in the current date, and show birthdays in the current date with a link to the birthdays listing page. All formats have good-looking tooltips allowing you to easily wish or message the persons having their birthdays.";"You can choose your Birthdays Widget to be one of these types: 'Names only', 'Profile pictures only', 'Profile pictures and names', 'Calendar'. While the Calendar format display makes the widget to be always visible, and shows birthdays in the previous, current and next years, the other formats make the widget to be visible only if there are birthdays in the current date, and show birthdays in the current date with a link to the birthdays listing page. All formats have good-looking tooltips allowing you to easily wish or message the persons having their birthdays."
+"Q.Where can users find the link for the Birthdays Listing Page?";"Q.Where can users find the link for the Birthdays Listing Page?"
+"You, the Admin, can enable the link for the Birthdays Listing Page on the Member Homepage in the left-side menu. Additionally, the Birthdays widgets (other than the Calendar format widget) contain the link for that page. Also, if a particular date has more than 2 birthdays, then the tooltip for it in the Calendar format Birthdays Widget also has a link for that page.";"You, the Admin, can enable the link for the Birthdays Listing Page on the Member Homepage in the left-side menu. Additionally, the Birthdays widgets (other than the Calendar format widget) contain the link for that page. Also, if a particular date has more than 2 birthdays, then the tooltip for it in the Calendar format Birthdays Widget also has a link for that page."
+"Q.Can I set the maximum number of entries to be shown in the Birthdays Widget?";"Q.Can I set the maximum number of entries to be shown in the Birthdays Widget?"
+"Yes, you can set the maximum number of entries for the Birthdays Widget (other than the Calendar format) in the Global Settings.";"Yes, you can set the maximum number of entries for the Birthdays Widget (other than the Calendar format) in the Global Settings."
+"Q.Does this plugin allow my site to send automatic emails?";"Q.Does this plugin allow my site to send automatic emails?"
+"Yes, this plugin enables you to send Automatic Birthday Wish and Automatic Birthday Reminder emails. You can enable personalized automatic birthday wish emails from your site to your members. Additionally, you can also enable your users to receive automatic email reminders for upcoming birthdays of their friends.";"Yes, this plugin enables you to send Automatic Birthday Wish and Automatic Birthday Reminder emails. You can enable personalized automatic birthday wish emails from your site to your members. Additionally, you can also enable your users to receive automatic email reminders for upcoming birthdays of their friends."
+"Q.Can I configure the wishes and reminders emails?";"Q.Can I configure the wishes and reminders emails?"
+"Yes, you can completely configure the content and templates of the wishes and reminders emails from the 'Email Settings' and 'Mail Templates' pages. You can also include a birthday wish image in the Automatic Birthday Wish email.";"Yes, you can completely configure the content and templates of the wishes and reminders emails from the 'Email Settings' and 'Mail Templates' pages. You can also include a birthday wish image in the Automatic Birthday Wish email."
+"Q.The CSS of this plugin is not coming on my site. What should I do ?";"Q.The CSS of this plugin is not coming on my site. What should I do ?"
+"Please enable the 'Development Mode' system mode for your site from the Admin homepage and then check the page which was not coming fine. It should now seem fine. Now you can again change the system mode to 'Production Mode'.";"Please enable the 'Development Mode' system mode for your site from the Admin homepage and then check the page which was not coming fine. It should now seem fine. Now you can again change the system mode to 'Production Mode'."
+
+# birthday listing view page
+
+"Birthdays";"Birthdays"
+"Today";"Today"
+"Tomorrow";"Tomorrow"
+"This week";"This week"
+"This month";"This month"
+"%s years old";"%s years old"
+"Wish";"Wish"
+"Send Message";"Send Message"
+"Next";"Next"
+"Previous";"Previous"
+
+
+# Birthday widget
+
+"View Birthdays";"View Birthdays"
+"Mo";"Mo"
+"Tu";"Tu"
+"We";"We"
+"Th";"Th"
+"Fr";"Fr"
+"Sa";"Sa"
+"Su";"Su"
+"Monday";"Monday"
+"Tuesday";"Tuesday"
+"Wednesday";"Wednesday"
+"Thursday";"Thursday"
+"Friday";"Friday"
+"Saturday";"Saturday"
+"Sunday";"Sunday"
+"January";"January"
+"February";"February"
+"March";"March"
+"April";"April"
+"May";"May"
+"June";"June"
+"July";"July"
+"August";"August"
+"September";"September"
+"October";"October"
+"November";"November"
+"December";"December"
+"More &raquo;";"More &raquo;"
+"Prev";"Prev"
+"No birthdays in this month.";"No birthdays in this month."
+
+# Remaning License Work
+"Enter License key";"Enter License key"
+"Please enter your license key that was provided to you when you purchased this plugin. If you do not know your license key, please contact the Support Team of SocialEngineAddOns from the Support section of your Account Area.(Key Format: XXXXXX-XXXXXX-XXXXXX )";"Please enter your license key that was provided to you when you purchased this plugin. If you do not know your license key, please contact the Support Team of SocialEngineAddOns from the Support section of your Account Area.(Key Format: XXXXXX-XXXXXX-XXXXXX )"
+"Q.What all formats can I choose from for the Birthdays Widget layout?";"Q.What all formats can I choose from for the Birthdays Widget layout?"
+"You can choose your Birthdays Widget to be one of these types: 'Names only', 'Profile pictures only', 'Profile pictures and names', 'Calendar'. While the Calendar format display makes the widget to be always visible, and shows birthdays in the previous, current and next years, the other formats make the widget to be visible only if there are birthdays in the current date, and show birthdays in the current date with a link to the birthdays listing page. All formats have good-looking tooltips allowing you to easily wish or message the persons having their birthdays.";"You can choose your Birthdays Widget to be one of these types: 'Names only', 'Profile pictures only', 'Profile pictures and names', 'Calendar'. While the Calendar format display makes the widget to be always visible, and shows birthdays in the previous, current and next years, the other formats make the widget to be visible only if there are birthdays in the current date, and show birthdays in the current date with a link to the birthdays listing page. All formats have good-looking tooltips allowing you to easily wish or message the persons having their birthdays."
+"Q.Where can users find the link for the Birthdays Listing Page?";"Q.Where can users find the link for the Birthdays Listing Page?"
+"You, the Admin, can enable the link for the Birthdays Listing Page on the Member Homepage in the left-side menu. Additionally, the Birthdays widgets (other than the Calendar format widget) contain the link for that page. Also, if a particular date has more than 2 birthdays, then the tooltip for it in the Calendar format Birthdays Widget also has a link for that page.";"You, the Admin, can enable the link for the Birthdays Listing Page on the Member Homepage in the left-side menu. Additionally, the Birthdays widgets (other than the Calendar format widget) contain the link for that page. Also, if a particular date has more than 2 birthdays, then the tooltip for it in the Calendar format Birthdays Widget also has a link for that page."
+"Q.Can I set the maximum number of entries to be shown in the Birthdays Widget?";"Q.Can I set the maximum number of entries to be shown in the Birthdays Widget?"
+"Yes, you can set the maximum number of entries for the Birthdays Widget (other than the Calendar format) in the Global Settings.";"Yes, you can set the maximum number of entries for the Birthdays Widget (other than the Calendar format) in the Global Settings."
+"Q.Does this plugin allow my site to send automatic emails?";"Q.Does this plugin allow my site to send automatic emails?"
+"Yes, this plugin enables you to send Automatic Birthday Wish and Automatic Birthday Reminder emails. You can enable personalized automatic birthday wish emails from your site to your members. Additionally, you can also enable your users to receive automatic email reminders for upcoming birthdays of their friends.";"Yes, this plugin enables you to send Automatic Birthday Wish and Automatic Birthday Reminder emails. You can enable personalized automatic birthday wish emails from your site to your members. Additionally, you can also enable your users to receive automatic email reminders for upcoming birthdays of their friends."
+"Q.Can I configure the wishes and reminders emails?";"Q.Can I configure the wishes and reminders emails?"
+"Yes, you can completely configure the content and templates of the wishes and reminders emails from the 'Email Settings' and 'Mail Templates' pages. You can also include a birthday wish image in the Automatic Birthday Wish email.";"Yes, you can completely configure the content and templates of the wishes and reminders emails from the 'Email Settings' and 'Mail Templates' pages. You can also include a birthday wish image in the Automatic Birthday Wish email."
+"Q.When I unzipped the plugin's zipped file, there were 2 modules in it. Do I need to install both?";"Q.When I unzipped the plugin's zipped file, there were 2 modules in it. Do I need to install both?"
+"Yes, you will need to install both the modules for this plugin.";"Yes, you will need to install both the modules for this plugin."
+
+
+
+
+#MISSING LANGUAGE
+"Write on ";"Write on "
+"s wall...";"s wall..."
+"ACTIVITY_CATEGORY_TYPE_BIRTHDAY";"Birthday"

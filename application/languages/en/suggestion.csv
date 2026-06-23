@@ -1,0 +1,1967 @@
+# Global Language Defined.
+
+"suggestion";"suggestion"
+"Suggestions";"Suggestions"
+
+
+
+
+
+# File Path: Suggestion/Form/Admin/Global.php
+# Browser Path: Admin => Plugins => Suggestion => Global Settings
+
+"Suggestions / Recommendations Plugin";"Suggestions / Recommendations Plugin"
+"Global Settings";"Global Settings"
+"Dismiss";"Dismiss"
+"To see the latest available version for this plugin and more information, please visit the 'Plugins' > 'SocialEngineAddOns' section of your site's Admin Panel.";"To see the latest available version for this plugin and more information, please visit the 'Plugins' > 'SocialEngineAddOns' section of your site's Admin Panel."
+"Back to Global Settings";"Back to Global Settings"
+"Privacy Policy URL";"Privacy Policy URL"
+"Please enter the URL of your site's privacy policy page. This is an optional field. If you do not enter a value then the default privacy policy URL of your site will be taken.";"Please enter the URL of your site's privacy policy page. This is an optional field. If you do not enter a value then the default privacy policy URL of your site will be taken."
+"Webmails for import & invite";"Webmails for import & invite"
+"Select the webmail services that you want to be made available to users for import and invite.";"Select the webmail services that you want to be made available to users for import and invite."
+"Gmail";"Gmail"
+"Yahoo (For this, please also enter ""Yahoo Contact Importer Settings"" above)";"Yahoo (For this, please also enter ""Yahoo Contact Importer Settings"" above)"
+"Window Live (For this, please also enter ""Window Live Contact Importer Settings"" above)";"Window Live (For this, please also enter ""Window Live Contact Importer Settings"" above)"
+"AOL";"AOL"
+"Yes";"Yes"
+"No";"No"
+"Title Truncation Limit";"Title Truncation Limit"
+"What maximum limit should be applied to the number of characters in the titles of items in the widgets? (Enter a number between 1 and 999. Titles having more characters than this limit will be truncated. Complete titles will be shown on mouseover.)";"What maximum limit should be applied to the number of characters in the titles of items in the widgets? (Enter a number between 1 and 999. Titles having more characters than this limit will be truncated. Complete titles will be shown on mouseover.)"
+"<div class="tip"><span>Note: Your website does not have the latest version of "%s". Please upgrade "%s" on your website to the latest version available in your SocialEngineAddOns Client Area to enable its integration with "Suggestions / Recommendations Plugin".</span></div>";"<div class="tip"><span>Note: Your website does not have the latest version of "%s". Please upgrade "%s" on your website to the latest version available in your SocialEngineAddOns Client Area to enable its integration with "Suggestions / Recommendations Plugin".</span></div>"
+"To see the latest available version for this plugin and more information, please visit the "Plugins" > "SocialEngineAddOns" section of your site's Admin Panel.";"To see the latest available version for this plugin and more information, please visit the "Plugins" > "SocialEngineAddOns" section of your site's Admin Panel."
+"This page contains the general settings for the Suggestion plugin";"This page contains the general settings for the Suggestion plugin"
+"License Key";"License Key"
+"Please enter your license key that was provided to you when you purchased this plugin. If you do not know your license key, please contact the Support Team of SocialEngineAddOns from the Support section of your Account Area.";"Please enter your license key that was provided to you when you purchased this plugin. If you do not know your license key, please contact the Support Team of SocialEngineAddOns from the Support section of your Account Area."
+"Number of entries in the Suggestion Popups";"Number of entries in the Suggestion Popups"
+"How many entries do you want to be shown in the various suggestion popups ?";"How many entries do you want to be shown in the various suggestion popups ?"
+"Save Changes";"Save Changes"
+
+
+
+
+# File Path: Suggestion/Form/Admin/Widgetitem.php
+# Browser Path: Admin => Plugins => Suggestion => Suggestion type settings
+
+"Suggestion types settings";"Suggestion types settings"
+"Configure the settings for the various suggestion types available on your site. These settings allow you to set action points for showing suggestions to users, and also configure the number of entries in the suggestion widgets.";"Configure the settings for the various suggestion types available on your site. These settings allow you to set action points for showing suggestions to users, and also configure the number of entries in the suggestion widgets."
+"Suggestion Type";"Suggestion Type"
+"Friend";"Friend"
+"Friend Suggestions Widget";"Friend Suggestions Widget"
+"How many suggestions do you want to display in the Friend Suggestions widget ? [Note: Please activate the Friend Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Friend Suggestions widget ? [Note: Please activate the Friend Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Add as Friend";"Suggestions popup after Add as Friend"
+"Do you want the suggestions popup to be shown to a user after Adding of a Friend ? [This popup enables the user to suggest the newly added friend to his/her other friends, so that they may also add him/her.]";"Do you want the suggestions popup to be shown to a user after Adding of a Friend ? [This popup enables the user to suggest the newly added friend to his/her other friends, so that they may also add him/her.]"
+"Yes, show this suggestions popup.";"Yes, show this suggestions popup."
+"No, do not show this suggestions popup.";"No, do not show this suggestions popup."
+"Suggestions popup after Accepting a Friend Request";"Suggestions popup after Accepting a Friend Request"
+"Do you want the suggestions popup to be shown to a user after Accepting a Friend Request ? [This popup suggests to a user other friends of the added friend, and allows the user to add them as a friend.]";"Do you want the suggestions popup to be shown to a user after Accepting a Friend Request ? [This popup suggests to a user other friends of the added friend, and allows the user to add them as a friend.]"
+"Save Settings";"Save Settings"
+"Group Suggestions Widget";"Group Suggestions Widget"
+"How many suggestions do you want to display in the Group Suggestions widget ? [Note: Please activate the Group Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Group Suggestions widget ? [Note: Please activate the Group Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Creating a Group";"Suggestions popup after Creating a Group"
+"Do you want the suggestions popup to be shown to a user after Creating a Group ? [This popup enables the user to suggest the newly created group to his/her friends, so that they may join it.]";"Do you want the suggestions popup to be shown to a user after Creating a Group ? [This popup enables the user to suggest the newly created group to his/her friends, so that they may join it.]"
+"Suggestions popup after Joining a Group";"Suggestions popup after Joining a Group"
+"Do you want the suggestions popup to be shown to a user after Joining a Group ? [This popup enables the user to suggest the just joined group to his/her friends, so that they may join it too.]";"Do you want the suggestions popup to be shown to a user after Joining a Group ? [This popup enables the user to suggest the just joined group to his/her friends, so that they may join it too.]"
+"Classified Suggestions Widget";"Classified Suggestions Widget"
+"How many suggestions do you want to display in the Classified Suggestions widget ? [Note: Please activate the Classified Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Classified Suggestions widget ? [Note: Please activate the Classified Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Creating a Classified";"Suggestions popup after Creating a Classified"
+"Do you want the suggestions popup to be shown to a user after Creating a Classified ? [This popup enables the user to suggest the newly created classified to his/her friends, so that they may view it.]";"Do you want the suggestions popup to be shown to a user after Creating a Classified ? [This popup enables the user to suggest the newly created classified to his/her friends, so that they may view it.]"
+"Video Suggestions Widget";"Video Suggestions Widget"
+"How many suggestions do you want to display in the Video Suggestions widget ? [Note: Please activate the Video Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Video Suggestions widget ? [Note: Please activate the Video Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Creating a Video";"Suggestions popup after Creating a Video"
+"Do you want the suggestions popup to be shown to a user after Creating a Video ? [This popup enables the user to suggest the newly created video to his/her friends, so that they may view it.]";"Do you want the suggestions popup to be shown to a user after Creating a Video ? [This popup enables the user to suggest the newly created video to his/her friends, so that they may view it.]"
+"Blog Suggestions Widget";"Blog Suggestions Widget"
+"How many suggestions do you want to display in the Blog Suggestions widget ? [Note: Please activate the Blog Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Blog Suggestions widget ? [Note: Please activate the Blog Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Creating a Blog";"Suggestions popup after Creating a Blog"
+"Do you want the suggestions popup to be shown to a user after Creating a Blog ? [This popup enables the user to suggest the newly created blog to his/her friends, so that they may read it or comment on it.]";"Do you want the suggestions popup to be shown to a user after Creating a Blog ? [This popup enables the user to suggest the newly created blog to his/her friends, so that they may read it or comment on it.]"
+"Event Suggestions Widget";"Event Suggestions Widget"
+"How many suggestions do you want to display in the Event Suggestions widget ? [Note: Please activate the Event Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Event Suggestions widget ? [Note: Please activate the Event Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Creating an Event";"Suggestions popup after Creating an Event"
+"Do you want the suggestions popup to be shown to a user after Creating a Event ? [This popup enables the user to suggest the newly created event to his/her friends, so that they may attend / join it.]";"Do you want the suggestions popup to be shown to a user after Creating a Event ? [This popup enables the user to suggest the newly created event to his/her friends, so that they may attend / join it.]"
+"Suggestions popup after Joining an Event";"Suggestions popup after Joining an Event"
+"Do you want the suggestions popup to be shown to a user after Joining an Event ? [This popup enables the user to suggest the just joined event to his/her friends, so that they may attend / join it too.]";"Do you want the suggestions popup to be shown to a user after Joining an Event ? [This popup enables the user to suggest the just joined event to his/her friends, so that they may attend / join it too.]"
+"Album Suggestions Widget";"Album Suggestions Widget"
+"How many suggestions do you want to display in the Album Suggestions widget ? [Note: Please activate the Album Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Album Suggestions widget ? [Note: Please activate the Album Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Creating an Album";"Suggestions popup after Creating an Album"
+"Do you want the suggestions popup to be shown to a user after Creating an Album ? [This popup enables the user to suggest the newly created album to his/her friends, so that they may view it, tag on it or comment on it.]";"Do you want the suggestions popup to be shown to a user after Creating an Album ? [This popup enables the user to suggest the newly created album to his/her friends, so that they may view it, tag on it or comment on it.]"
+"Music Suggestions Widget";"Music Suggestions Widget"
+"How many suggestions do you want to display in the Music Suggestions widget ? [Note: Please activate the Music Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Music Suggestions widget ? [Note: Please activate the Music Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Uploading Music";"Suggestions popup after Uploading Music"
+"Do you want the suggestions popup to be shown to a user after Uploading Music ? [This popup enables the user to suggest the newly uploaded music to his/her friends, so that they may listen to it or comment on it.]";"Do you want the suggestions popup to be shown to a user after Uploading Music ? [This popup enables the user to suggest the newly uploaded music to his/her friends, so that they may listen to it or comment on it.]"
+"Poll Suggestions Widget";"Poll Suggestions Widget"
+"How many suggestions do you want to display in the Poll Suggestions widget ? [Note: Please activate the Poll Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Poll Suggestions widget ? [Note: Please activate the Poll Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Creating a Poll";"Suggestions popup after Creating a Poll"
+"Do you want the suggestions popup to be shown to a user after Creating a Poll ? [This popup enables the user to suggest the newly created poll to his/her friends, so that they may vote on it.]";"Do you want the suggestions popup to be shown to a user after Creating a Poll ? [This popup enables the user to suggest the newly created poll to his/her friends, so that they may vote on it.]"
+"Forum Suggestions Widget";"Forum Suggestions Widget"
+"How many suggestions do you want to display in the Forum Suggestions widget ? [Note: Please activate the Forum Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Forum Suggestions widget ? [Note: Please activate the Forum Suggestions widget from the Layout Editor for this.]"
+"Suggestions popup after Creating a Forum Topic";"Suggestions popup after Creating a Forum Topic"
+"Do you want the suggestions popup to be shown to a user after Creating a Forum Topic ? [This popup enables the user to suggest the newly created forum topic to his/her friends, so that they may view it / comment on it.]";"Do you want the suggestions popup to be shown to a user after Creating a Forum Topic ? [This popup enables the user to suggest the newly created forum topic to his/her friends, so that they may view it / comment on it.]"
+"Suggestions popup after Replying to a Forum Topic";"Suggestions popup after Replying to a Forum Topic"
+"Do you want the suggestions popup to be shown to a user after Replying to a Forum Topic ? [This popup enables the user to suggest the forum topic to his/her friends, so that they may view it / take part in the discussion too.]";"Do you want the suggestions popup to be shown to a user after Replying to a Forum Topic ? [This popup enables the user to suggest the forum topic to his/her friends, so that they may view it / take part in the discussion too.]"
+"Enable Album Suggestions";"Enable Album Suggestions"
+"Do you want to enable album suggestions on your site?";"Do you want to enable album suggestions on your site?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Albums ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Albums ?"
+
+"Enable Blog Suggestions";"Enable Blog Suggestions"
+"Do you want to enable blog suggestions on your site?";"Do you want to enable blog suggestions on your site?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Blogs ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Blogs ?"
+"Enable classified Suggestions";"Enable classified Suggestions"
+"Do you want to enable classified suggestions on your site?";"Do you want to enable classified suggestions on your site?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Classifieds ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Classifieds ?"
+"Enable Event Suggestions";"Enable Event Suggestions"
+"Do you want to enable event suggestions on your site?";"Do you want to enable event suggestions on your site?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Events ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Events ?"
+"Enable Forum Suggestions";"Enable Forum Suggestions"
+"Do you want to enable forum suggestions on your site?";"Do you want to enable forum suggestions on your site?"
+"Enable Group Suggestions";"Enable Group Suggestions"
+"Do you want to enable group suggestions on your site?";"Do you want to enable group suggestions on your site?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Groups ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Groups ?"
+"Enable Music Suggestions";"Enable Music Suggestions"
+"Do you want to enable music suggestions on your site?";"Do you want to enable music suggestions on your site?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Musics ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Musics ?"
+"Enable Poll Suggestions";"Enable Poll Suggestions"
+"Do you want to enable poll suggestions on your site?";"Do you want to enable poll suggestions on your site?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Polls ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Polls ?"
+"Enable Video Suggestions";"Enable Video Suggestions"
+"Do you want to enable video suggestions on your site?";"Do you want to enable video suggestions on your site?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Videos ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Videos ?"
+"Enable Document Suggestions";"Enable Document Suggestions"
+"Do you want to enable document suggestions on your site?";"Do you want to enable document suggestions on your site?"
+"Enable Listing Suggestions";"Enable Listing Suggestions"
+"Do you want to enable Listing suggestions on your site?";"Do you want to enable Listing suggestions on your site?"
+"Do you want the suggestions popup to be shown to a user after Creating a Listing ? [This popup enables the user to suggest the newly created poll to his/her friends, so that they may vote on it.]";"Do you want the suggestions popup to be shown to a user after Creating a Listing ? [This popup enables the user to suggest the newly created poll to his/her friends, so that they may vote on it.]"
+"Suggest to Friends link for Page Music";"Suggest to Friends link for Page Music"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Music ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Music ?"
+"Suggest to Friends link for Page Offer";"Suggest to Friends link for Page Offer"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Offer ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Offer ?"
+"Page Suggestions Widget";"Page Suggestions Widget"
+"How many suggestions do you want to display in the Page Suggestions widget ? [Note: Please activate the Page Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Page Suggestions widget ? [Note: Please activate the Page Suggestions widget from the Layout Editor for this.]"
+"Enable Page Suggestions";"Enable Page Suggestions"
+"Do you want to enable Page suggestions on your site?";"Do you want to enable Page suggestions on your site?"
+"Suggest to Friends link for Page";"Suggest to Friends link for Page"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Pages ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Pages ?"
+"Suggest to Friends link for Page Document";"Suggest to Friends link for Page Document"
+"Suggest to Friends link for Page Poll";"Suggest to Friends link for Page Poll"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Polls ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Polls ?"
+"Suggest to Friends link for Page Video";"Suggest to Friends link for Page Video"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Video ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Video ?"
+"Suggest to Friends link for Page Event";"Suggest to Friends link for Page Event"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Event ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Event ?"
+"Suggest to Friends link for Page Review";"Suggest to Friends link for Page Review"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Reviews ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Reviews ?"
+"Suggest to Friends link for Page Album";"Suggest to Friends link for Page Album"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Albums ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Albums ?"
+"Suggest to Friends link for Page Note";"Suggest to Friends link for Page Note"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Notes ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Notes ?"
+"Page Suggestions";"Page Suggestions"
+"Document Suggestions Widget";"Document Suggestions Widget"
+"How many suggestions do you want to display in the Document Suggestions widget ? [Note: Please activate the Document Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Document Suggestions widget ? [Note: Please activate the Document Suggestions widget from the Layout Editor for this.]"
+"Suggest to Friends link";"Suggest to Friends link"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Documents ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Documents ?"
+"Yes, show this link.";"Yes, show this link."
+"No, do not show this link.";"No, do not show this link."
+"Listing Suggestions Widget";"Listing Suggestions Widget"
+"How many suggestions do you want to display in the Listing Suggestions widget ? [Note: Please activate the Listing Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Listing Suggestions widget ? [Note: Please activate the Listing Suggestions widget from the Layout Editor for this.]"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Listings ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Listings ?"
+"Suggestions popup after Creating a Listing";"Suggestions popup after Creating a Listing"
+"Do you want the suggestions popup to be shown to a user after Creating a Listing ? [This popup enables the user to suggest the newly created listing to his/her friends, so that they may vote on it.]";"Do you want the suggestions popup to be shown to a user after Creating a Listing ? [This popup enables the user to suggest the newly created listing to his/her friends, so that they may vote on it.]"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Documents ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Page Documents ?"
+"Business Suggestions Widget";"Business Suggestions Widget"
+"How many suggestions do you want to display in the Business Suggestions widget ? [Note: Please activate the Business Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Business Suggestions widget ? [Note: Please activate the Business Suggestions widget from the Layout Editor for this.]"
+"Enable Business Suggestions";"Enable Business Suggestions"
+"Do you want to enable Business suggestions on your site?";"Do you want to enable Business suggestions on your site?"
+"Widget Content Loading";"Widget Content Loading"
+"Do you want the content of this widget to be loaded via AJAX, after the loading of main webpage content? (Enabling this can improve webpage loading speed. Disabling this would load content of this widget along with the business content.)";"Do you want the content of this widget to be loaded via AJAX, after the loading of main webpage content? (Enabling this can improve webpage loading speed. Disabling this would load content of this widget along with the business content.)"
+"Suggest to Friends link for Business";"Suggest to Friends link for Business"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Businesses ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Businesses ?"
+"Suggest to Friends link for Business Document";"Suggest to Friends link for Business Document"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Documents ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Documents ?"
+"Suggest to Friends link for Business Poll";"Suggest to Friends link for Business Poll"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Polls ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Polls ?"
+"Suggest to Friends link for Business Video";"Suggest to Friends link for Business Video"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Video ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Video ?"
+"Suggest to Friends link for Business Event";"Suggest to Friends link for Business Event"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Event ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Event ?"
+"Suggest to Friends link for Business Review";"Suggest to Friends link for Business Review"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Reviews ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Reviews ?"
+"Suggest to Friends link for Business Album";"Suggest to Friends link for Business Album"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Albums ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Albums ?"
+"Suggest to Friends link for Business Note";"Suggest to Friends link for Business Note"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Notes ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Notes ?"
+"Suggest to Friends link for Business Music";"Suggest to Friends link for Business Music"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Music ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Music ?"
+"Suggest to Friends link for Business Offer";"Suggest to Friends link for Business Offer"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Offer ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Business Offer ?"
+
+
+
+
+
+# File Path: Suggestion/Form/Admin/Mix.php
+# Browser Path: Admin => Plugins => Suggestion => Mixed Suggestion
+
+"Mixed Suggestions";"Mixed Suggestions"
+"Here, you can select the suggestions that you want to be shown amongst mixed suggestions, and also configure the number of entries. [Note : Please enable the Mixed Suggestions widget from the Layout Editor for this.]";"Here, you can select the suggestions that you want to be shown amongst mixed suggestions, and also configure the number of entries. [Note : Please enable the Mixed Suggestions widget from the Layout Editor for this.]"
+"Mixed Suggestions Widget";"Mixed Suggestions Widget"
+"How many suggestions do you want to display in the Mixed Suggestions widget ?";"How many suggestions do you want to display in the Mixed Suggestions widget ?"
+"Message-a-Friend Suggestions";"Message-a-Friend Suggestions"
+"Do you want Message-a-Friend suggestions to be part of Mixed Suggestions ? [This suggestion shows to the user a friend that he/she has not contacted/messaged since a long time, and provides the user a quick link to message that friend.]";"Do you want Message-a-Friend suggestions to be part of Mixed Suggestions ? [This suggestion shows to the user a friend that he/she has not contacted/messaged since a long time, and provides the user a quick link to message that friend.]"
+"Yes, make this suggestion a part of Mixed Suggestions.";"Yes, make this suggestion a part of Mixed Suggestions."
+"No, do not make this suggestion a part of Mixed Suggestions.";"No, do not make this suggestion a part of Mixed Suggestions."
+"Suggest-Friends-to-Friend Suggestions";"Suggest-Friends-to-Friend Suggestions"
+"Do you want Suggest-Friends-to-Friend suggestions to be part of Mixed Suggestions ? [This suggestion shows to the user a friend of his/her who has few friends on the site, and enables the user to suggest friends to him/her.]";"Do you want Suggest-Friends-to-Friend suggestions to be part of Mixed Suggestions ? [This suggestion shows to the user a friend of his/her who has few friends on the site, and enables the user to suggest friends to him/her.]"
+"Profile Picture Suggestions";"Profile Picture Suggestions"
+"Do you want Profile Picture suggestions to be part of Mixed Suggestions ? [This suggestion shows to the user a friend of his/her who does not have a profile picture, and enables the user to suggest a profile picture to this friend.]";"Do you want Profile Picture suggestions to be part of Mixed Suggestions ? [This suggestion shows to the user a friend of his/her who does not have a profile picture, and enables the user to suggest a profile picture to this friend.]"
+"Friend Suggestions";"Friend Suggestions"
+"Do you want Friend suggestions to be part of Mixed Suggestions ?";"Do you want Friend suggestions to be part of Mixed Suggestions ?"
+"Group Suggestions";"Group Suggestions"
+"Do you want Group suggestions to be part of Mixed Suggestions ?";"Do you want Group suggestions to be part of Mixed Suggestions ?"
+"Event Suggestions";"Event Suggestions"
+"Do you want Event suggestions to be part of Mixed Suggestions ?";"Do you want Event suggestions to be part of Mixed Suggestions ?"
+"Classified Suggestions";"Classified Suggestions"
+"Do you want Classified suggestions to be part of Mixed Suggestions ?";"Do you want Classified suggestions to be part of Mixed Suggestions ?"
+"Album Suggestions";"Album Suggestions"
+"Do you want Album suggestions to be part of Mixed Suggestions ?";"Do you want Album suggestions to be part of Mixed Suggestions ?"
+"Video Suggestions";"Video Suggestions"
+"Do you want Video suggestions to be part of Mixed Suggestions ?";"Do you want Video suggestions to be part of Mixed Suggestions ?"
+"Music Suggestions";"Music Suggestions"
+"Do you want Music suggestions to be part of Mixed Suggestions ?";"Do you want Music suggestions to be part of Mixed Suggestions ?"
+"Blog Suggestions";"Blog Suggestions"
+"Do you want Blog suggestions to be part of Mixed Suggestions ?";"Do you want Blog suggestions to be part of Mixed Suggestions ?"
+"Poll Suggestions";"Poll Suggestions"
+"Do you want Poll suggestions to be part of Mixed Suggestions ?";"Do you want Poll suggestions to be part of Mixed Suggestions ?"
+"Forum Suggestions";"Forum Suggestions"
+"Do you want Forum suggestions to be part of Mixed Suggestions ?";"Do you want Forum suggestions to be part of Mixed Suggestions ?"
+"Default Ajax Based Display for Recommendations Widget";"Default Ajax Based Display for Recommendations Widget"
+"Do you want to enable ajax based display of recommendation widget as default?";"Do you want to enable ajax based display of recommendation widget as default?"
+"Do you want Page suggestions to be part of Mixed Suggestions ?";"Do you want Page suggestions to be part of Mixed Suggestions ?"
+
+"Listing Suggestions";"Listing Suggestions"
+"Do you want Listing suggestions to be part of Mixed Suggestions ?";"Do you want Listing suggestions to be part of Mixed Suggestions ?"
+"Document Suggestions";"Document Suggestions"
+"Do you want Document suggestions to be part of Mixed Suggestions ?";"Do you want Document suggestions to be part of Mixed Suggestions ?"
+"Business Suggestions";"Business Suggestions"
+"Do you want Business suggestions to be part of Mixed Suggestions ?";"Do you want Business suggestions to be part of Mixed Suggestions ?"
+
+
+
+
+
+# File Path: Suggestion/Form/Admin/Introduction.php
+# Browser Path: Admin => Plugins => Suggestion => Site Introduction
+
+"Site Introduction";"Site Introduction"
+"Site Introduction / Welcome";"Site Introduction / Welcome"
+"Please configure the site introduction / welcome popup below. Use this popup to give an introduction of your site to the newly signed-up users, and welcome them. After signing up on the site, the users will see this popup.";"Please configure the site introduction / welcome popup below. Use this popup to give an introduction of your site to the newly signed-up users, and welcome them. After signing up on the site, the users will see this popup."
+"Activate Site Introduction";"Activate Site Introduction"
+"Do you want to show a site introduction popup to the newly signed-up users of your site ?";"Do you want to show a site introduction popup to the newly signed-up users of your site ?"
+"Yes, activate the site introduction popup.";"Yes, activate the site introduction popup."
+"No, deactivate the site introduction popup.";"No, deactivate the site introduction popup."
+"Customize the background of the introduction popup";"Customize the background of the introduction popup"
+"Select the background color of the introduction popup. [Click on the rainbow icon below to choose your color.]";"Select the background color of the introduction popup. [Click on the rainbow icon below to choose your color.]"
+"Introduction Popup Content";"Introduction Popup Content"
+"Create the content for your site introduction popup. [Note: The widths of inserted media content like images or videos should not be more than 430 px.]";"Create the content for your site introduction popup. [Note: The widths of inserted media content like images or videos should not be more than 430 px.]"
+
+
+
+
+
+
+
+# File Path: Suggestion/views/scripts/admin-global/faq.tpl
+# Browser Path: Admin => Plugins => Suggestion => FAQ
+
+"Q. I am getting the error : 'failed to open stream: HTTP request failed!' while trying to upload csv/text file content; what should I do ?";"Q. I am getting the error : 'failed to open stream: HTTP request failed!' while trying to upload csv/text file content; what should I do ?"
+"Ans : You should ask your server administrator to check your server's php.ini PHP configuration file for 'allow_url_fopen' to be 'on' and 'user_agent' to have some values listed in it.It should be listed here. %s This should resolve the issue.";"Ans : You should ask your server administrator to check your server's php.ini PHP configuration file for 'allow_url_fopen' to be 'on' and 'user_agent' to have some values listed in it.It should be listed here. %s This should resolve the issue."
+"Q. Window Live is not working on my site, what should I do ?";"Q. Window Live is not working on my site, what should I do ?"
+"Ans : If, Window live is not working on your site then there may be chance that PHP Mhash package is not installed on your server. Please ask your server administrator to install this. After installing mhash, it should be listed here. %s This should resolve the issue.";"Ans : If, Window live is not working on your site then there may be chance that PHP Mhash package is not installed on your server. Please ask your server administrator to install this. After installing mhash, it should be listed here. %s This should resolve the issue."
+"Q.The CSS of this plugin is not coming on my site. What should I do ?";"Q.The CSS of this plugin is not coming on my site. What should I do ?"
+"Please enable the 'Development Mode' system mode for your site from the Admin homepage and then check the page which was not coming fine. It should now seem fine. Now you can again change the system mode to 'Production Mode'.";"Please enable the 'Development Mode' system mode for your site from the Admin homepage and then check the page which was not coming fine. It should now seem fine. Now you can again change the system mode to 'Production Mode'."
+
+
+
+
+
+# E-Mail Templates
+# Browser Path: Admin => Settings => Mail Templates
+
+# Friend Suggestion E-mail templates.
+"_EMAIL_NOTIFY_FRIEND_SUGGESTION_TITLE";"Friend Suggestion"
+"_EMAIL_NOTIFY_FRIEND_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a friend."
+"_EMAIL_NOTIFY_FRIEND_SUGGESTION_SUBJECT";"friend suggestion"
+"_EMAIL_NOTIFY_FRIEND_SUGGESTION_BODY";"[header]
+
+[sender_title] has suggested to you a friend. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Blog Suggestion E-mail templates.
+"_EMAIL_NOTIFY_BLOG_SUGGESTION_TITLE";"Blog Suggestion"
+"_EMAIL_NOTIFY_BLOG_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a blog."
+"_EMAIL_NOTIFY_BLOG_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a blog: [entity_title]"
+"_EMAIL_NOTIFY_BLOG_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a blog: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Album Suggestion E-mail templates.
+"_EMAIL_NOTIFY_ALBUM_SUGGESTION_TITLE";"Album Suggestion"
+"_EMAIL_NOTIFY_ALBUM_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a album."
+"_EMAIL_NOTIFY_ALBUM_SUGGESTION_SUBJECT";"[sender_title] has suggested to you an album: [entity_title]"
+"_EMAIL_NOTIFY_ALBUM_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a album: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Classified Suggestion E-mail templates.
+"_EMAIL_NOTIFY_CLASSIFIED_SUGGESTION_TITLE";"Classified Suggestion"
+"_EMAIL_NOTIFY_CLASSIFIED_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a classified."
+"_EMAIL_NOTIFY_CLASSIFIED_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a classified: [entity_title]"
+"_EMAIL_NOTIFY_CLASSIFIED_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a classified: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Event Suggestion E-mail templates.
+"_EMAIL_NOTIFY_EVENT_SUGGESTION_TITLE";"Event Suggestion"
+"_EMAIL_NOTIFY_EVENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a event."
+"_EMAIL_NOTIFY_EVENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you an event: [entity_title]"
+"_EMAIL_NOTIFY_EVENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a event: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Forum Suggestion E-mail templates.
+"_EMAIL_NOTIFY_FORUM_SUGGESTION_TITLE";"Forum Suggestion"
+"_EMAIL_NOTIFY_FORUM_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a forum."
+"_EMAIL_NOTIFY_FORUM_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a forum: [entity_title]"
+"_EMAIL_NOTIFY_FORUM_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a forum: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Group Suggestion E-mail templates.
+"_EMAIL_NOTIFY_GROUP_SUGGESTION_TITLE";"Group Suggestion"
+"_EMAIL_NOTIFY_GROUP_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group."
+"_EMAIL_NOTIFY_GROUP_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Music Suggestion E-mail templates.
+"_EMAIL_NOTIFY_MUSIC_SUGGESTION_TITLE";"Music Suggestion"
+"_EMAIL_NOTIFY_MUSIC_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a music."
+"_EMAIL_NOTIFY_MUSIC_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a music: [entity_title]"
+"_EMAIL_NOTIFY_MUSIC_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a music: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Poll Suggestion E-mail templates.
+"_EMAIL_NOTIFY_POLL_SUGGESTION_TITLE";"Poll Suggestion"
+"_EMAIL_NOTIFY_POLL_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a poll."
+"_EMAIL_NOTIFY_POLL_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a poll: [entity_title]"
+"_EMAIL_NOTIFY_POLL_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a poll: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Video Suggestion E-mail templates.
+"_EMAIL_NOTIFY_VIDEO_SUGGESTION_TITLE";"Video Suggestion"
+"_EMAIL_NOTIFY_VIDEO_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a video."
+"_EMAIL_NOTIFY_VIDEO_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a video: [entity_title]"
+"_EMAIL_NOTIFY_VIDEO_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a video: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Picture Suggestion E-mail templates.
+"_EMAIL_NOTIFY_PICTURE_SUGGESTION_TITLE";"Picture Suggestion"
+"_EMAIL_NOTIFY_PICTURE_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a picture."
+"_EMAIL_NOTIFY_PICTURE_SUGGESTION_SUBJECT";"Picture Suggestion"
+"_EMAIL_NOTIFY_PICTURE_SUGGESTION_BODY";"[header]
+
+[sender_title] has suggested to you a picture. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Document Suggestion E-mail templates.
+"_EMAIL_NOTIFY_DOCUMENT_SUGGESTION_TITLE";"Document Suggestion"
+"_EMAIL_NOTIFY_DOCUMENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a document."
+"_EMAIL_NOTIFY_DOCUMENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a document: [entity_title]"
+"_EMAIL_NOTIFY_DOCUMENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a document: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Listing Suggestion E-mail templates.
+"_EMAIL_NOTIFY_LISTING_SUGGESTION_TITLE";"Listing Suggestion"
+"_EMAIL_NOTIFY_LISTING_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a listing."
+"_EMAIL_NOTIFY_LISTING_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a list: [entity_title]"
+"_EMAIL_NOTIFY_LISTING_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a list: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Recipe Suggestion E-mail templates.
+"_EMAIL_NOTIFY_RECIPE_SUGGESTION_TITLE";"Recipe Suggestion"
+"_EMAIL_NOTIFY_RECIPE_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a recipe."
+"_EMAIL_NOTIFY_RECIPE_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a recipe: [entity_title]"
+"_EMAIL_NOTIFY_RECIPE_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a recipe: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_SUGGESTION_TITLE";"Page Suggestion"
+"_EMAIL_NOTIFY_PAGE_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page."
+"_EMAIL_NOTIFY_PAGE_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Document suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_DOCUMENT_SUGGESTION_TITLE";"Page Document Suggestion"
+"_EMAIL_NOTIFY_PAGE_DOCUMENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page document."
+"_EMAIL_NOTIFY_PAGE_DOCUMENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page document: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_DOCUMENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page document: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Music suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_MUSIC_SUGGESTION_TITLE";"Page Music Suggestion"
+"_EMAIL_NOTIFY_PAGE_MUSIC_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page music."
+"_EMAIL_NOTIFY_PAGE_MUSIC_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page music: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_MUSIC_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page music: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Offer suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_OFFER_SUGGESTION_TITLE";"Page Offer Suggestion"
+"_EMAIL_NOTIFY_PAGE_OFFER_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page offer."
+"_EMAIL_NOTIFY_PAGE_OFFER_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page offer: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_OFFER_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page offer: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Poll suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_POLL_SUGGESTION_TITLE";"Page Poll Suggestion"
+"_EMAIL_NOTIFY_PAGE_POLL_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page poll."
+"_EMAIL_NOTIFY_PAGE_POLL_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page poll: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_POLL_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page poll: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Video suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_VIDEO_SUGGESTION_TITLE";"Page Video Suggestion"
+"_EMAIL_NOTIFY_PAGE_VIDEO_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page video."
+"_EMAIL_NOTIFY_PAGE_VIDEO_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page video: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_VIDEO_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page video: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Event suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_EVENT_SUGGESTION_TITLE";"Page Event Suggestion"
+"_EMAIL_NOTIFY_PAGE_EVENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page event."
+"_EMAIL_NOTIFY_PAGE_EVENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page event: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_EVENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page event: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Album suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_ALBUM_SUGGESTION_TITLE";"Page Album Suggestion"
+"_EMAIL_NOTIFY_PAGE_ALBUM_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page album."
+"_EMAIL_NOTIFY_PAGE_ALBUM_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page album: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_ALBUM_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page album: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Note suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_NOTE_SUGGESTION_TITLE";"Page Note Suggestion"
+"_EMAIL_NOTIFY_PAGE_NOTE_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page note."
+"_EMAIL_NOTIFY_PAGE_NOTE_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page note: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_NOTE_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page note: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitepage-Review suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_REVIEW_SUGGESTION_TITLE";"Page Review Suggestion"
+"_EMAIL_NOTIFY_PAGE_REVIEW_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page review."
+"_EMAIL_NOTIFY_PAGE_REVIEW_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page review: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_REVIEW_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page review: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_SUGGESTION_TITLE";"Business Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business."
+"_EMAIL_NOTIFY_BUSINESS_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Document suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_DOCUMENT_SUGGESTION_TITLE";"Business Document Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_DOCUMENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business document."
+"_EMAIL_NOTIFY_BUSINESS_DOCUMENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business document: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_DOCUMENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business document: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Music suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_MUSIC_SUGGESTION_TITLE";"Business Music Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_MUSIC_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business music."
+"_EMAIL_NOTIFY_BUSINESS_MUSIC_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business music: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_MUSIC_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business music: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Offer suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_OFFER_SUGGESTION_TITLE";"Business Offer Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_OFFER_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business offer."
+"_EMAIL_NOTIFY_BUSINESS_OFFER_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business offer: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_OFFER_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business offer: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Poll suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_POLL_SUGGESTION_TITLE";"Business Poll Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_POLL_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business poll."
+"_EMAIL_NOTIFY_BUSINESS_POLL_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business poll: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_POLL_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business poll: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Video suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_VIDEO_SUGGESTION_TITLE";"Business Video Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_VIDEO_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business video."
+"_EMAIL_NOTIFY_BUSINESS_VIDEO_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business video: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_VIDEO_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business video: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Event suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_EVENT_SUGGESTION_TITLE";"Business Event Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_EVENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business event."
+"_EMAIL_NOTIFY_BUSINESS_EVENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business event: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_EVENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business event: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Album suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_ALBUM_SUGGESTION_TITLE";"Business Album Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_ALBUM_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business album."
+"_EMAIL_NOTIFY_BUSINESS_ALBUM_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business album: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_ALBUM_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business album: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Note suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_NOTE_SUGGESTION_TITLE";"Business Note Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_NOTE_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business note."
+"_EMAIL_NOTIFY_BUSINESS_NOTE_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business note: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_NOTE_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business note: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitebusiness-Review suggestion" E-mail templates.
+"_EMAIL_NOTIFY_BUSINESS_REVIEW_SUGGESTION_TITLE";"Business Review Suggestion"
+"_EMAIL_NOTIFY_BUSINESS_REVIEW_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a business review."
+"_EMAIL_NOTIFY_BUSINESS_REVIEW_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a business review: [entity_title]"
+"_EMAIL_NOTIFY_BUSINESS_REVIEW_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a business review: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+
+# Siteestore Suggestion E-mail templates.
+"_EMAIL_NOTIFY_SITEESTORE_SUGGESTION_TITLE";"Product Suggestion"
+"_EMAIL_NOTIFY_SITEESTORE_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a product."
+"_EMAIL_NOTIFY_SITEESTORE_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a product: [entity_title]"
+"_EMAIL_NOTIFY_SITEESTORE_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a product: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+
+
+
+
+
+# Layout-Editor [ Languages for widgets ]
+# Browser Path: Admin => Layout => Layout Editor
+
+# Page Plugin
+"Recommended Pages";"Recommended Pages"
+"This widget shows the Page Suggestions.";"This widget shows the Page Suggestions."
+
+# Business Plugin
+"Recommended Businesses";"Recommended Businesses"
+"This widget shows the Business Suggestions.";"This widget shows the Business Suggestions."
+
+# Document Plugin
+"Recommended Documents";"Recommended Documents"
+"This widget shows the Document Suggestions.";"This widget shows the Document Suggestions."
+
+# Recipe Plugin
+"Recommended Recipes";"Recommended Recipes"
+"This widget shows the Recipe Suggestions.";"This widget shows the Recipe Suggestions."
+
+# List Plugin
+"Recommended Listings";"Recommended Listings"
+"This widget shows the Listing Suggestions.";"This widget shows the Listing Suggestions."
+
+# Group Plugin
+"Recommended Groups";"Recommended Groups"
+"This widget shows the Group Suggestions.";"This widget shows the Group Suggestions."
+
+# Classified Plugin
+"Recommended Classifieds";"Recommended Classifieds"
+"This widget shows the Classified Suggestions.";"This widget shows the Classified Suggestions."
+
+# Video Plugin
+"Recommended Videos";"Recommended Videos"
+"This widget shows the Video Suggestions.";"This widget shows the Video Suggestions."
+
+# Blog Plugins
+"Recommended Blogs";"Recommended Blogs"
+"This widget shows the Blog Suggestions.";"This widget shows the Blog Suggestions."
+
+# Event Plugin
+"Recommended Events";"Recommended Events"
+"This widget shows the Event Suggestions.";"This widget shows the Event Suggestions."
+
+# Album Plugin
+"Recommended Albums";"Recommended Albums"
+"This widget shows the Album Suggestions.";"This widget shows the Album Suggestions."
+
+# Music Plugins
+"Recommended Music";"Recommended Music"
+"This widget shows the Music Suggestions.";"This widget shows the Music Suggestions."
+
+# Poll Plugins
+"Recommended Polls";"Recommended Polls"
+"This widget shows the Poll Suggestions.";"This widget shows the Poll Suggestions."
+
+# Forum-Topics Plugin
+"Recommended Forum Topics";"Recommended Forum Topics"
+"This widget shows the Forum Topic Suggestions.";"This widget shows the Forum Topic Suggestions."
+
+# PeopleYouMayKnow Plugin
+"People you may know";"People you may know"
+"This widget shows the Friend Suggestions.";"This widget shows the Friend Suggestions."
+
+# Recommendations
+"Recommendations";"Recommendations"
+"The suggestions shown in this widget are a mix of the various suggestion types. You may configure settings for this widget from the Mixed Suggestions tab of the Suggestions section of Admin Panel.";"The suggestions shown in this widget are a mix of the various suggestion types. You may configure settings for this widget from the Mixed Suggestions tab of the Suggestions section of Admin Panel."
+
+# Common Suggestion
+"Recommendations (selected content)";"Recommendations (selected content)"
+"Displays suggestions for the content type that you select for this widget. The content types available are the ones enabled from the ""Manage Modules"" section of Suggestions / Recommendations Plugin. You can place this widget multiple times on a page with different content type chosen for each placement.";"Displays suggestions for the content type that you select for this widget. The content types available are the ones enabled from the ""Manage Modules"" section of Suggestions / Recommendations Plugin. You can place this widget multiple times on a page with different content type chosen for each placement."
+"Select the content";"Select the content"
+"AJAX based widgets";"AJAX based widgets"
+"Display Content Limit";"Display Content Limit"
+"Suggest to Friend Link";"Suggest to Friend Link"
+"Displays ‘Suggest to Friend’ link on the widgetized view page of the integrated plugin.";"Displays ‘Suggest to Friend’ link on the widgetized view page of the integrated plugin."
+
+# Explore-Suggestion
+"Explore Suggestions";"Explore Suggestions"
+"This widget shows the Mixed Suggestions to a user. The suggestions shown in this widget are a mix of the various suggestion types. You may configure settings for this widget from the Mixed Suggestions tab of the Suggestions section of Admin Panel. The primary place for this widget is at the left side of Explore Suggestions Page.";"This widget shows the Mixed Suggestions to a user. The suggestions shown in this widget are a mix of the various suggestion types. You may configure settings for this widget from the Mixed Suggestions tab of the Suggestions section of Admin Panel. The primary place for this widget is at the left side of Explore Suggestions Page."
+
+
+
+# Notification Settings for Loggden user.
+# Browser Path: User => settings => notification tab.
+
+"ACTIVITY_TYPE_FRIEND_SUGGESTION";"When I receive a friend suggestion."
+"ACTIVITY_TYPE_BLOG_SUGGESTION";"When I receive a blog suggestion."
+"ACTIVITY_TYPE_ALBUM_SUGGESTION";"When I receive an album suggestion."
+"ACTIVITY_TYPE_CLASSIFIED_SUGGESTION";"When I receive a classified suggestion."
+"ACTIVITY_TYPE_EVENT_SUGGESTION";"When I receive an event suggestion."
+"ACTIVITY_TYPE_FORUM_SUGGESTION";"When I receive a forum suggestion."
+"ACTIVITY_TYPE_GROUP_SUGGESTION";"When I receive a group suggestion."
+"ACTIVITY_TYPE_MUSIC_SUGGESTION";"When I receive a music suggestion."
+"ACTIVITY_TYPE_PICTURE_SUGGESTION";"When I receive a picture suggestion."
+"ACTIVITY_TYPE_POLL_SUGGESTION";"When I receive a poll suggestion."
+"ACTIVITY_TYPE_VIDEO_SUGGESTION";"When I receive a video suggestion."
+"ACTIVITY_TYPE_LIST_SUGGESTION";"When I receive a list suggestion."
+"ACTIVITY_TYPE_RECIPE_SUGGESTION";"When I receive a recipe suggestion."
+"ACTIVITY_TYPE_LISTING_SUGGESTION";"When I receive a listing suggestion."
+"ACTIVITY_TYPE_DOCUMENT_SUGGESTION";"When I receive a document suggestion."
+"ACTIVITY_TYPE_PAGE_SUGGESTION";"When I receive an page suggestion."
+"ACTIVITY_TYPE_PAGE_DOCUMENT_SUGGESTION";"When I receive an page document suggestion."
+"ACTIVITY_TYPE_PAGE_OFFER_SUGGESTION";"When I receive an page offer suggestion."
+"ACTIVITY_TYPE_PAGE_MUSIC_SUGGESTION";"When I receive an page music suggestion."
+"ACTIVITY_TYPE_PAGE_POLL_SUGGESTION";"When I receive an page poll suggestion."
+"ACTIVITY_TYPE_PAGE_VIDEO_SUGGESTION";"When I receive an page video suggestion."
+"ACTIVITY_TYPE_PAGE_EVENT_SUGGESTION";"When I receive an page event suggestion."
+"ACTIVITY_TYPE_PAGE_ALBUM_SUGGESTION";"When I receive an page album suggestion."
+"ACTIVITY_TYPE_PAGE_NOTE_SUGGESTION";"When I receive an page note suggestion."
+"ACTIVITY_TYPE_PAGE_REVIEW_SUGGESTION";"When I receive an page review suggestion."
+"ACTIVITY_TYPE_BUSINESS_SUGGESTION";"When I receive an business suggestion."
+"ACTIVITY_TYPE_BUSINESS_DOCUMENT_SUGGESTION";"When I receive an business document suggestion."
+"ACTIVITY_TYPE_BUSINESS_OFFER_SUGGESTION";"When I receive an business offer suggestion."
+"ACTIVITY_TYPE_BUSINESS_MUSIC_SUGGESTION";"When I receive an business music suggestion."
+"ACTIVITY_TYPE_BUSINESS_POLL_SUGGESTION";"When I receive an business poll suggestion."
+"ACTIVITY_TYPE_BUSINESS_VIDEO_SUGGESTION";"When I receive an business video suggestion."
+"ACTIVITY_TYPE_BUSINESS_EVENT_SUGGESTION";"When I receive an business event suggestion."
+"ACTIVITY_TYPE_BUSINESS_ALBUM_SUGGESTION";"When I receive an business album suggestion."
+"ACTIVITY_TYPE_BUSINESS_NOTE_SUGGESTION";"When I receive an business note suggestion."
+"ACTIVITY_TYPE_BUSINESS_REVIEW_SUGGESTION";"When I receive an business review suggestion."
+
+
+
+
+
+# Notification Updates Tab
+# User => update
+
+"{item:$subject} has suggested to you a {item:$object:friend}.";"{item:$subject} has suggested to you a {item:$object:friend}."
+"{item:$subject} has suggested to you a {item:$object:blog}.";"{item:$subject} has suggested to you a {item:$object:blog}."
+"{item:$subject} has suggested to you an {item:$object:event}.";"{item:$subject} has suggested to you an {item:$object:event}."
+"{item:$subject} has suggested to you an {item:$object:album}.";"{item:$subject} has suggested to you an {item:$object:album}."
+"{item:$subject} has suggested to you a {item:$object:classified}.";"{item:$subject} has suggested to you a {item:$object:classified}."
+"{item:$subject} has suggested to you a {item:$object:forum}.";"{item:$subject} has suggested to you a {item:$object:forum}."
+"{item:$subject} has suggested to you a {item:$object:group}.";"{item:$subject} has suggested to you a {item:$object:group}."
+"{item:$subject} has suggested to you a {item:$object:music}.";"{item:$subject} has suggested to you a {item:$object:music}."
+"{item:$subject} has suggested to you a {item:$object:video}.";"{item:$subject} has suggested to you a {item:$object:video}."
+"{item:$subject} has suggested to you a {item:$object:poll}.";"{item:$subject} has suggested to you a {item:$object:poll}."
+"{item:$subject} has suggested to you a {item:$object:profile photo}.";"{item:$subject} has suggested to you a {item:$object:profile photo}."
+"{item:$subject} has suggested to you a {item:$object:document}.";"{item:$subject} has suggested to you a {item:$object:document}."
+"{item:$subject} has suggested to you a {item:$object:listing}.";"{item:$subject} has suggested to you a {item:$object:listing}."
+"{item:$subject} has suggested to you a {item:$object:recipe}.";"{item:$subject} has suggested to you a {item:$object:recipe}."
+"{item:$subject} has suggested to you a {item:$object:page}.";"{item:$subject} has suggested to you a {item:$object:page}."
+"{item:$subject} has suggested to you a {item:$object:page document}.";"{item:$subject} has suggested to you a {item:$object:page document}."
+"{item:$subject} has suggested to you a {item:$object:page music}.";"{item:$subject} has suggested to you a {item:$object:page music}."
+"{item:$subject} has suggested to you a {item:$object:page offer}.";"{item:$subject} has suggested to you a {item:$object:page offer}."
+"{item:$subject} has suggested to you a {item:$object:page poll}.";"{item:$subject} has suggested to you a {item:$object:page poll}."
+"{item:$subject} has suggested to you a {item:$object:page video}.";"{item:$subject} has suggested to you a {item:$object:page video}."
+"{item:$subject} has suggested to you a {item:$object:page event}.";"{item:$subject} has suggested to you a {item:$object:page event}."
+"{item:$subject} has suggested to you a {item:$object:page album}.";"{item:$subject} has suggested to you a {item:$object:page album}."
+"{item:$subject} has suggested to you a {item:$object:page note}.";"{item:$subject} has suggested to you a {item:$object:page note}."
+"{item:$subject} has suggested to you a {item:$object:page review}.";"{item:$subject} has suggested to you a {item:$object:page review}."
+"{item:$subject} has suggested to you a {item:$object:business}.";"{item:$subject} has suggested to you a {item:$object:business}."
+"{item:$subject} has suggested to you a {item:$object:business document}.";"{item:$subject} has suggested to you a {item:$object:business document}."
+"{item:$subject} has suggested to you a {item:$object:business music}.";"{item:$subject} has suggested to you a {item:$object:business music}."
+"{item:$subject} has suggested to you a {item:$object:business offer}.";"{item:$subject} has suggested to you a {item:$object:business offer}."
+"{item:$subject} has suggested to you a {item:$object:business poll}.";"{item:$subject} has suggested to you a {item:$object:business poll}."
+"{item:$subject} has suggested to you a {item:$object:business video}.";"{item:$subject} has suggested to you a {item:$object:business video}."
+"{item:$subject} has suggested to you a {item:$object:business event}.";"{item:$subject} has suggested to you a {item:$object:business event}."
+"{item:$subject} has suggested to you a {item:$object:business album}.";"{item:$subject} has suggested to you a {item:$object:business album}."
+"{item:$subject} has suggested to you a {item:$object:business note}.";"{item:$subject} has suggested to you a {item:$object:business note}."
+"{item:$subject} has suggested to you a {item:$object:business review}.";"{item:$subject} has suggested to you a {item:$object:business review}."
+
+
+
+
+# Request-Tab Widgets:
+
+"%s blog suggestion";"%s blog suggestion";"%s blog suggestions"
+"%s album suggestion";"%s album suggestion";"%s album suggestions"
+"%s classified suggestion";"%s classified suggestion";"%s classified suggestions"
+"%s event suggestion";"%s event suggestion";"%s event suggestions"
+"%s forum suggestion";"%s forum suggestion";"%s forum suggestions"
+"%s friend suggestion";"%s friend suggestion";"%s friend suggestions"
+"%s group suggestion";"%s group suggestion";"%s group suggestions"
+"%s music suggestion";"%s music suggestion";"%s music suggestions"
+"%s picture suggestion";"%s picture suggestion";"%s picture suggestions"
+"%s poll suggestion";"%s poll suggestion";"%s poll suggestions"
+"%s video suggestion";"%s video suggestion";"%s video suggestions"
+"%s document suggestion";"%s document suggestion";"%s document suggestions"
+"%s listing suggestion";"%s listing suggestion";"%s listing suggestions"
+"%s recipe suggestion";"%s recipe suggestion";"%s recipe suggestions"
+"%s page suggestion";"%s page suggestion";"%s page suggestions"
+"%s page document suggestion";"%s page document suggestion";"%s page document suggestions"
+"%s page poll suggestion";"%s page poll suggestion";"%s page poll suggestions"
+"%s page video suggestion";"%s page video suggestion";"%s page video suggestions"
+"%s page event suggestion";"%s page event suggestion";"%s page event suggestions"
+"%s page album suggestion";"%s page album suggestion";"%s page album suggestions"
+"%s page note suggestion";"%s page note suggestion";"%s page note suggestions"
+"%s page review suggestion";"%s page review suggestion";"%s page review suggestions"
+"%s page music suggestion";"%s page music suggestion";"%s page music suggestions"
+"%s page offer suggestion";"%s page offer suggestion";"%s page offer suggestions"
+"%s business suggestion";"%s business suggestion";"%s business suggestions"
+"%s business document suggestion";"%s business document suggestion";"%s business document suggestions"
+"%s business poll suggestion";"%s business poll suggestion";"%s business poll suggestions"
+"%s business video suggestion";"%s business video suggestion";"%s business video suggestions"
+"%s business event suggestion";"%s business event suggestion";"%s business event suggestions"
+"%s business album suggestion";"%s business album suggestion";"%s business album suggestions"
+"%s business note suggestion";"%s business note suggestion";"%s business note suggestions"
+"%s business review suggestion";"%s business review suggestion";"%s business review suggestions"
+"%s business music suggestion";"%s business music suggestion";"%s business music suggestions"
+"%s business offer suggestion";"%s business offer suggestion";"%s business offer suggestions"
+
+
+
+
+
+# Miscellaneous Changes:
+
+# Controller languages files
+# Miscellaneous 1: File Path: application/modules/Suggestion/controllers/IndexController.php
+
+"Please choose a photo to suggest.";"Please choose a photo to suggest."
+"Your suggestions have been sent.";"Your suggestions have been sent."
+"Add Friend";"Add Friend"
+"You are now friends with %s. Next, %s";"You are now friends with %s. Next, %s"
+"view %s's profile.";"view %s's profile."
+"You may also know some of %s's friends:";"You may also know some of %s's friends:"
+"Friend Request sent";"Friend Request sent"
+
+
+
+# Tpl languages files
+
+# Miscellaneous 2: File Path: application/modules/Suggestion/views/scripts/admin-global/global.tpl
+"Guidelines to configure the applications for Contact Importer Settings";"Guidelines to configure the applications for Contact Importer Settings"
+
+
+# Miscellaneous 3: File Path: application/modules/Suggestion/views/scripts/admin-introduction/index.tpl
+"<ul class=""form-notices"" style=""margin:0px;""><li>Data save successfuly.</li></ul>";"<ul class=""form-notices"" style=""margin:0px;""><li>Data save successfuly.</li></ul>"
+
+
+# Miscellaneous 4: File Path: application/modules/Suggestion/views/scripts/index/mutualfriend.tpl
+"Mutual Friends";"Mutual Friends"
+"Close";"Close"
+"%s Mutual Friend";"%s Mutual Friend";"%s Mutual Friends"
+
+
+# Miscellaneous 4: File Path: application/modules/Suggestion/views/scripts/index/profile-picture.tpl
+"Suggest profile picture for %s";"Suggest profile picture for %s"
+"Apply Changes";"Apply Changes"
+"Loading..";"Loading.."
+"Edit Thumbnail";"Edit Thumbnail"
+"Suggest Photo";"Suggest Photo"
+"or";"or"
+"Cancel";"Cancel"
+
+
+# Miscellaneous 5: File Path: application/modules/Suggestion/views/scripts/index/show-popup.tpl
+"Help <u>%1s</u> find more friends on %2s";"Help <u>%1s</u> find more friends on %2s"
+"%s will get suggestions from you to add your selected friends as friends.";"%s will get suggestions from you to add your selected friends as friends."
+"Select friends of yours who know <u>%s</u>";"Select friends of yours who know <u>%s</u>"
+"Selected friends will get a suggestion from you to add %s as a friend";"Selected friends will get a suggestion from you to add %s as a friend"
+"Add Friends";"Add Friends"
+"You are now friends with <u>%s</u>";"You are now friends with <u>%s</u>"
+"You may also know some of %s's friends :";"You may also know some of %s's friends :"
+"Select friends of yours who might be interested in <u>%s</u>";"Select friends of yours who might be interested in <u>%s</u>"
+"Selected friends will get a suggestion from you to join this group.";"Selected friends will get a suggestion from you to join this group."
+"Selected friends will get a suggestion from you to attend this event.";"Selected friends will get a suggestion from you to attend this event."
+"Selected friends will get a suggestion from you to view this blog entry.";"Selected friends will get a suggestion from you to view this blog entry."
+"Selected friends will get a suggestion from you to view this album.";"Selected friends will get a suggestion from you to view this album."
+"Selected friends will get a suggestion from you to view this classified.";"Selected friends will get a suggestion from you to view this classified."
+"Selected friends will get a suggestion from you to listen to this music.";"Selected friends will get a suggestion from you to listen to this music."
+"Selected friends will get a suggestion from you to view this video.";"Selected friends will get a suggestion from you to view this video."
+"Selected friends will get a suggestion from you to discuss on this forum topic.";"Selected friends will get a suggestion from you to discuss on this forum topic."
+"Selected friends will get a suggestion from you to vote on this poll.";"Selected friends will get a suggestion from you to vote on this poll."
+"Selected friends will get a suggestion from you to view this document entry.";"Selected friends will get a suggestion from you to view this document entry."
+"Selected friends will get a suggestion from you to view this listing entry.";"Selected friends will get a suggestion from you to view this listing entry."
+"Selected friends will get a suggestion from you to view this.";"Selected friends will get a suggestion from you to view this."
+"Selected friends will get a suggestion from you to view this recipe entry.";"Selected friends will get a suggestion from you to view this recipe entry."
+
+
+# Miscellaneous 6: File Path: application/modules/Suggestion/views/scripts/index/view.tpl
+"profile photo";"profile photo"
+"You have a %s suggestion";"You have a %s suggestion"
+"View all %s suggestions &raquo;";"View all %s suggestions &raquo;"
+"This %s was suggested by <b> %s </b>";"This %s was suggested by <b> %s </b>"
+"Cancel this suggestion";"Cancel this suggestion"
+"Ignore";"Ignore"
+"%s or %s";"%s or %s"
+"Share %s";"Share %s"
+"You are not authorized to view this suggestion.";"You are not authorized to view this suggestion."
+"Suggestion not found.";"Suggestion not found."
+
+
+# Miscellaneous 7: File Path: application/modules/Suggestion/views/scripts/index/viewall.tpl
+"%s suggestion has been deleted.";"%s suggestion has been deleted."
+"You have %s %s suggestion.";"You have %s %s suggestion."
+"You have %s %ss suggestion.";"You have %s %ss suggestion."
+"(%s times)";"(%s times)"
+"This %s was suggested by <b> %s </b> %s";"This %s was suggested by <b> %s </b> %s"
+
+
+# Miscellaneous 8: File Path: application/modules/Suggestion/views/scripts/index/viewfriendsuggestion.tpl
+"You do not have any more friend suggestions.";"You do not have any more friend suggestions."
+"Search for People";"Search for People"
+"Search";"Search"
+
+
+# Miscellaneous 9: File Path: application/modules/Suggestion/views/scripts/main/get-content.tpl
+"You do not have any more %s suggestions";"You do not have any more %s suggestions"
+
+
+# Miscellaneous 10: File Path: application/modules/Suggestion/views/scripts/main/remove-notification.tpl
+"Suggestion has been removed successfully.";"Suggestion has been removed successfully."
+
+
+# Miscellaneous 11: File Path: application/modules/Suggestion/views/scripts/widget/get-notify.tpl
+
+"has sent you a friend suggestion:";"has sent you a friend suggestion:"
+"has sent you a group suggestion:";"has sent you a group suggestion:"
+"has sent you a event suggestion:";"has sent you a event suggestion:"
+"has sent you a events suggestion:";"has sent you a event suggestion:"
+"has sent you a classified suggestion:";"has sent you a classified suggestion:"
+"has sent you a video suggestion:";"has sent you a video suggestion:"
+"has sent you a blog suggestion:";"has sent you a blog suggestion:"
+"has sent you a siteestore suggestion:";"has sent you a product suggestion:"
+"has sent you a album suggestion:";"has sent you a album suggestion:"
+"has sent you a music suggestion:";"has sent you a music suggestion:"
+"has sent you a poll suggestion:";"has sent you a poll suggestion:"
+"has sent you a forum suggestion:";"has sent you a forum suggestion:"
+"has sent you a document suggestion:";"has sent you a document suggestion:"
+"has sent you a listing suggestion:";"has sent you a listing suggestion:"
+"has sent you a page suggestion:";"has sent you a page suggestion:"
+"has sent you a page document suggestion:";"has sent you a page document suggestion:"
+"has sent you a page poll suggestion:";"has sent you a page poll suggestion:"
+"has sent you a page video suggestion:";"has sent you a page video suggestion:"
+"has sent you a page event suggestion:";"has sent you a page event suggestion:"
+"has sent you a page review suggestion:";"has sent you a page review suggestion:"
+"has sent you a page album suggestion:";"has sent you a page album suggestion:"
+"has sent you a page note suggestion:";"has sent you a page note suggestion:"
+"has sent you a page music suggestion:";"has sent you a page music suggestion:"
+"has sent you a page offer suggestion:";"has sent you a page offer suggestion:"
+"has sent you a recipe suggestion:";"has sent you a recipe suggestion:"
+"%s has sent you a profile photo suggestion.";"%s has sent you a profile photo suggestion."
+"View Photo Suggestion";"View Photo Suggestion"
+"ignore suggestion";"ignore suggestion"
+
+
+# Miscellaneous 12: File Path: application/modules/Suggestion/views/scripts/_formButtonPriviewContent.tpl
+"Save";"Save"
+"Preview";"Preview"
+
+
+# Miscellaneous 13: File Path: application/modules/Suggestion/views/scripts/_showPopupContent.tpl
+"Search Members";"Search Members"
+"Select all";"Select all"
+"View: ";"View: "
+"All";"All"
+"Selected";"Selected"
+"No Friends were found to whom you can make this suggestion.";"No Friends were found to whom you can make this suggestion."
+"No friends were found to match your search criteria.";"No friends were found to match your search criteria."
+"&laquo; Prev";"&laquo; Prev"
+"Next &raquo;";"Next &raquo;"
+"Send Suggestions";"Send Suggestions"
+
+
+# Miscellaneous 14: File Path: application/modules/Suggestion/widgets/templateInfoPartial.tpl
+"%s mutual friend";"%s mutual friend";"%s mutual friends"
+"Follow";"Follow"
+"Confirm";"Confirm"
+"Undo";"Undo"
+"Send Message";"Send Message"
+"You haven't talked on %s lately";"You haven't talked on %s lately"
+"Suggest Friends";"Suggest Friends"
+"Help %s find more friends.";"Help %s find more friends."
+"Suggest Picture";"Suggest Picture"
+"%s needs a profile picture.";"%s needs a profile picture."
+"%s | ";"%s | "
+"%s guest";"%s guest";"%s guests"
+" led by %s";" led by %s"
+"%s led by %s";"%s led by %s"
+"%s member";"%s member";"%s members"
+" - %s vote";" - %s vote";" - %s votes"
+" - %s view";" - %s view";" - %s views"
+"By %s";"By %s"
+" %s photo ";" %s photo "
+" Posted %s";" Posted %s"
+" by %s";" by %s"
+"Posted %s";"Posted %s"
+" in %s";" in %s"
+"%s Reply";"%s Reply";"%s Replies"
+"%s View";"%s View";"%s Views"
+"Category : %s";"Category : %s"
+"Created %s by %s";"Created %s by %s"
+" %s view";" %s view";" %s views"
+" Posted %s by %s";" Posted %s by %s"
+" - %s like";" - %s like";" - %s likes"
+" of %s";" of %s"
+"By ";"By "
+"Posted by %s ";"Posted by %s "
+"Join Page Event";"Join Page Event"
+"Join Business Event";"Join Business Event"
+
+
+# Miscellaneous 15: File Path: application/modules/Suggestion/widgets/templatePartial.tpl
+"Find your Friends";"Find your Friends"
+"See All";"See All"
+"Do not show this suggestion";"Do not show this suggestion"
+
+
+
+# Miscellaneous
+
+"photo";"photo";"photos"
+"View Album";"View Album"
+"Posted ";"Posted "
+" by ";" by "
+"at";"at"
+"guests led by";"guests led by"
+"Join Event";"Join Event"
+"View Classified";"View Classified"
+"Join Group";"Join Group"
+"Created";"Created"
+"Listen to Music";"Listen to Music"
+"views";"views"
+"view";"view"
+"View Video";"View Video"
+"Vote on Poll";"Vote on Poll"
+"Category";"Category"
+"Replie";"Replie"
+"Replies";"Replies"
+"View Forum Topic";"View Forum Topic"
+"My Connections";"My Connections"
+"Find Friends";"Find Friends"
+"has suggested to you a";"has suggested to you a"
+"Share Event";"Share Event"
+"view all event suggestions";"view all event suggestions"
+"You have";"You have"
+"Share Group";"Share Group"
+"View this Album";"View this Album"
+"View Blog";"View Blog"
+"Listen to this Music";"Listen to this Music"
+"View this Video";"View this Video"
+"Vote on this Poll";"Vote on this Poll"
+"View this Forum";"View this Forum"
+"Choose New Photo";"Choose New Photo"
+"Choose File";"Choose File"
+"Next";"Next"
+"Previous";"Previous"
+"Select friends of yours who might be interested in joining";"Select friends of yours who might be interested in joining"
+"Selected friends will get a suggestion from you to join this event.";"Selected friends will get a suggestion from you to join this event."
+"Selected friends will get a suggestion from you to join this blog.";"Selected friends will get a suggestion from you to join this blog."
+"You can use any of the tools on this page to find and connect with more friends.";"You can use any of the tools on this page to find and connect with more friends."
+
+
+
+# Miscellaneous - Inviter Functionality of Suggestion Plugin.
+
+"Invite Your Friends";"Invite Your Friends"
+"Upload Contact File";"Upload Contact File"
+"Find People You Email";"Find People You Email"
+"Search your Webmail account.";"Search your Webmail account."
+"Click on one of the above services to search your email account.";"Click on one of the above services to search your email account."
+"My Community will not store your account information.";"My Community will not store your account information."
+"more";"more"
+"ignore request";"ignore request"
+"You do not have any suggestions currently.";"You do not have any suggestions currently."
+"Many email services, email applications, address book management applications allow contacts to be imported to a file. We support .CSV and .TXT types of contact files";"Many email services, email applications, address book management applications allow contacts to be imported to a file. We support .CSV and .TXT types of contact files"
+"For Other";"For Other"
+
+"9. Click ""OK"" then click ""Close""";"9. Click ""OK"" then click ""Close"""
+"8. Click ""Finish""";"8. Click ""Finish"""
+"7. Make sure all address book fields you want included are checked";"7. Make sure all address book fields you want included are checked"
+"4. Make sure CSV (Comma Separated Values) is highlighted, then click ""Export""";"4. Make sure CSV (Comma Separated Values) is highlighted, then click ""Export"""
+"3. Click ""Export"" in the toolbar";"3. Click ""Export"" in the toolbar"
+"2. Select: Tools | Windows Contacts... from the menu in Windows Mail";"2. Select: Tools | Windows Contacts... from the menu in Windows Mail"
+"1. Open Windows Mail";"1. Open Windows Mail"
+"To export a CSV file from Windows Mail:";"To export a CSV file from Windows Mail:"
+"For Windows Mail:";"For Windows Mail:"
+"Windows Mail";"Windows Mail"
+"8. In the second dialog box: ""Specify Export Fields"" that opens, leave all of the checkboxes checked, and click ""OK"".";"8. In the second dialog box: ""Specify Export Fields"" that opens, leave all of the checkboxes checked, and click ""OK""."
+"7. Be sure to select the ""All"" radio button from the two ""Range:"" radio buttons";"7. Be sure to select the ""All"" radio button from the two ""Range:"" radio buttons"
+"6. Select ""Comma Separated"" in the ""Export Type"" pulldown menu";"6. Select ""Comma Separated"" in the ""Export Type"" pulldown menu"
+"5. Enter a name for the file you are creating in the ""File name:"" field";"5. Enter a name for the file you are creating in the ""File name:"" field"
+"4. In the dialog box that opens, do the following:";"4. In the dialog box that opens, do the following:"
+"3. Go to the File menu, select ""Export""";"3. Go to the File menu, select ""Export"""
+"2. Click on the ""Addresses"" icon on the lefthand side of the screen to display your contact list";"2. Click on the ""Addresses"" icon on the lefthand side of the screen to display your contact list"
+"1. Open Palm Desktop";"1. Open Palm Desktop"
+"To export a CSV file from Palm Desktop:";"To export a CSV file from Palm Desktop:"
+"For Palm Desktop:";"For Palm Desktop:"
+"Palm Desktop";"Palm Desktop"
+"3. Save your exported address book in CSV format.";"3. Save your exported address book in CSV format."
+"2. Choose to export your Address Book in CSV format.";"2. Choose to export your Address Book in CSV format."
+"1. Download the free Mac Address Book exporter from";"1. Download the free Mac Address Book exporter from"
+"To export a CSV file from Mac OS X Address Book:";"To export a CSV file from Mac OS X Address Book:"
+"For Mac OS X Address Book:";"For Mac OS X Address Book:"
+"Mac OS X Address Book";"Mac OS X Address Book"
+"6. Click ""OK"" and then click ""Close""";"6. Click ""OK"" and then click ""Close"""
+"5. Select the check boxes for the fields that you want to export (be sure to select the email address field), and then click ""Finish"".";"5. Select the check boxes for the fields that you want to export (be sure to select the email address field), and then click ""Finish""."
+"3. In the ""Address Book Export Tool"" dialog that opens, select ""Text File (Comma Separated Values)"" and click ""Export""";"3. In the ""Address Book Export Tool"" dialog that opens, select ""Text File (Comma Separated Values)"" and click ""Export"""
+"2. Go to the File menu, select ""Export"", and then select ""Other Address Book...""";"2. Go to the File menu, select ""Export"", and then select ""Other Address Book..."""
+"1. Open Windows Address Book";"1. Open Windows Address Book"
+"To export a CSV file from Windows Address Book:";"To export a CSV file from Windows Address Book:"
+"For Windows Address Book";"For Windows Address Book"
+"Windows Address Book";"Windows Address Book"
+"4. Select where you want to save the exported CSV file, choose a name for your file (example : mycontacts.csv).";"4. Select where you want to save the exported CSV file, choose a name for your file (example : mycontacts.csv)."
+"3. Select ""Microsoft Outlook (.CSV file)"" under the ""Export to"" dropdown list and click ""Export""";"3. Select ""Microsoft Outlook (.CSV file)"" under the ""Export to"" dropdown list and click ""Export"""
+"2. Visit the";"2. Visit the"
+" page";" page"
+" business";" business"
+"Address Book Export";"Address Book Export"
+"1. Sign into your LinkedIn account";"1. Sign into your LinkedIn account"
+"To export a CSV file from LinkedIn:";"To export a CSV file from LinkedIn:"
+"For LinkedIn";"For LinkedIn"
+" LinkedIn ";" LinkedIn "
+"4. Select where you want to save the exported file, choose ""Comma Separated (*.CSV)"" under the ""Save as type"" dropdown list, choose a name for your file (example : mycontacts.csv) and click ""Save"".";"4. Select where you want to save the exported file, choose ""Comma Separated (*.CSV)"" under the ""Save as type"" dropdown list, choose a name for your file (example : mycontacts.csv) and click ""Save""."
+"3. In the ""Address Book"" window that opens, select ""Export..."" from the Tools menu";"3. In the ""Address Book"" window that opens, select ""Export..."" from the Tools menu"
+"2. Go to Tools menu and select ""Address Book""";"2. Go to Tools menu and select ""Address Book"""
+"1. Open Mozilla Thunderbird";"1. Open Mozilla Thunderbird"
+"To export a CSV file from Mozilla Thunderbird:";"To export a CSV file from Mozilla Thunderbird:"
+"For Mozilla Thunderbird";"For Mozilla Thunderbird"
+"Mozilla Thunderbird";"Mozilla Thunderbird"
+"3. Select ""Text File (Comma Separated Values)"", and then click ""Export""";"3. Select ""Text File (Comma Separated Values)"", and then click ""Export"""
+"2. Go to File menu and select ""Export"", and then click ""Address Book""";"2. Go to File menu and select ""Export"", and then click ""Address Book"""
+"1. Open Outlook Express";"1. Open Outlook Express"
+"To export a CSV file from Microsoft Outlook Express:";"To export a CSV file from Microsoft Outlook Express:"
+"For Microsoft Outlook Express";"For Microsoft Outlook Express"
+"Microsoft Outlook Express";"Microsoft Outlook Express"
+"6. Ensure that the checkbox next to ""Export.."" is checked and click ""Finish"".";"6. Ensure that the checkbox next to ""Export.."" is checked and click ""Finish""."
+"1. Open Outlook";"1. Open Outlook"
+"To export a CSV file from Microsoft Outlook:";"To export a CSV file from Microsoft Outlook:"
+"For Microsoft Outlook:";"For Microsoft Outlook:"
+"Microsoft Outlook";"Microsoft Outlook"
+
+"How to create a contact file";"How to create a contact file"
+"Supported Services";"Supported Services"
+"Contact file :";"Contact file :"
+"Search your contacts in your contact file.";"Search your contacts in your contact file."
+
+"will not store your account information.";"will not store your account information."
+
+
+"Your friends on Facebook are the same friends, acquaintances and family members that you communicate with in the real world. You can use any of the tools on this page to find and connect with more friends.";"Your friends on Facebook are the same friends, acquaintances and family members that you communicate with in the real world. You can use any of the tools on this page to find and connect with more friends."
+
+"Contact Importer Settings";"Contact Importer Settings"
+"Yahoo Contact Importer Settings";"Yahoo Contact Importer Settings"
+"Getting Yahoo API Key :-";"Getting Yahoo API Key :-"
+"1) Go here to register your application:";"1) Go here to register your application:"
+"About creating your application :-";"About creating your application :-"
+"a) Write your application name. You can make this the same as your site name.";"a) Write your application name. You can make this the same as your site name."
+"b) In the 'Kind of Application' field, choose : 'Web-based'.";"b) In the 'Kind of Application' field, choose : 'Web-based'."
+"c) Write a short description about your application/website.";"c) Write a short description about your application/website."
+"d) In the 'Application URL' field, write the URL of your site (example : http://www.mysite.com).";"d) In the 'Application URL' field, write the URL of your site (example : http://www.mysite.com)."
+"Security & Privacy :-";"Security & Privacy :-"
+"a) In the 'Application Domain' field, write your sites domain (example : http://www.mysite.com).";"a) In the 'Application Domain' field, write your site's domain (example : http://www.mysite.com)."
+"b) Choose the 'Access Scopes' field to : 'This app requires access to private user data.'. Selecting this option will give you a list of Yahoo services. Among them, choose 'Yahoo! Contacts' in 'Read' mode.";"b) Choose the 'Access Scopes' field to : 'This app requires access to private user data.'. Selecting this option will give you a list of Yahoo services. Among them, choose 'Yahoo! Contacts' in 'Read' mode."
+"c) Check on the 'Terms of Use' checkbox.";"c) Check on the 'Terms of Use' checkbox."
+"d) Now click on the 'Get API Key' button. After clicking on this button you will be redirected to a page where it would ask you to verify your domain. So, verify your domain.";"d) Now click on the 'Get API Key' button. After clicking on this button you will be redirected to a page where it would ask you to verify your domain. So, verify your domain."
+"e) After verifying your domain successfully, you will be redirected to a success page where you will get your 'API Key' and 'Shared Secret Key'. Copy them and paste these values in your site's Yahoo contact importer settings fields.";"e) After verifying your domain successfully, you will be redirected to a success page where you will get your 'API Key' and 'Shared Secret Key'. Copy them and paste these values in your site's Yahoo contact importer settings fields."
+"Windows Live Contact Importer Settings";"Windows Live Contact Importer Settings"
+"To see intructions and register your application, go here :";"To see intructions and register your application, go here :"
+"Getting your Windows Live Application ID :-";"Getting your Windows Live Application ID :-"
+"Note: Specify the Return URL as the URL of your website (example : http://www.mysite.com).";"Note: Specify the Return URL as the URL of your website (example : http://www.mysite.com)."
+
+"Your contacts could not be retrieved right now. Please try after some time.";"Your contacts could not be retrieved right now. Please try after some time."
+"Incorrect Username or Password";"Incorrect Username or Password"
+"can't open fil";"can't open fil"
+
+" Aol contacts that you can add as your friends on ";" Aol contacts that you can add as your friends on "
+"Select the contacts to add as friends from the list below.";"Select the contacts to add as friends from the list below."
+"Add as Friends";"Add as Friends"
+" Aol contacts that are not members of ";" Aol contacts that are not members of "
+"Select the contacts to invite from the list below.";"Select the contacts to invite from the list below."
+"All your imported contacts are already members of ";"All your imported contacts are already members of "
+"contacts that you can add as your friends on ";"contacts that you can add as your friends on "
+" contacts that are not members of ";" contacts that are not members of "
+" Gmail contacts that you can add as your friends on ";" Gmail contacts that you can add as your friends on "
+" Gmail contacts that are not members of ";" Gmail contacts that are not members of "
+" Window Live contacts that you can add as your friends on ";" Window Live contacts that you can add as your friends on "
+" Window Live contacts that are not members of ";" Window Live contacts that are not members of "
+"Invite to Join";"Invite to Join"
+"Skip";"Skip"
+
+" Yahoo contacts that you can add as your friends on ";" Yahoo contacts that you can add as your friends on "
+" Yahoo contacts that are not members of ";" Yahoo contacts that are not members of "
+
+" Microsoft Outlook ";" Microsoft Outlook "
+" Microsoft Outlook Express ";" Microsoft Outlook Express "
+" Mozilla Thunderbird ";" Mozilla Thunderbird "
+" Windows Address Book ";" Windows Address Book "
+" Mac OS X Address Book ";" Mac OS X Address Book "
+" Palm Desktop ";" Palm Desktop "
+" Windows Mail ";" Windows Mail "
+" Other ";" Other "
+
+"Invalid file format.";"Invalid file format."
+"Your invitation(s) were sent successfully. If the persons you invited decide to join, they will automatically receive a friend request from you.";"Your invitation(s) were sent successfully. If the persons you invited decide to join, they will automatically receive a friend request from you."
+"Your friend request(s) have been successfully sent!";"Your friend request(s) have been successfully sent!"
+"File failed to upload. Check your server settings (such as php.ini max_upload_filesize).";"File failed to upload. Check your server settings (such as php.ini max_upload_filesize)."
+"File type or extension forbidden.";"File type or extension forbidden."
+"Please select at-least one entry above to send suggestion to.";"Please select at-least one entry above to send suggestion to."
+
+"API Key";"API Key"
+"Shared Secret";"Shared Secret"
+"Appid";"Appid"
+"Secret";"Secret"
+"Security &amp; Privacy:-";"Security &amp; Privacy:-"
+"Please make sure that you have entered the right Yahoo AppId and Shared Secret key.";"Please make sure that you have entered the right Yahoo AppId and Shared Secret key."
+"Please make sure that you have entered the policy url for Window Live settings.";"Please make sure that you have entered the policy url for Window Live settings."
+"Please enter your site privacy policy url. It is an optional field. If you will not enter the privacy policy url then defalut privacy policy url of your site will be taken.";"Please enter your site privacy policy url. It is an optional field. If you will not enter the privacy policy url then defalut privacy policy url of your site will be taken."
+"All your friend are also friends with ";"All your friend are also friends with "
+"Here, you can select the suggestions that you want to be shown amongst mixed suggestions(shown in the Recommendations widget and on the explore suggestion page), and also configure the number of entries. [Note : Please enable the Mixed Suggestions widget from the Layout Editor for this.]";"Here, you can select the suggestions that you want to be shown amongst mixed suggestions(shown in the Recommendations widget and on the explore suggestion page), and also configure the number of entries. [Note : Please enable the Mixed Suggestions widget from the Layout Editor for this.]"
+"Recommendations Widget";"Recommendations Widget"
+"How many suggestions do you want to display in the Recommendations widget ?";"How many suggestions do you want to display in the Recommendations widget ?"
+"Use your webmail contacts";"Use your webmail contacts"
+"Contact file must be of .csv or .txt format";"Contact file must be of .csv or .txt format"
+"Importing Contacts";"Importing Contacts"
+"Sending Request";"Sending Request"
+"Uploading file";"Uploading file"
+"Note: ";"Note: "
+"If you get this error : 'Call to undefined function mhash()', then you would need to get the PHP Mhash package installed on your server. Please ask your server administrator to install this. After installing mhash, it should be listed here. %s .This should resolve the issue.";"If you get this error : 'Call to undefined function mhash()', then you would need to get the PHP Mhash package installed on your server. Please ask your server administrator to install this. After installing mhash, it should be listed here. %s .This should resolve the issue."
+
+
+"or Add Email Addresses Manually";"or Add Email Addresses Manually"
+"Please try again.";"Please try again."
+"You have %s Yahoo contacts that you can add as your friends on";"You have %s Yahoo contacts that you can add as your friends on"
+"You have %s Window Live contacts that you can add as your friends on";"You have %s Window Live contacts that you can add as your friends on"
+"You have %s Gmail contacts that you can add as your friends on";"You have %s Gmail contacts that you can add as your friends on"
+"You have %s Aol contacts that you can add as your friends on";"You have %s Aol contacts that you can add as your friends on"
+"You have %s contacts that you can add as your friends on";"You have %s contacts that you can add as your friends on"
+"No more suggestions are available.";"No more suggestions are available."
+"Add Your Contacts as Friends Here";"Add Your Contacts as Friends Here"
+"Choose from your Web Accounts.";"Choose from your Web Accounts."
+"Use your web accounts";"Use your web accounts"
+"Click on one of the above services to choose from your Web Account.";"Click on one of the above services to choose from your Web Account."
+"Your file has been uploaded successfully. Please click on the button below to invite contacts from it.";"Your file has been uploaded successfully. Please click on the button below to invite contacts from it."
+
+
+
+# Guidelines section at admin panel global settings
+"Please click ";"Please click "
+"here";"here"
+" to get some easy going steps for how to configure the applications for Contact Importer Settings.";" to get some easy going steps for how to configure the applications for Contact Importer Settings."
+
+"Back to Global Settings";"Back to Global Settings"
+"Please click on the application names given below and follow the corresponding steps.";"Please click on the application names given below and follow the corresponding steps."
+
+"Yahoo Application";"Yahoo Application"
+"Go here to register your application:";"Go here to register your application:"
+"a) Verify your domain.";"a) Verify your domain."
+"b) After verifying your domain successfully, you will be redirected to a success page where you will get your 'API Key' and 'Shared Secret Key'. Copy them and paste these values in your site's Yahoo contact importer settings fields.";"b) After verifying your domain successfully, you will be redirected to a success page where you will get your 'API Key' and 'Shared Secret Key'. Copy them and paste these values in your site's Yahoo contact importer settings fields."
+"Copy below 'Consumer Key (API Key)' and 'Consumer Secret (Shared Secret Key)' and paste these values in your site's Yahoo contact importer settings fields.";"Copy below 'Consumer Key (API Key)' and 'Consumer Secret (Shared Secret Key)' and paste these values in your site's Yahoo contact importer settings fields."
+
+"Google Application";"Google Application"
+"Getting Google to work :-";"Getting Google to work :-"
+"Go here to register your domain:";"Go here to register your domain:"
+"About registering your domain :-";"About registering your domain :-"
+"In the 'Add a New Domain' section, write your site's domain (example : www.example.com) and then click on 'Add domain' button.";"In the 'Add a New Domain' section, write your site's domain (example : www.example.com) and then click on 'Add domain' button."
+"Click on the domain link being shown in the 'Manage registration' section.";"Click on the domain link being shown in the 'Manage registration' section."
+"Verify your domain.";"Verify your domain."
+"Select the first option 'Upload an HTML file to your server' and follow the instructions given below the options to verify your domain.";"Select the first option 'Upload an HTML file to your server' and follow the instructions given below the options to verify your domain."
+"Click on the 'I agree to the Terms and Service' button.";"Click on the 'I agree to the Terms and Service' button."
+"Fill the 'Target URL path prefix' and 'Domain description' fields and then click on the 'Save' button.";"Fill the 'Target URL path prefix' and 'Domain description' fields and then click on the 'Save' button."
+
+"Windows Live Application";"Windows Live Application"
+"Getting your Windows Live Application ID :-";"Getting your Windows Live Application ID :-"
+"To register your application, go here :";""To register your application, go here :"
+"Click on the 'Windows Live application management site' in the 'Registering Your Application' section.";"Click on the 'Windows Live application management site' in the 'Registering Your Application' section."
+"Click on the 'Add an application' link.";"Click on the 'Add an application' link."
+"b) In the 'Application type' field, choose : 'Web application'.";"b) In the 'Application type' field, choose : 'Web application'."
+"c) In the 'Domain' field, write your site's domain (example : www.mysite.com).";"c) In the 'Domain' field, write your site's domain (example : www.mysite.com)."
+"Click on the 'Essentials' link.";"Click on the 'Essentials' link."
+"For verifying your domain, click on the 'Verify now' link.";"For verifying your domain, click on the 'Verify now' link."
+"Verify your domain. Follow the instructions given on this page for verifying your domain.";"Verify your domain. Follow the instructions given on this page for verifying your domain."
+"After verifying your domain successfully, you will be redirected to the below success page where you will get your 'Client ID' and 'Secret Key'. Copy them and paste these values in your site's Windows Live contact importer settings fields.";"After verifying your domain successfully, you will be redirected to the below success page where you will get your 'Client ID' and 'Secret Key'. Copy them and paste these values in your site's Windows Live contact importer settings fields."
+"Step 1";"Step 1"
+"Step 2";"Step 2"
+"Step 3";"Step 3"
+"Step 4";"Step 4"
+"Step 5";"Step 5"
+"Step 6";"Step 6"
+"Step 7";"Step 7"
+
+"Main User Navigation Invite Link";"Main User Navigation Invite Link"
+"Do you want the 'Invite' link at the main user navigation bar to point to the Invite Friends page of this plugin. (If set to no, the 'Invite' link will take the users to the Invite Friends page of core 'Invite' plugin.)";"Do you want the 'Invite' link at the main user navigation bar to point to the Invite Friends page of this plugin. (If set to no, the 'Invite' link will take the users to the Invite Friends page of core 'Invite' plugin.)"
+
+"Select friends of yours who might be interested in <u> %s </u>";"Select friends of yours who might be interested in <u> %s </u>"
+"Step %d: Import & Invite Friends (Suggestions Plugin)";"Step %d: Import & Invite Friends (Suggestions Plugin)"
+"Import Contacts & Invite Friends";"Import Contacts & Invite Friends"
+"Do you want members to invite their friends during the signup process? (They will be able to import contacts from multiple services and also add email addresses manually.)";"Do you want members to invite their friends during the signup process? (They will be able to import contacts from multiple services and also add email addresses manually.)"
+"Use the tools here to invite your friends to join! If your friends decide to sign up, a friend request from you will be waiting for them when they first sign in.";"Use the tools here to invite your friends to join! If your friends decide to sign up, a friend request from you will be waiting for them when they first sign in."
+"Your invitation(s) will be sent on completion of your signup. If the persons you invited decide to join, they will automatically receive a friend request from you.";"Your invitation(s) will be sent on completion of your signup. If the persons you invited decide to join, they will automatically receive a friend request from you."
+"Skip This Step";"Skip This Step"
+
+
+
+
+
+# Miscellaneous
+
+"Select friends of yours who might be interested in attending ";"Select friends of yours who might be interested in attending "
+"You have a group suggestion";"You have a group suggestion"
+"You have a blog suggestion";"You have a blog suggestion"
+"You have an event suggestion";"You have an event suggestion"
+"You have an album suggestion";"You have an album suggestion"
+"You have a classified suggestion";"You have a classified suggestion"
+"You have a video suggest ion";"You have a video suggestion"
+"You have a music suggestion";"You have a music suggestion"
+"You have a profile photo suggestion";"You have a profile photo suggestion"
+"You have a friend suggestion";"You have a friend suggestion"
+"You have a poll suggestion";"You have a poll suggestion"
+"You have a forum suggestion";"You have a forum suggestion"
+"This profile photo was suggested by";"This profile photo was suggested by"
+" times";" times"
+" suggestion.";" suggestion."
+"This friend was suggested by";"This friend was suggested by"
+"This group was suggested by";"This group was suggested by"
+"This event was suggested by";"This event was suggested by"
+"This blog was suggested by";"This blog was suggested by"
+"This classified was suggested by";"This classified was suggested by"
+"This video was suggested by";"This video was suggested by"
+"This music was suggested by";"This music was suggested by"
+"This album was suggested by";"This album was suggested by"
+"This poll was suggested by";"This poll was suggested by"
+"This document was suggested by";"This document was suggested by"
+"This forum topic was suggested by";"This forum topic was suggested by"
+"You have ";"You have "
+" Next, ";" Next, "
+"view ";"view "
+"'s profile.";"'s profile."
+"'s friends:";"'s friends:"
+"LinkedIn";"LinkedIn"
+"Suggest to Friends";"Suggest to Friends"
+"Do you want to show the 'Suggest to Friends' link to users on their friends' profiles ?";"Do you want to show the 'Suggest to Friends' link to users on their friends' profiles ?"
+"Do you want to show the 'Suggest to Friends' link to users on their Group Profiles ?";"Do you want to show the 'Suggest to Friends' link to users on their Group Profiles ?"
+"Do you want to show the 'Suggest to Friends' link to users on their Event Profiles ?";"Do you want to show the 'Suggest to Friends' link to users on their Event Profiles ?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Classified ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Classified ?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Video ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Video ?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Blog ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Blog ?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Album ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Album ?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Music ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Music ?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Poll ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Poll ?"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Forum Topics ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Forum Topics ?"
+" %s photo";" %s photo";" %s photos"
+"Created %s by ";"Created %s by "
+"FAQ";"FAQ"
+"View this Blog";"View this Blog"
+"View Document";"View Document"
+" Created ";" Created "
+"View Listing";"View Listing"
+"View this Listing";"View this Listing"
+"listing";"listing";"listings"
+"You have a listing suggestion";"You have a listing suggestion"
+"This listing was suggested by";"This listing was suggested by"
+"View all listing suggestions &raquo;";"View all listing suggestions &raquo;"
+"View this Page";"View this Page"
+"View this Page Document";"View this Page Document"
+"Vote on this Page Poll";"Vote on this Page Poll"
+"View this Page Video";"View this Page Video"
+"View this Page Album";"View this Page Album"
+"View this Page Note";"View this Page Note"
+"View this Page Revierw";"View this Page Revierw"
+"View this Business";"View this Business"
+"View this Business Document";"View this Business Document"
+"Vote on this Business Poll";"Vote on this Business Poll"
+"View this Business Video";"View this Business Video"
+"View this Business Album";"View this Business Album"
+"View this Business Note";"View this Business Note"
+"View this Business Revierw";"View this Business Revierw"
+
+# view pages
+"You have a Page suggestion";"You have a Page suggestion"
+"View all Page suggestions &raquo;";"View all Page suggestions &raquo;"
+"This page was suggested by";"This page was suggested by"
+
+"You have a page album suggestion";"You have a page album suggestion"
+"View all page album suggestions &raquo;";"View all page album suggestions &raquo;"
+"This page album was suggested by";"This page album was suggested by"
+
+"You have a Page document suggestion";"You have a Page document suggestion"
+"View all Page document suggestions &raquo;";"View all Page document suggestions &raquo;"
+"This page document was suggested by";"This page document was suggested by"
+
+"You have a Page poll suggestion";"You have a Page poll suggestion"
+"View all Page poll suggestions &raquo;";"View all Page poll suggestions &raquo;"
+"This page poll was suggested by";"This page poll was suggested by"
+
+"You have a Page video suggestion";"You have a Page video suggestion"
+"View all Page video suggestions &raquo;";"View all Page video suggestions &raquo;"
+"This page video was suggested by";"This page video was suggested by"
+
+"You have a Page event suggestion";"You have a Page event suggestion"
+"View all Page event suggestions &raquo;";"View all Page event suggestions &raquo;"
+"This page event was suggested by";"This page event was suggested by"
+
+
+"You have a Page note suggestion";"You have a Page note suggestion"
+"View all Page note suggestions &raquo;";"View all Page note suggestions &raquo;"
+"This page note was suggested by";"This page note was suggested by"
+
+"You have a Page review suggestion";"You have a Page review suggestion"
+"View all Page review suggestions &raquo;";"View all Page review suggestions &raquo;"
+"This page review was suggested by";"This page review was suggested by"
+"View this Page Review";"View this Page Review"
+
+"You have a Business suggestion";"You have a Business suggestion"
+"View all Business suggestions &raquo;";"View all Business suggestions &raquo;"
+"This business was suggested by";"This business was suggested by"
+
+"You have a Business album suggestion";"You have a Business album suggestion"
+"View all Business album suggestions &raquo;";"View all Business album suggestions &raquo;"
+"This business album was suggested by";"This business album was suggested by"
+
+"You have a Business document suggestion";"You have a Business document suggestion"
+"View all Business document suggestions &raquo;";"View all Business document suggestions &raquo;"
+"This business document was suggested by";"This business document was suggested by"
+
+"You have a Business poll suggestion";"You have a Business poll suggestion"
+"View all Business poll suggestions &raquo;";"View all Business poll suggestions &raquo;"
+"This business poll was suggested by";"This business poll was suggested by"
+
+"You have a Business video suggestion";"You have a Business video suggestion"
+"View all Business video suggestions &raquo;";"View all Business video suggestions &raquo;"
+"This business video was suggested by";"This business video was suggested by"
+
+"You have a Business event suggestion";"You have a Business event suggestion"
+"View all Business event suggestions &raquo;";"View all Business event suggestions &raquo;"
+"This business event was suggested by";"This business event was suggested by"
+
+
+"You have a Business note suggestion";"You have a Business note suggestion"
+"View all Business note suggestions &raquo;";"View all Business note suggestions &raquo;"
+"This business note was suggested by";"This business note was suggested by"
+
+"You have a Business review suggestion";"You have a Business review suggestion"
+"View all Business review suggestions &raquo;";"View all Business review suggestions &raquo;"
+"This business review was suggested by";"This business review was suggested by"
+"View this Business Review";"View this Business Review"
+
+# viewall pages
+"%s page";"%s page";"%s pages"
+"%s Page poll";"%s Page poll";"%s Page polls"
+"%s Page document";"%s Page document";"%s Page documents"
+"%s Page video";"%s Page video";"%s Page videos"
+"%s Page event";"%s Page event";"%s Page events"
+"%s Page album";"%s Page album";"%s Page albums"
+"%s Page note";"%s Page note";"%s Page notes"
+"%s Page review";"%s Page review";"%s Page reviews"
+"View Page";"View Page"
+
+"%s business";"%s business";"%s businesses"
+"%s Business poll";"%s Business poll";"%s Business polls"
+"%s Business document";"%s Business document";"%s Business documents"
+"%s Business video";"%s Business video";"%s Business videos"
+"%s Business event";"%s Business event";"%s Business events"
+"%s Business album";"%s Business album";"%s Business albums"
+"%s Business note";"%s Business note";"%s Business notes"
+"%s Business review";"%s Business review";"%s Business reviews"
+"View Business";"View Business"
+
+# Work for setting/notification tab.
+"ADMIN_SIGNUP_STEP_SUGGESTION_PLUGIN_SIGNUP_INVITE";"Import & Invite Friends (Suggestions Plugin)"
+
+"View this Recipe";"View this Recipe"
+
+"Widget Content Loading";"Widget Content Loading"
+"Do you want the content of this widget to be loaded via AJAX, after the loading of main webpage content? (Enabling this can improve webpage loading speed. Disabling this would load content of this widget along with the page content.)";"Do you want the content of this widget to be loaded via AJAX, after the loading of main webpage content? (Enabling this can improve webpage loading speed. Disabling this would load content of this widget along with the page content.)"
+"Max Connection Level for Friend Suggestions";"Max Connection Level for Friend Suggestions"
+"Select the maximum connection level till which friend suggestions should be shown to users. (Note: Increasing the connection level also increases resource utilization for computing friend suggestions.)";"Select the maximum connection level till which friend suggestions should be shown to users. (Note: Increasing the connection level also increases resource utilization for computing friend suggestions.)"
+"Quality of Suggestions";"Quality of Suggestions"
+"Select the quality of suggestions of this suggestion type that should be shown to users. (Note: A higher quality of suggestion uses a better algorithm for computing suggestions and therefore accordingly, also uses more computation resources.)";"Select the quality of suggestions of this suggestion type that should be shown to users. (Note: A higher quality of suggestion uses a better algorithm for computing suggestions and therefore accordingly, also uses more computation resources.)"
+"High";"High"
+"Good";"Good"
+"Average";"Average"
+
+
+
+
+
+# File Path: Suggestion/Form/Admin/Module.php
+# Browser Path: Admin => Plugins => Suggestion => Manage Modules
+
+"-- Select --";"-- Select --"
+"Content Module";"Content Module"
+"There are currently no new modules to be added to ‘Manage Module’ section.";"There are currently no new modules to be added to ‘Manage Module’ section."
+"For this module, there is  no item defined in the manifest file.";"For this module, there is  no item defined in the manifest file."
+"Content Module";"Content Module"
+"Database Table Item";"Database Table Item"
+"This is the value of 'items' key in the manifest file of this plugin. To view this value for a desired module, go to the directory of this module, and open the file 'settings/manifest.php'. In this file, search for 'items', and view its value. [Ex in case of blog module: Open file 'application/modules/Blog/settings/manifest.php', and go to around line 62. You will see the 'items' key array with value 'blog'. Thus, the Database Table Item for blog module is: 'blog']";"This is the value of 'items' key in the manifest file of this plugin. To view this value for a desired module, go to the directory of this module, and open the file 'settings/manifest.php'. In this file, search for 'items', and view its value. [Ex in case of blog module: Open file 'application/modules/Blog/settings/manifest.php', and go to around line 62. You will see the 'items' key array with value 'blog'. Thus, the Database Table Item for blog module is: 'blog']"
+"Database Table Item";"Database Table Item"
+"Content Owner Field in Table";"Content Owner Field in Table"
+"Ex: owner_id or user_id";"Ex: owner_id or user_id"
+"Item Title";"Item Title"
+"Please enter the Title for content from this module (Ex: Albums, Blogs etc.). This text will come in places where content from this module is displayed at your site.";"Please enter the Title for content from this module (Ex: Albums, Blogs etc.). This text will come in places where content from this module is displayed at your site."
+"Button Title";"Button Title"
+"Please enter the Title which you want to be displayed on the link for the content from this module in the widgets (Ex: View this Album, View this Blog etc.).";"Please enter the Title which you want to be displayed on the link for the content from this module in the widgets (Ex: View this Album, View this Blog etc.)."
+"Quality of Suggestions";"Quality of Suggestions"
+"Select the quality of suggestions of this suggestion type that should be shown to users. (Note: A higher quality of suggestion uses a better algorithm for computing suggestions and therefore accordingly, also uses more computation resources.)";"Select the quality of suggestions of this suggestion type that should be shown to users. (Note: A higher quality of suggestion uses a better algorithm for computing suggestions and therefore accordingly, also uses more computation resources.)"
+"Suggest to Friends link";"Suggest to Friends link"
+"Do you want to show the 'Suggest to Friends' link to users ?";"Do you want to show the 'Suggest to Friends' link to users ?"
+"Suggestions popup after Creating a Selected Module";"Suggestions popup after Creating a Selected Module"
+"Do you want the suggestions popup to be shown to a user after Creating a Video ? [This popup enables the user to suggest the newly created video to his/her friends, so that they may view it.]";"Do you want the suggestions popup to be shown to a user after Creating a Video ? [This popup enables the user to suggest the newly created video to his/her friends, so that they may view it.]"
+"Make content from this module available in the various widgets and pages of this plugin (like on Explore Suggestions Page,  Recommendations (selected content), Explore Suggestions widget, Invite Friends widget, People You May Know widget, Recommendations widget, Suggest to Friend widget, etc.).";"Make content from this module available in the various widgets and pages of this plugin (like on Explore Suggestions Page,  Recommendations (selected content), Explore Suggestions widget, Invite Friends widget, People You May Know widget, Recommendations widget, Suggest to Friend widget, etc.)."
+
+
+
+
+
+# File Path: Suggestion/controllers/AdminSettingsController.php
+
+"Please check the Content Owner Field. A field matching the one specified by you could not be found in the database table.";"Please check the Content Owner Field. A field matching the one specified by you could not be found in the database table."
+
+
+
+
+# File Path: Suggestion/views/scripts/admin-settings/delete-module.tpl
+
+"Delete Content Module ?";"Delete Content Module ?"
+"Are you sure that you want to delete the Content Module, '%s'? It will not be recoverable after being deleted.";"Are you sure that you want to delete the Content Module, '%s'? It will not be recoverable after being deleted."
+
+
+
+
+# File Path: Suggestion/views/scripts/admin-settings/guidelines.tpl
+
+"Back to Manage Module Settings";"Back to Manage Module Settings"
+"Guidelines to display 'Suggest to Friend' link on view page of the integrated plugin.";"Guidelines to display 'Suggest to Friend' link on view page of the integrated plugin."
+"Please follow the steps mentioned below to place “Suggest to Friend�? link on the view page of the  integrated module. You will have to follow below mentioned guidelines according to the type of view page of integrated module:";"Please follow the steps mentioned below to place “Suggest to Friend�? link on the view page of the  integrated module. You will have to follow below mentioned guidelines according to the type of view page of integrated module:"
+"1) If view page of the integrated module is widgetized:";"1) If view page of the integrated module is widgetized:"
+"a) Place the widget “Suggest to Friend Link�? from ‘Layout Editor’ by selecting integrated module’s view page from ‘Editing’ drop-down.";"a) Place the widget “Suggest to Friend Link�? from ‘Layout Editor’ by selecting integrated module’s view page from ‘Editing’ drop-down."
+"2) If view page of the integrated module is Static / Non-widgetized:";"2) If view page of the integrated module is Static / Non-widgetized:"
+"a) Open .tpl file ( Respective Template File ) for the view page of the integrated module.";"a) Open .tpl file ( Respective Template File ) for the view page of the integrated module."
+"b) Place below mentioned code in the file at the desired position to display ‘Suggest to Friend’ link:";"b) Place below mentioned code in the file at the desired position to display ‘Suggest to Friend’ link:"
+"3) If view page of the module has gutter navigation menu (for example in ‘Menu Editor’ for ‘Blog’ we have ‘Blog Gutter Navigation Menu’ which displays quick links on the view page) then follow the steps mentioned below to display ‘Suggest to Friend’ link in gutter navigation menu.";"3) If view page of the module has gutter navigation menu (for example in ‘Menu Editor’ for ‘Blog’ we have ‘Blog Gutter Navigation Menu’ which displays quick links on the view page) then follow the steps mentioned below to display ‘Suggest to Friend’ link in gutter navigation menu."
+"Replace ‘MODULE-NAME’ by your integrated module name and execute below mentioned query. For example: in Blog replace ‘MODULE-NAME’ with ‘blog’. You can check the ‘MODULE-NAME’ for your plugin from ‘Manage Modules’ section of this plugin.";"Replace ‘MODULE-NAME’ by your integrated module name and execute below mentioned query. For example: in Blog replace ‘MODULE-NAME’ with ‘blog’. You can check the ‘MODULE-NAME’ for your plugin from ‘Manage Modules’ section of this plugin."
+"a) Open the file at the path mentioned below:<br /> application/modules/Suggestion/Plugin/Menus.php";"a) Open the file at the path mentioned below:<br /> application/modules/Suggestion/Plugin/Menus.php"
+"b) In below mentioned code replace ‘MODULE-NAME’ with integrated plugin’s module name at each and every occurrence. For example ‘MODULE-NAME’ for Blog is ‘blog.
++For ‘SuggestFriendMODULE-NAME’ replace module name with first letter as capital like for blog replace ‘SuggestFriendMODULE-NAME’ as ‘SuggestFriendBlog’, ‘SuggestFriendAlbum’ for Albums etc.";"b) In below mentioned code replace ‘MODULE-NAME’ with integrated plugin’s module name at each and every occurrence. For example ‘MODULE-NAME’ for Blog is ‘blog.
++For ‘SuggestFriendMODULE-NAME’ replace module name with first letter as capital like for blog replace ‘SuggestFriendMODULE-NAME’ as ‘SuggestFriendBlog’, ‘SuggestFriendAlbum’ for Albums etc."
+"Search below mentioned code and paste the modified code from step 2 below it:";"Search below mentioned code and paste the modified code from step 2 below it:"
+"Now ‘Suggest to Friend’ link is displayed in the gutter navigation menu on the view page of the module.";"Now ‘Suggest to Friend’ link is displayed in the gutter navigation menu on the view page of the module."
+"If you want to disable ‘Suggest to Friend’ link from gutter navigation menu then you can disable it from the ‘Menu Editor’ in Admin Panel.";"If you want to disable ‘Suggest to Friend’ link from gutter navigation menu then you can disable it from the ‘Menu Editor’ in Admin Panel."
+
+
+
+
+# File Path: Suggestion/views/scripts/admin-settings/index.tpl
+
+"To make the task of managing widgets easy for you, we have moved these settings to “Manage Modules�? and “Layout Editor�?. You can now configure desired settings from there for the respective plugin.";"To make the task of managing widgets easy for you, we have moved these settings to “Manage Modules�? and “Layout Editor�?. You can now configure desired settings from there for the respective plugin."
+
+
+
+
+# File Path: Suggestion/views/scripts/admin-settings/manage-module.tpl
+
+"Guidelines to display “Suggest to Friend�? link on the view page of the integrated plugin.";"Guidelines to display “Suggest to Friend�? link on the view page of the integrated plugin."
+"Manage Modules for Suggestions";"Manage Modules for Suggestions"
+"Successfully create";"Successfully create"
+"Here, you can manage modules which are integrated with Suggestions / Recommendations plugin. From this page, you can choose whether content from such a module should be available for suggestion in the widget at your site and “Suggest to Friend�? link and pop-up should be displayed or not.<br/>Here you can also add a new module to enable content from it to be suggested at your site. Thus, this interface enables you to extend this plugin to ANY CONTENT MODULE of your site.";"Here, you can manage modules which are integrated with Suggestions / Recommendations plugin. From this page, you can choose whether content from such a module should be available for suggestion in the widget at your site and “Suggest to Friend�? link and pop-up should be displayed or not.<br/>Here you can also add a new module to enable content from it to be suggested at your site. Thus, this interface enables you to extend this plugin to ANY CONTENT MODULE of your site."
+"ID";"ID"
+"Module Name";"Module Name"
+"Item Type";"Item Type"
+"Item Title";"Item Title"
+"Button Title";"Button Title"
+"Quality";"Quality"
+"Link";"Link"
+"Popup";"Popup"
+"Enabled";"Enabled"
+"Options";"Options"
+"Disable Suggest to Friend link";"Disable Suggest to Friend link"
+"Enable Suggest to Friend link";"Enable Suggest to Friend link"
+"Disable popup after creating content";"Disable popup after creating content"
+"Enable popup after creating content";"Enable popup after creating content"
+"Disable Module for Suggestions";"Disable Module for Suggestions"
+"Enable Module for Suggestions";"Enable Module for Suggestions"
+"There are no modules available.";"There are no modules available."
+
+
+
+
+# File Path: Suggestion/views/scripts/admin-settings/module-create.tpl
+
+"Back to Manage Modules for Suggstion";"Back to Manage Modules for Suggstion"
+"Add New Module for Suggestion";"Add New Module for Suggestion"
+"Use the form below to enable content from a module of your site to be displayed in various Suggestion widgets. Start by selecting a content module, and then entering the various database table related field names. In case of doubts regarding any field name, please contact the developer of that content module.<br /><br />Note: Suggestion pop-ups will not be available for newly added modules.";"Use the form below to enable content from a module of your site to be displayed in various Suggestion widgets. Start by selecting a content module, and then entering the various database table related field names. In case of doubts regarding any field name, please contact the developer of that content module.<br /><br />Note: Suggestion pop-ups will not be available for newly added modules."
+"Do you want to show 'Suggest to Friends' link to users? (Please visit %s to follow the guidelines to display ‘Suggest to Friend’ link on the view page of the integrated module.)";"Do you want to show 'Suggest to Friends' link to users? (Please visit %s to follow the guidelines to display ‘Suggest to Friend’ link on the view page of the integrated module.)"
+
+
+
+
+# File Path: Suggestion/views/scripts/admin-settings/module-edit.tpl
+
+"Back to Manage Modules for Suggestion";"Back to Manage Modules for Suggestion"
+"Edit Module for Suggestions";"Edit Module for Suggestions"
+"Use the form below to configure content from a module of your site to be displayed in various Suggestion widgets. For the chosen content module, enter the various database table related field names. In case of doubts regarding any field name, please contact the developer of that content module.";"Use the form below to configure content from a module of your site to be displayed in various Suggestion widgets. For the chosen content module, enter the various database table related field names. In case of doubts regarding any field name, please contact the developer of that content module."
+"Do you want to show 'Suggest to Friends' link to users?";"Do you want to show 'Suggest to Friends' link to users?"
+
+
+
+# File Path: Suggestion/views/scripts/admin-settings/icon.tpl
+
+"Icon for 3rd Party integrated module";"Icon for 3rd Party integrated module"
+"To display icon for 3rd party integrated module on “Updates�? tab and “Request�? widget follow the steps mentioned below:";"To display icon for 3rd party integrated module on “Updates�? tab and “Request�? widget follow the steps mentioned below:"
+"Step 1: Open file at the path below:";"Step 1: Open file at the path below:"
+"Step 2: Copy below mentioned code:";"Step 2: Copy below mentioned code:"
+"Step 3: Paste the code mentioned in step 2 at the end of the file.";"Step 3: Paste the code mentioned in step 2 at the end of the file."
+
+
+You can do this by first placing the “Recommendations (selected content)�? widget at the desired location from the Layout Editor, and then choosing the content type after clicking on the “edit�? link for the widget and configuring settings available there.
+"You have %s Linkedin contacts that you can add as your friends on";"You have %s Linkedin contacts that you can add as your friends on"
+" Linkedin contacts that are not members of ";" Linkedin contacts that are not members of "
+"You have %s Twitter contacts that you can add as your friends on";"You have %s Twitter contacts that you can add as your friends on"
+" Twitter contacts that are not members of ";" Twitter contacts that are not members of "
+"%s siteestore suggestion";"%s product suggestion";"%s product suggestions"
+"More Friends are Waiting!";"More Friends are Waiting!"
+"Want to add your contacts as friends? Find them here.";"Want to add your contacts as friends? Find them here."
+"Gmail";"Gmail"
+"Yahoo";"Yahoo"
+"Windows Live";"Windows Live"
+"Facebook";"Facebook"
+"Twitter";"Twitter"
+
+
+
+
+# "Sitepage-Album suggestion" E-mail templates.
+"_EMAIL_NOTIFY_PAGE_REPORT_SUGGESTION_TITLE";"Page Report Suggestion"
+"_EMAIL_NOTIFY_PAGE_REPORT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a page report."
+"_EMAIL_NOTIFY_PAGE_REPORT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a page report: [entity_title]"
+"_EMAIL_NOTIFY_PAGE_REPORT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a page report: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+
+
+
+##### START LANGUAGE WORK FOR SITEGROUP #####
+
+"Group Suggestions Widget";"Group Suggestions Widget"
+"How many suggestions do you want to display in the Group Suggestions widget ? [Note: Please activate the Group Suggestions widget from the Layout Editor for this.]";"How many suggestions do you want to display in the Group Suggestions widget ? [Note: Please activate the Group Suggestions widget from the Layout Editor for this.]"
+"Enable Group Suggestions";"Enable Group Suggestions"
+"Do you want to enable Group suggestions on your site?";"Do you want to enable Group suggestions on your site?"
+"Suggest to Friends link for Group";"Suggest to Friends link for Group"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Groups ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Groups ?"
+"Suggest to Friends link for Group Document";"Suggest to Friends link for Group Document"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Documents ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Documents ?"
+"Suggest to Friends link for Group Poll";"Suggest to Friends link for Group Poll"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Polls ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Polls ?"
+
+"Suggest to Friends link for Group Video";"Suggest to Friends link for Group Video"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Video ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Video ?"
+"Suggest to Friends link for Group Event";"Suggest to Friends link for Group Event"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Event ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Event ?"
+"Suggest to Friends link for Group Review";"Suggest to Friends link for Group Review"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Reviews ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Reviews ?"
+"Suggest to Friends link for Group Album";"Suggest to Friends link for Group Album"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Albums ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Albums ?"
+"Suggest to Friends link for Group Note";"Suggest to Friends link for Group Note"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Notes ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Notes ?"
+"Suggest to Friends link for Group Music";"Suggest to Friends link for Group Music"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Music ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Music ?"
+"Suggest to Friends link for Group Offer";"Suggest to Friends link for Group Offer"
+"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Offer ?";"Do you want to show the 'Suggest to Friends' link to users on the main pages of Group Offer ?"
+"Group Suggestions";"Group Suggestions"
+"Do you want Group suggestions to be part of Mixed Suggestions ?";"Do you want Group suggestions to be part of Mixed Suggestions ?"
+
+
+# "Sitegroup suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_SUGGESTION_TITLE";"Group Suggestion"
+"_EMAIL_NOTIFY_GROUP_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group."
+"_EMAIL_NOTIFY_GROUP_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Document suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_DOCUMENT_SUGGESTION_TITLE";"Group Document Suggestion"
+"_EMAIL_NOTIFY_GROUP_DOCUMENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group document."
+"_EMAIL_NOTIFY_GROUP_DOCUMENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group document: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_DOCUMENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group document: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Music suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_MUSIC_SUGGESTION_TITLE";"Group Music Suggestion"
+"_EMAIL_NOTIFY_GROUP_MUSIC_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group music."
+"_EMAIL_NOTIFY_GROUP_MUSIC_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group music: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_MUSIC_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group music: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Offer suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_OFFER_SUGGESTION_TITLE";"Group Offer Suggestion"
+"_EMAIL_NOTIFY_GROUP_OFFER_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group offer."
+"_EMAIL_NOTIFY_GROUP_OFFER_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group offer: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_OFFER_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group offer: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Poll suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_POLL_SUGGESTION_TITLE";"Group Poll Suggestion"
+"_EMAIL_NOTIFY_GROUP_POLL_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group poll."
+"_EMAIL_NOTIFY_GROUP_POLL_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group poll: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_POLL_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group poll: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Video suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_VIDEO_SUGGESTION_TITLE";"Group Video Suggestion"
+"_EMAIL_NOTIFY_GROUP_VIDEO_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group video."
+"_EMAIL_NOTIFY_GROUP_VIDEO_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group video: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_VIDEO_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group video: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Event suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_EVENT_SUGGESTION_TITLE";"Group Event Suggestion"
+"_EMAIL_NOTIFY_GROUP_EVENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group event."
+"_EMAIL_NOTIFY_GROUP_EVENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group event: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_EVENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group event: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Album suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_ALBUM_SUGGESTION_TITLE";"Group Album Suggestion"
+"_EMAIL_NOTIFY_GROUP_ALBUM_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group album."
+"_EMAIL_NOTIFY_GROUP_ALBUM_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group album: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_ALBUM_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group album: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Note suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_NOTE_SUGGESTION_TITLE";"Group Note Suggestion"
+"_EMAIL_NOTIFY_GROUP_NOTE_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group note."
+"_EMAIL_NOTIFY_GROUP_NOTE_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group note: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_NOTE_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group note: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# "Sitegroup-Review suggestion" E-mail templates.
+"_EMAIL_NOTIFY_GROUP_REVIEW_SUGGESTION_TITLE";"Group Review Suggestion"
+"_EMAIL_NOTIFY_GROUP_REVIEW_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a group review."
+"_EMAIL_NOTIFY_GROUP_REVIEW_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a group review: [entity_title]"
+"_EMAIL_NOTIFY_GROUP_REVIEW_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a group review: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+# Group Plugin
+"Recommended Groups";"Recommended Groups"
+"This widget shows the Group Suggestions.";"This widget shows the Group Suggestions."
+
+"ACTIVITY_TYPE_GROUP_SUGGESTION";"When I receive an group suggestion."
+"ACTIVITY_TYPE_GROUP_DOCUMENT_SUGGESTION";"When I receive an group document suggestion."
+"ACTIVITY_TYPE_GROUP_OFFER_SUGGESTION";"When I receive an group offer suggestion."
+"ACTIVITY_TYPE_GROUP_MUSIC_SUGGESTION";"When I receive an group music suggestion."
+"ACTIVITY_TYPE_GROUP_POLL_SUGGESTION";"When I receive an group poll suggestion."
+"ACTIVITY_TYPE_GROUP_VIDEO_SUGGESTION";"When I receive an group video suggestion."
+"ACTIVITY_TYPE_GROUP_EVENT_SUGGESTION";"When I receive an group event suggestion."
+"ACTIVITY_TYPE_GROUP_ALBUM_SUGGESTION";"When I receive an group album suggestion."
+"ACTIVITY_TYPE_GROUP_NOTE_SUGGESTION";"When I receive an group note suggestion."
+"ACTIVITY_TYPE_GROUP_REVIEW_SUGGESTION";"When I receive an group review suggestion."
+
+"{item:$subject} has suggested to you a {item:$object:group}.";"{item:$subject} has suggested to you a {item:$object:group}."
+"{item:$subject} has suggested to you a {item:$object:group document}.";"{item:$subject} has suggested to you a {item:$object:group document}."
+"{item:$subject} has suggested to you a {item:$object:group music}.";"{item:$subject} has suggested to you a {item:$object:group music}."
+"{item:$subject} has suggested to you a {item:$object:group offer}.";"{item:$subject} has suggested to you a {item:$object:group offer}."
+"{item:$subject} has suggested to you a {item:$object:group poll}.";"{item:$subject} has suggested to you a {item:$object:group poll}."
+"{item:$subject} has suggested to you a {item:$object:group video}.";"{item:$subject} has suggested to you a {item:$object:group video}."
+"{item:$subject} has suggested to you a {item:$object:group event}.";"{item:$subject} has suggested to you a {item:$object:group event}."
+"{item:$subject} has suggested to you a {item:$object:group album}.";"{item:$subject} has suggested to you a {item:$object:group album}."
+"{item:$subject} has suggested to you a {item:$object:group note}.";"{item:$subject} has suggested to you a {item:$object:group note}."
+"{item:$subject} has suggested to you a {item:$object:group review}.";"{item:$subject} has suggested to you a {item:$object:group review}."
+
+
+"%s group suggestion";"%s group suggestion";"%s group suggestions"
+"%s group document suggestion";"%s group document suggestion";"%s group document suggestions"
+"%s group poll suggestion";"%s group poll suggestion";"%s group poll suggestions"
+"%s group video suggestion";"%s group video suggestion";"%s group video suggestions"
+"%s group event suggestion";"%s group event suggestion";"%s group event suggestions"
+"%s group album suggestion";"%s group album suggestion";"%s group album suggestions"
+"%s group note suggestion";"%s group note suggestion";"%s group note suggestions"
+"%s group review suggestion";"%s group review suggestion";"%s group review suggestions"
+"%s group music suggestion";"%s group music suggestion";"%s group music suggestions"
+"%s group offer suggestion";"%s group offer suggestion";"%s group offer suggestions"
+
+"Join Group Event";"Join Group Event"
+" group";" group"
+"View this Group";"View this Group"
+"View this Group Document";"View this Group Document"
+"Vote on this Group Poll";"Vote on this Group Poll"
+"View this Group Video";"View this Group Video"
+"View this Group Album";"View this Group Album"
+"View this Group Note";"View this Group Note"
+"View this Group Revierw";"View this Group Revierw"
+
+
+
+"You have a Group suggestion";"You have a Group suggestion"
+"View all Group suggestions &raquo;";"View all Group suggestions &raquo;"
+"This group was suggested by";"This group was suggested by"
+
+"You have a Group album suggestion";"You have a Group album suggestion"
+"View all Group album suggestions &raquo;";"View all Group album suggestions &raquo;"
+"This group album was suggested by";"This group album was suggested by"
+
+"You have a Group document suggestion";"You have a Group document suggestion"
+"View all Group document suggestions &raquo;";"View all Group document suggestions &raquo;"
+"This group document was suggested by";"This group document was suggested by"
+
+"You have a Group poll suggestion";"You have a Group poll suggestion"
+"View all Group poll suggestions &raquo;";"View all Group poll suggestions &raquo;"
+"This group poll was suggested by";"This group poll was suggested by"
+
+"You have a Group video suggestion";"You have a Group video suggestion"
+"View all Group video suggestions &raquo;";"View all Group video suggestions &raquo;"
+"This group video was suggested by";"This group video was suggested by"
+
+"You have a Group event suggestion";"You have a Group event suggestion"
+"View all Group event suggestions &raquo;";"View all Group event suggestions &raquo;"
+"This group event was suggested by";"This group event was suggested by"
+
+
+"You have a Group note suggestion";"You have a Group note suggestion"
+"View all Group note suggestions &raquo;";"View all Group note suggestions &raquo;"
+"This group note was suggested by";"This group note was suggested by"
+
+"You have a Group review suggestion";"You have a Group review suggestion"
+"View all Group review suggestions &raquo;";"View all Group review suggestions &raquo;"
+"This group review was suggested by";"This group review was suggested by"
+"View this Group Review";"View this Group Review"
+
+"%s group";"%s group";"%s groups"
+"%s Group poll";"%s Group poll";"%s Group polls"
+"%s Group document";"%s Group document";"%s Group documents"
+"%s Group video";"%s Group video";"%s Group videos"
+"%s Group event";"%s Group event";"%s Group events"
+"%s Group album";"%s Group album";"%s Group albums"
+"%s Group note";"%s Group note";"%s Group notes"
+"%s Group review";"%s Group review";"%s Group reviews"
+"View Group";"View Group"
+"Come and join me on this community. There is a lot to do here!";"Come and join me on this community. There is a lot to do here!"
+
+##### END LANGUAGE WORK FOR SITEGROUP #####
+
+
+##### SITESTORE PLUGIN WORK #####
+"_EMAIL_NOTIFY_SITESTORE_SUGGESTION_TITLE";"Store Suggestion"
+"_EMAIL_NOTIFY_SITESTORE_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a store."
+"_EMAIL_NOTIFY_SITESTORE_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a store: [entity_title]"
+"_EMAIL_NOTIFY_SITESTORE_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a store: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+
+[footer]"
+
+"_EMAIL_NOTIFY_SITESTOREPRODUCT_SUGGESTION_TITLE";"Product Suggestion"
+"_EMAIL_NOTIFY_SITESTOREPRODUCT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a product."
+"_EMAIL_NOTIFY_SITESTOREPRODUCT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a product: [entity_title]"
+"_EMAIL_NOTIFY_SITESTOREPRODUCT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a product: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+
+"ACTIVITY_TYPE_SITESTORE_SUGGESTION";"When I receive an store suggestion."
+"ACTIVITY_TYPE_SITESTOREPRODUCT_SUGGESTION";"When I receive an product suggestion."
+
+"%s sitestore suggestion";"%s store suggestion";"%s stores suggestion"
+"%s sitestoreproduct suggestion";"%s product suggestion";"%s products suggestion"
+##### END SITESTORE PLUGIN WORK #####
+
+"ACTIVITY_TYPE_SITEESTORE_SUGGESTION";"When I receive an product suggestion."
+
+
+
+
+##### START ADVANCED EVENT LANGUAGES #####
+"_EMAIL_NOTIFY_SITEEVENT_SUGGESTION_TITLE";"Event Suggestion"
+"_EMAIL_NOTIFY_SITEEVENT_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a event."
+"_EMAIL_NOTIFY_SITEEVENT_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a event: [entity_title]"
+"_EMAIL_NOTIFY_SITEEVENT_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a event: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+"ACTIVITY_TYPE_SITEEVENT_SUGGESTION";"When I receive an event suggestion."
+
+
+
+"%s siteevent suggestion";"%s event suggestion";"%s events suggestion"
+"Selected friends will get a suggestion from you to view this event entry.";"Selected friends will get a suggestion from you to view this event entry."
+##### END ADVANCED EVENT LANGUAGES #####
+
+
+# Forum Suggestion E-mail templates.
+"_EMAIL_NOTIFY_SITEFORUM_SUGGESTION_TITLE";"Forum Suggestion"
+"_EMAIL_NOTIFY_SITEFORUM_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a forum."
+"_EMAIL_NOTIFY_SITEFORUM_SUGGESTION_SUBJECT";"[sender_title] has suggested to you a forum: [entity_title]"
+"_EMAIL_NOTIFY_SITEFORUM_SUGGESTION_BODY";"[header]
+
+<a href='http://[host][sender_link]'>[sender_title]</a> has suggested to you a forum: <a href='http://[host][entity_link]'>[entity_title]</a>. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+[footer]"
+
+
+"ACTIVITY_TYPE_SITEFORUM_SUGGESTION";"When I receive a forum suggestion."
+"ACTIVITY_CATEGORY_TYPE_SUGGESTION";"Suggestions"
+
+"_EMAIL_NOTIFY_SUGGEST_FRIEND_TITLE";"Suggested Friend"

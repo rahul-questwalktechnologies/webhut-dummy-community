@@ -1,0 +1,696 @@
+/* $Id: main.css 2014-05-26 00:00:00Z SocialEngineAddOns Copyright 2013-2014 BigStep Technologies Pvt. Ltd. $ */
+*{
+	outline:none;
+}
+/*Minimum height of the Page*/
+	#global_header.fixed + #global_wrapper #global_content{
+		min-height:700px;
+	}
+/*Pulldown arrow*/	
+	#core_menu_mini_menu div.seaocore_pulldown_arrow {
+		border-bottom: 10px solid $theme_pulldown_background_color !important;
+	}
+/*Pulldown Contents*/
+	#core_menu_mini_menu div.seaocore_pulldown_wrapper {
+		background-color: $theme_pulldown_background_color;
+/*		border: 5px solid $theme_pulldown_border_color;*/
+	}
+	#core_menu_mini_menu .seocore_pulldown_item_list > ul > li .seocore_message_icon {
+		background-image: url(~/application/modules/Sitemenu/externals/images/message-marks.png);
+	}	
+/*Notifications*/
+	.aaf_update_pulldown .aaf_update_pulldown_content .aaf_update_pulldown_content_stat {
+		color:$theme_font_color_light;
+	}
+/*Friend Request*/
+	#core_menu_mini_menu .seocore-pulldown-header {
+	  border-bottom:1px solid $theme_pulldown_border_color;
+	}
+	#core_menu_mini_menu .seocore-pulldown-heading {
+		color: $theme_font_color;
+	}
+	#core_menu_mini_menu .seocore-pulldown-footer {
+	  border-top:1px solid $theme_pulldown_border_color;
+		background-color:$theme_pulldown_border_color;
+		color:$theme_pulldown_font_color_active;
+	}
+	#core_menu_mini_menu .seocore-pulldown-footer a:link, .seocore-pulldown-footer a:visited{
+		color:$theme_pulldown_font_color_active;
+	}
+	#core_menu_mini_menu div.seaocore_pulldown_wrapper .seaocore_pulldown_contents ul > li + li {
+	 border-top:1px solid $theme_pulldown_border_color;
+	}
+	/*#core_menu_mini_menu div.seaocore_pulldown_wrapper .seaocore_pulldown_contents ul > li:hover {
+	 background-color:$theme_pulldown_background_color_hover;
+	}*/
+	#core_menu_mini_menu #core_mini_settings_pulldown_contents ul > li:hover {
+	 background-color:$theme_pulldown_background_color_hover;
+	 color:$theme_pulldown_font_color_active;
+	}
+	#core_menu_mini_menu #core_mini_settings_pulldown_contents ul > li:hover a{
+	 color:$theme_pulldown_font_color_active !important;
+	}
+	div .layout_core_menu_mini #core_menu_mini_menu>ul>li>a, div .layout_core_menu_mini #core_menu_mini_menu>ul>li>span>a {
+		color: $theme_link_color;
+	}
+/*Css End for Mini menu*/
+
+
+/*-----Main Menu Css start-----*/
+/*Main Menu tabs*/
+/*	.sitemenu_main_menu > li > a.level-top span:last-child i {
+    background: url(~/application/modules/Sitemenu/externals/images/bottom-arrow.png) no-repeat;
+		background-position: center;
+  }*/
+ 
+/*Main Menu Search*/
+	/*#core_menu_mini_menu #global_search_form:before {
+	    content: "\\f002";
+	    right: 0;
+	    top: 0;
+	    bottom: 0;
+	    font-family: 'Font Awesome 5 Free';
+	    font-weight: 900;
+	    position: absolute;
+	    width: 42px;
+	    border-radius: 100px;
+	    background-color: $theme_button_background_color;
+	    display: flex;
+	    justify-content: center;
+	    align-items: center;
+	    color: $theme_button_font_color;
+	    font-size: $theme_font_size;
+	}*/
+	.sitemenu_main_menu_wrapper .form-elements {
+	 	background-color:$theme_input_background_color;
+		border-color: $theme_border_medium_color;
+	}
+	.sitemenu_main_menu_wrapper .form-elements input {
+		color: $theme_font_color_light;
+	}
+	.sitemenu_main_menu_wrapper .sitemenu_search-toggle i{
+		background: url(~/application/modules/Sitemenu/externals/images/search-white.png) center no-repeat;
+	}
+	.sitemenu_main_menu_wrapper .sitestore_quick_search{
+		background-color:$theme_body_background_color;
+		border:1px solid $theme_border_dark_color;
+	}
+	
+/*Main Menu Cart Css start from here*/
+	#global_header #main_menu_cart,
+	#global_header.fixed .sitemenu_main_menu_wrapper #main_menu_cart,
+	.layout_page_header .sitemenu_search-toggle{
+		+rounded();
+	}
+/*-----Css start for Fixed main menu-----*/
+	#global_header.fixed .sitemenu_main_menu_wrapper {
+		width: $theme_topbar_menu_width;
+	}
+	#global_header.fixed .sitemenu_main_menu_search .form-wrapper button {
+	 background-color:$theme_input_background_color;
+	}
+/*Css End for Fixed main menu*/
+
+/*-------------------------------------------css start for each layout of Main menu-----------------------------------------------------*/
+/*Css For Main Menu*/
+	.layout_sitemenu_menu_main{
+		width: $theme_topbar_menu_width;
+	}
+  .sitemenu_main_menu li.level1parent  > a, .sitemenu_main_menu li.level1parent  > a{
+		background-image:url(~/application/modules/Sitemenu/externals/images/bci_po.png);
+		background-repeat:no-repeat;
+		background-position:right center;
+	}	
+/*-------Standard Hierarchical Navigation Menu(1st)Layout Start-------*/
+	.standard_nav ul, 
+	.multi_column ul.level1 {
+		border-color:$theme_border_medium_color;
+	}
+	.standard_nav ul ul{
+		border-top:1px solid $theme_border_medium_color;
+	}
+	.standard_nav ul ul, .standard_nav ul ul li div {
+		border-top-style: solid;
+		border-top-width: 1px;
+	}
+/*--------Standard Hierarchical Navigation Menu layout end----------*/
+  
+/*--------Main Menu with Content Menu(3rd) layout start-----------*/	
+	.main_ContentView a.level-top + div {
+		border-width: 0 1px 1px;
+		border-style: solid;
+  	border-color:$theme_border_medium_color;
+	}
+/*Categories Section*/   
+	.main_ContentView .categories_section {
+		border-top: 1px solid $theme_border_medium_color;
+	}
+	.main_ContentView .categories_section ul li {
+		border: 1px solid $theme_border_medium_color;
+	}
+/*3rd Layout Loading image*/
+	.main_ContentView .menu_loader{
+		background:url(~/application/modules/Sitemenu/externals/images/spinner.gif) no-repeat center;
+	}
+/*-------Main Menu with Content Menu (3rd) layout end--------*/
+ 
+/*----------Mixed Menu (4th) layout css start-----------*/
+/*for full block of content of level1 li*/
+	.mixed_menu .secondlevel_block{
+		border-width: 0 1px 1px;
+		border-style: solid;
+		border-color:$theme_border_medium_color;
+	}
+	.mixed_menu .secondlevel_block ul li
+	{
+		border-bottom:1px solid $theme_border_medium_color;		
+	}
+/*for mainmenu content images*/
+	 .mixed_menu .level1_hoverblock img{
+		border: 1px solid $theme_border_medium_color;
+	}
+/*for submenu li's hover content hide and show*/
+	#mixed_menu_level1block{
+		border-right: 1px solid $theme_border_medium_color;
+	} 
+	#mixed_menu_level1block > a {
+	    padding: 0 16px;
+	    box-sizing: border-box;
+	    height: 45px;
+	    display: inline-block;
+	    width: 100%;
+	    line-height: 45px;
+	    border-bottom: 1px dotted $theme_border_medium_color;
+	}
+	#mixed_menu_level1block li.level1 > a.over,
+	#mixed_menu_level1block li.level1parent > a.over,
+  #mixed_menu_level1block li.level1parent > a.mixed_sub_menu_over{
+		color: $theme_link_color_hover;
+	}
+/*categories section*/
+	.mixed_menu .categories_section ul{
+		border-top: 1px solid $theme_border_medium_color;
+	}
+	.mixed_menu .categories_section ul li{
+		border: 1px solid $theme_border_medium_color;
+	}
+/*More tab's Dropdown*/
+	.mixed_menu .sitemenu_main_menu_more{
+		border-width: 0 1px 1px;
+		border-style: solid;
+  	border-color:$theme_border_medium_color;
+	}
+/*4th Layout Loading image*/
+	.mixed_menu .menu_loader{
+		background:url(~/application/modules/Sitemenu/externals/images/spinner.gif) no-repeat center;
+	}
+/*----------------Mixed Menu (4th) layout end-----------------*/
+
+/*--Default colors settings for main menu --*/
+	/* color of menu main menu widget  */
+	.sitemenu_main_menu_wrapper {
+		background: $theme_topbar_menu_background_color;
+	}
+	.dark_mode .sitemenu_main_menu_wrapper {
+		background-color: transparent;
+	}
+	/* color of main menu label  main menu widget  */
+	.sitemenu_main_menu > li > a{
+		color: $theme_topbar_menu_link_color;
+	}
+	/* color of main menu label on hover main menu widget  */
+	.sitemenu_main_menu > li > a:hover{
+		color: $theme_topbar_menu_link_hover_color;
+		background-color: $theme_topbar_menu_link_background_color_hover;
+	}
+	/* color of main menu label on hover main menu widget  */
+	.main_ContentView ul li a:hover, 
+	.mixed_menu .categories_section li a:hover{
+		color: $theme_topbar_menu_link_color;
+		background-color: $theme_topbar_menu_background_color; 
+	}
+	.multi_column .shown-sublist li.level1parent > a:hover, 
+	.multi_column .shown-sublist li.level1 > a:hover{
+		border-bottom-width:1px;
+	}
+	/* color of main menu label on hover main menu widget  */
+	/*.sitemenu_main_menu ul li > a.over{
+		color: $theme_topbar_menu_link_color;
+		background: $theme_topbar_menu_background_color; 
+	}*/
+/* More dropdown items*/
+.sitemenu_main_menu ul.sitemenu_main_menu_more > li > a:hover {
+	border-color: $theme_topbar_menu_background_color;
+}
+
+/* color of sub menu ul background main menu widget  */
+	.sitemenu_main_menu ul, 
+	.main_ContentView > a.level-top + div, 
+	.main_ContentView .sitemenu_main_menu_more, 
+	.main_ContentView .categories_section li > a, 
+	.main_ContentView .categories_section li > span, 
+	.mixed_menu .secondlevel_block, 
+	.mixed_menu .secondlevel_block ul li > a.over, 
+	.mixed_menu .categories_section li > a, 
+	.mixed_menu .categories_section li > span, 
+	.mixed_menu .secondlevel_block ul li > a.mixed_sub_menu_over {
+		background-color:$theme_foreground_background_color; 
+	}
+	.dark_mode .sitemenu_main_menu ul, 
+	.dark_mode .main_ContentView > a.level-top + div, 
+	.dark_mode .main_ContentView .sitemenu_main_menu_more, 
+	.dark_mode .main_ContentView .categories_section li > a, 
+	.dark_mode .main_ContentView .categories_section li > span, 
+	.dark_mode .mixed_menu .secondlevel_block, 
+	.dark_mode .mixed_menu .secondlevel_block ul li > a.over, 
+	.dark_mode .mixed_menu .categories_section li > a, 
+	.dark_mode .mixed_menu .categories_section li > span, 
+	.dark_mode .mixed_menu .secondlevel_block ul li > a.mixed_sub_menu_over {
+		background-color:#2c2c2c; 
+	}
+	.multi_column .shown-sublist li.level1parent > a, 
+	.multi_column .shown-sublist li.level1parent > a.over, 
+	.multi_column .shown-sublist li.level1 > a, 
+	.multi_column .shown-sublist li.level1 > a.over{
+		color: $theme_link_color; 
+		background-color:transparent;
+	}
+	/* color of sub menu label in main menu widget  */
+	.sitemenu_main_menu ul li > a, 
+	.sitemenu_main_menu ul li > span{
+		color: $theme_link_color; 
+	}
+	.sitemenu_main_menu ul li > a:hover, .sitemenu_main_menu ul li > span:hover, .sitemenu_main_menu ul.sitemenu_main_menu_more > li > a:hover {
+		background-color: $theme_topbar_menu_link_background_color_hover;
+		color: $theme_topbar_menu_link_hover_color;
+	}
+/*Main Menu Css end*/
+
+/*-----Footer Menu css start-----*/
+	.layout_sitemenu_menu_footer {
+		color: $theme_link_color;
+	}
+/*Product Search in footer and in header*/
+	.layout_page_footer .sitestoreproduct-search-box .form-elements,
+	.layout_page_header .sitestoreproduct-search-box .form-elements {
+	 +rounded();
+		border-width: 1px;
+		background-color:$theme_input_background_color;
+	}
+	.layout_page_footer .sitestoreproduct-search-box #submitButton-element button,
+	.layout_page_header .sitestoreproduct-search-box #submitButton-element button {
+		background-image: url(~/application/modules/Sitemenu/externals/images/search.png);
+	}
+/*Footer menu css end*/
+
+/*------------Lightbox css start from here-------------*/
+/*css for Login and Signup lightbox fields styling start here*/
+.sitemenu_popup_form_field .form-label {
+  display: none;
+}
+.layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu>ul>li .user_auth_link, .layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu>ul>li>a.updates_signup.user_signup_link, .layout_core_menu_mini.seaocore_mini-menu-icon-label #core_menu_mini_menu>ul>li .user_auth_link, .layout_core_menu_mini.seaocore_mini-menu-icon-label #core_menu_mini_menu>ul>li>a.updates_signup.user_signup_link {
+	padding: 8px 20px !important;
+    border-radius: 6px !important;
+    margin: 2px 0 !important;
+    line-height: inherit !important;
+    height: auto !important;
+    color: $theme_button_font_color !important;
+    width: auto !important;
+    line-height: inherit !important;
+}
+.layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu ul li a {
+	width: 40px;
+	height: 40px;
+	border-radius: 50px;
+	line-height: 40px !important;
+	text-align: center;
+ 	color: $theme_button_font_color !important;
+	background-color: $theme_button_background_color;
+	overflow: visible;
+}
+.layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu ul li a > img {
+	display: none;
+}
+.layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu .seaocore_pulldown_wrapper a {
+	width: auto !important;
+  height: auto !important;
+  border-radius: 0;
+  line-height: inherit !important;
+  color: $theme_link_color !important;
+  background-color: inherit;
+  text-align: left;
+}
+.layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu .seaocore_pulldown_wrapper a img {
+	width: auto;
+}
+.layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu .seaocore_pulldown_wrapper .tip span a:hover {
+	color: $theme_link_color_hover !important;
+	text-decoration: underline;
+}
+.layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu ul li a img.item_photo_user {
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+.layout_core_menu_mini > div > ul > li#sitemenu_mini_cart_updates_pulldown a:before {
+	font-family: 'Font Awesome 5 Free';
+	content: "\\f07a";
+}
+.layout_core_menu_mini.seaocore_mini-menu-icon #core_menu_mini_menu ul li a[title='My Profile'] {
+	line-height: inherit !important;
+}
+.layout_core_menu_mini #core_menu_mini_menu>ul>li .user_auth_link {
+	background-color: $theme_button_background_color;
+}
+.layout_core_menu_mini #core_menu_mini_menu>ul>li>a.updates_signup.user_signup_link {
+	background-color: $theme_button_background_color_hover;
+}
+/*.layout_core_menu_mini #core_menu_mini_menu>ul>li .user_auth_link:before {
+	content: "\\f2f6";
+    font-family: 'Font Awesome 5 Free';
+    margin-right: 5px;
+}
+[dir="rtl"] .layout_core_menu_mini #core_menu_mini_menu>ul>li .user_auth_link:before {
+	margin-right: 0;
+	margin-left: 5px;
+}*/
+.layout_core_menu_mini #core_menu_mini_menu>ul>li>a.updates_signup.user_signup_link:before {
+	content: "\\f234";
+    font-family: 'Font Awesome 5 Free';
+    margin-right: 5px;
+}
+[dir="rtl"] .layout_core_menu_mini #core_menu_mini_menu>ul>li>a.updates_signup.user_signup_link:before {	
+    margin-right: 0;
+    margin-left: 5px;
+}
+.sitemenu_popup_form_field .form-element .sitemenu_popup_form_field_option_label{
+  font-size: 16px;
+  font-weight: 700;
+}
+.global_form .form-wrapper.sitemenu_popup_form_field input[type=text],
+.global_form .form-wrapper.sitemenu_popup_form_field input[type=email],
+.global_form .form-wrapper.sitemenu_popup_form_field input[type=password],
+.global_form .form-wrapper.sitemenu_popup_form_field input[type=text]:focus,
+.global_form .form-wrapper.sitemenu_popup_form_field input[type=email]:focus,
+.global_form .form-wrapper.sitemenu_popup_form_field input[type=password]:focus,
+.global_form .form-wrapper.sitemenu_popup_form_field select {
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  box-shadow: none;
+  border-radius: 0;
+  color: $theme_font_color;
+  background-color: transparent;
+}
+.global_form .form-wrapper.sitemenu_popup_form_field .show-hide-password-form-element {
+  display: block;
+  position: absolute;
+  height: 30px;
+  width: 30px;
+  line-height: 30px;
+  text-align: center;
+  text-rendering: auto;
+  top:0;
+  right: 0;
+}
+.global_form .form-wrapper.sitemenu_popup_form_field .form-element {
+  position: relative;
+  padding-left: 22px;
+}
+.global_form .form-wrapper.sitemenu_popup_form_field .form-element:before{
+  display: block;
+  font-family: 'Font Awesome 5 Free','fontawesome';
+  position: absolute;
+  left: 1px;
+  width: 22px;
+  bottom: 0;
+  line-height: 33px;
+  font-size: 14px;
+  text-align: left;
+  text-rendering: auto;
+  border-bottom: 1px solid $theme_input_border_colors;
+  color: $theme_input_font_color;
+  font-weight: 900;
+}
+.global_form .form-wrapper.sitemenu_popup_form_field.form-wapper-focus .form-element::before{
+  border-bottom-color: $theme_button_background_color;
+  color: $theme_button_background_color;
+}
+.global_form input[type=text]:focus,
+.global_form input[type=email]:focus,
+.global_form input[type=password]:focus {
+  border:1px solid $theme_button_background_color;
+}
+.global_form .form-email-wrapper.sitemenu_popup_form_field .form-element:before{
+   content: "\\f0e0";
+}
+.global_form .form-email-phone-wrapper.sitemenu_popup_form_field .form-element:before{
+   content: "\\f007";
+}
+.global_form .form-wrapper.sitemenu_popup_form_field #password-element:before{
+  content: "\\f023";
+}
+.global_form .form-wrapper.sitemenu_popup_form_field #passconf-element:before{
+  content: "\\f023";
+}
+.global_form .form-wrapper.sitemenu_popup_form_field #timezone-element:before{
+  content: "\\f017";
+}
+.global_form .form-wrapper.sitemenu_popup_form_field #username-element::before {
+  content: "\\f2b9";
+}
+.global_form .form-wrapper.sitemenu_popup_form_field #phoneno-element::before {
+  content: "\\f10b";
+	font-size: 20px;
+}
+.global_form .form-wrapper.sitemenu_popup_form_field #language-element::before {
+  content: "\\f1ab";
+}
+.global_form .form-wrapper.sitemenu_popup_form_field.sitemenu_popup_profile_type_form_field .form-element::before,
+.global_form .form-wrapper.sitemenu_popup_form_field #profile_type-element::before {
+ content: "\\f007";
+}
+
+
+/*css for Login and Signup lightbox fields styling end here*/
+/*css for Login and Signup lightbox start here*/
+	#user_form_default_sea_lightbox .navigation li{
+		color: $theme_headline_color;
+	}
+	.sitemenu_lightbox_content h3{
+                border-bottom:1px solid $theme_border_medium_color;
+	}
+/*	.sitemenu_lightbox #user_form_login .form-element input,
+	.sitemenu_lightbox #user_signup_form .form-element input,
+	.sitemenu_lightbox #user_signup_form select{
+	 +rounded();
+	}*/
+        .social-login-row {
+                display:block !important;
+        }
+  /*For IE Browsers*/
+	.sitemenu_lightbox #TB_window a:link {
+		color:$theme_link_color !important;
+	}
+/*	.sitemenu_signup_instead_btn button, .sitemenu_login_instead_btn button {
+		color:$theme_form_label_font_color;
+		border: 1px solid $theme_border_dark_color;
+	}*/
+	
+/*OVERWRITE FACEBOOK AND TWITTER ICONS*/
+	.sitemenu_lightbox #facebook-element a{
+		background-image:url(~/application/modules/Sitemenu/externals/images/facebook_button.png); 
+	}
+	.sitemenu_lightbox #twitter-element a{
+		background-image:url(~/application/modules/Sitemenu/externals/images/twitter_button.png); 
+	}
+/*	#user_form_default_sea_lightbox #sitemenu_loginform_sociallinks + div{
+		border-top:1px solid $theme_border_color;
+	}*/
+        .sitemenu_lightbox .hint {
+                color: $theme_font_color_light;
+        }
+        .sitemenu_switch_option {
+                color: $theme_font_color_light;
+                border-top: 1px dotted $theme_border_medium_color;
+        }
+        .sitemenu_switch_option a {
+                color: $theme_font_color !important;
+        }
+        .sitemenu_switch_option a:hover {
+                color: $theme_link_color_hover !important;
+        }
+
+
+/* VERTICAL MENU WIDGET CSS */
+/* Theme color panel */
+.sitemenu_toggle_button li {
+    border: 2px solid $theme_link_color;
+}
+.sitemenu_toggle_button li i {
+    background-color: $theme_link_color;
+}
+.sitemenu_v_search input::-webkit-input-placeholder {
+	color: $theme_topbar_menu_link_color;
+	opacity: .6;
+}
+.sitemenu_vertical_menu_wrapper .sitemenu_fixed_pannel {
+    background: $theme_topbar_background_color;
+}
+
+.sitemenu_panel_theme .menu_item_container_inner {
+    background: $theme_topbar_menu_background_color;
+    max-height: 100%;
+}
+.sitemenu_panel_theme .mobile_submenus.first_level_menuitems {
+    background: rgba(0, 0, 0, 0.04);
+}
+.sitemenu_panel_theme .sm_user_quicklinks ul > li,
+.sitemenu_panel_theme .sitemenu_links > ul > li:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.sitemenu_panel_theme .sitemenu_links > ul > li {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.sitemenu_panel_theme .sitemenu_v_search input,
+.sitemenu_panel_theme .sitemenu_v_search i,
+.sitemenu_panel_theme .sm_quicklink_dropdown a,
+.sitemenu_panel_theme .sitemenu_links li a,
+.sitemenu_panel_theme .sitemenu_links > ul > li ul li a:before,
+.sitemenu_panel_theme .sitemenu_links > ul > li .collapse_icon:before,
+.sitemenu_panel_theme .sitemenu_links > ul > li .expand:before {
+    color: $theme_topbar_menu_link_color !important;
+}
+.sitemenu_panel_theme .sm_quicklink_dropdown a:hover,
+.sitemenu_panel_theme .sitemenu_links li a:hover {
+    color: $theme_link_color !important;
+}
+.sitemenu_panel_theme .sitemenu_links > ul > li.active > a,
+.sitemenu_panel_theme .sitemenu_links > ul > li.active > a:hover {
+    background: $theme_topbar_menu_link_background_color_hover;
+}
+.sitemenu_panel_theme .sitemenu_links > ul > li ul li a {
+    border-left: rgba(0, 0, 0, 0.08) 2px solid;
+}
+[dir="rtl"] .sitemenu_panel_theme .sitemenu_links > ul > li ul li a {
+    border-left: 0;
+    border-right: rgba(0, 0, 0, 0.08) 2px solid;
+}
+.sitemenu_panel_theme .sitemenu_links > ul > li ul li a:after {
+    border-bottom: rgba(0, 0, 0, 0.09) 2px solid;
+}
+.sitemenu_panel_theme .sitemenu_links > ul > li > a:hover,
+.sitemenu_panel_theme .sitemenu_links > ul > li > a:focus,
+.sitemenu_panel_theme .sm_user_quicklinks ul > li > a:hover {
+    background: $theme_topbar_menu_link_background_color_hover;
+}
+.sitemenu_panel_theme .sitemenu_pannel_bottom_toggle {
+    background: rgba(0, 0, 0, 0.1);
+}
+.sitemenu_panel_theme .sitemenu_pannel_bottom_toggle i {
+    color: $theme_topbar_menu_link_color;
+}
+/*====================================*/
+
+/*------Responsive work----------*/
+@media only screen and (max-width:920px){
+	/*Main Menu*/
+	.layout_sitemenu_menu_main,
+	#global_header.fixed .sitemenu_main_menu_wrapper,
+	.layout_page_header .layout_main,
+	.sitemenu_main_menu_wrapper nav { width:100% !important;}
+	/*Footer Menu*/
+	.layout_page_footer .layout_main { width:100% !important;}
+	.layout_sitemenu_menu_footer { text-align:center;}
+	.layout_sitemenu_menu_footer a + div,
+	.layout_sitemenu_menu_footer a + div div.fright { float:none !important;}
+	.layout_page_footer .sitestoreproduct-search-box .form-elements,
+	.layout_page_header .sitestoreproduct-search-box .form-elements { float:none; width:180px; margin:0 auto;}
+}
+@media only screen and (max-width:767px){
+	.layout_page_header .layout_sitemenu_searchbox_sitemenu { display:none;}
+	html #core_menu_mini_menu .verticalScroll { float:none;}
+	.layout_sitemenu_menu_mini #core_menu_mini_menu .verticalScroll {
+		display: none !important;
+	}
+	#core_menu_mini_menu div.seaocore_pulldown_arrow { display:none;}
+	div #core_menu_mini_menu div.seaocore_pulldown_wrapper {width: 100%; margin-top: 55px;}
+	html div #core_menu_mini_menu .currencySymbol div.pulldown_contents_wrapper { margin-left: 0; width: 100% !important;}
+	div #core_mini_settings_updates_pulldown div.seaocore_pulldown_wrapper {margin-left: 0; width: 100%; max-width: 100%;}
+}
+@media only screen and (min-width: 768px){
+	/*#core_menu_mini_menu div.seaocore_pulldown_wrapper {width: 365px; max-width: 365px; margin-left: -165px; margin-top:10px;}*/
+	/*html[dir="rtl"] #core_menu_mini_menu div.seaocore_pulldown_wrapper { margin-right: -327px;}*/
+	div #core_mini_settings_updates_pulldown div.seaocore_pulldown_wrapper { width: 200px; margin-left: -150px;}
+	div #core_mini_settings_updates_pulldown div.seaocore_pulldown_wrapper .seaocore_pulldown_arrow {left: auto; right: 20px;}
+}
+
+
+/* UPGRADE ISSUES FIXES */
+.notifications li span.notification_item_general.aaf_update_pulldown {max-width: 90%;}
+
+.notifications li{
+    position: relative;
+}
+
+.notifications li.notifications_unread {
+    display: flex;
+}
+
+
+.rmv_notification span{
+    border-width: 1px;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 50px;
+    display: inline-block;
+    background: $theme_list_background_color;
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 99;
+    cursor: pointer;
+    box-shadow: -1px 2px 5px 0px rgba(102,102,102,0.25);
+}
+.rmv_notification span.showdropdown + div {
+     display: block !important
+}
+
+.rmv_notification span + div span{
+    width: 85%;
+    position: absolute;
+    left: 10px;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 50px;
+    display: inline-block;
+    background: $theme_list_background_color;
+    top: 0;
+    cursor: pointer;
+    box-shadow:-1px 2px 5px 0px rgba(102,102,102,0.25);
+    z-index: 99;
+    color: $theme_font_color;
+}
+.rmv_notification span + div span i{margin-right:8px; display: inline !important}
+
+
+.rmv_notification span + div span:before {
+    content: "";
+    border-left: 8px solid $theme_list_background_color;
+    border-bottom: 8px solid transparent;
+    border-top: 8px solid transparent;
+    position: absolute;
+    right: -8px;
+    top: 8px;
+    -webkit-box-shadow: 0 0 20px 0 rgb(44 101 144 / 10%);
+    box-shadow: 0 0 20px 0 rgb(44 101 144 / 10%);
+    box-shadow: 1px 0px 7px 0px rgb(0 0 0 / 10%);
+}
+
+.notifications li .rmv_notification{opacity:0}
+
+.notifications li:hover .rmv_notification {
+    opacity: 1;
+}

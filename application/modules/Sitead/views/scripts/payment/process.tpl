@@ -1,0 +1,49 @@
+<?php
+/**
+ * SocialEngine
+ *
+ * @category   Application_Extensions 
+ * @package    Sitead
+ * @copyright  Copyright 2009-2011 BigStep Technologies Pvt. Ltd.
+ * @license    http://www.socialengineaddons.com/license/
+ * @version    $Id: process.tpl  2011-02-16 9:40:21Z SocialEngineAddOns $
+ * @author     SocialEngineAddOns
+ */
+?>
+<?php if(method_exists($this->gateway->getPlugin(),'getGatewayUserForm')): ?>
+  <?php 
+    $form = $this->gateway->getPlugin()->getGatewayUserForm();
+    $form->setAction($this->returnUrl);
+    echo $form->render();
+  ?>
+  <?php if($form->getSettings()['receipt']): ?>
+  <script type="text/javascript">
+    window.addEventListener('load', function(){
+      document.getElementById('file').setAttribute('required',true);
+    });
+  </script>
+  <?php endif; ?>
+<?php else: ?>
+<div>
+  <h2> <?php echo $this->translate("Processing Payment")?></h2>
+	<div>
+	  <center><img src="<?php echo $this->layout()->staticBaseUrl ?>application/modules/Sitead/externals/images/process.gif" /></center>
+	</div>
+	<div id="LoadingImage" style="text-align:center;margin-top:15px;font-size:17px;">  
+	  <?php echo $this->translate("Processing Request. Please wait .....")?>
+	</div>
+</div>
+<script type="text/javascript">
+  function jsonToQueryString(json) {
+    return '?' + 
+      Object.keys(json).map(function(key) {
+        return encodeURIComponent(key) + '=' + encodeURIComponent(json[key]);
+    }).join('&');
+  }
+  scriptJquery(window).load(function() {
+    var url = '<?php echo $this->transactionUrl ?>';
+    var data = <?php echo Zend_Json::encode($this->transactionData) ?>;
+    window.location.href= url + jsonToQueryString(data);
+  });
+</script>
+<?php endif;?>

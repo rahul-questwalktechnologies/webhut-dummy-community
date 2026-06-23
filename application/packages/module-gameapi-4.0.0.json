@@ -1,0 +1,442 @@
+{
+  "type": "module",
+  "name": "gameapi",
+  "version": "4.0.0",
+  "revision": null,
+  "path": "application\/modules\/Gameapi",
+  "repository": null,
+  "sku": null,
+  "date": "Fri, 26 Apr 2024 10:03:23 +0000",
+  "title": "Gameapi",
+  "description": "Game Api",
+  "thumb": null,
+  "developer": null,
+  "authors": [
+    "Echoit"
+  ],
+  "meta": {
+    "date": "Fri, 26 Apr 2024 10:03:23 +0000",
+    "title": "Gameapi",
+    "description": "Game Api",
+    "developer": null,
+    "authors": [
+      "Echoit"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": null,
+    "class": "Engine_Package_Installer_Module",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Gameapi": {
+      "type": "directory",
+      "path": "application\/modules\/Gameapi",
+      "structure": [
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 512,
+          "sha1": "336102550c1e7e2154a6a06ebd1f50d0289a47f4"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 86,
+          "sha1": "327c13773cab8fb9661ffc7453a1fec4f3b2640b"
+        },
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/ApiController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 42032,
+          "sha1": "03fbc749cd2febc8cfb910d89fe9b0aa52998df9"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/images\/DummyPrize1",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/DummyPrize1\/baseballbat-removebg-preview.png",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 186415,
+          "sha1": "11f8f1f80491f902afe12c4b6cf851ccf3a6b887"
+        },
+        {
+          "path": "externals\/images\/DummyPrize2",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/DummyPrize3",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/Screenshot (22).png",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 299855,
+          "sha1": "4a4e3dbdb7159a62ef7042bdb3091119cf3b1ac2"
+        },
+        {
+          "path": "externals\/images\/Screenshot (23).png",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 186415,
+          "sha1": "11f8f1f80491f902afe12c4b6cf851ccf3a6b887"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Admininfo.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 532,
+          "sha1": "8db8de6f647a0062169ae3db71e13e5104eebe85"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/DbTable\/Admininfos.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 762,
+          "sha1": "0016569aa83dabf226ac2158d9514ffc6815caf3"
+        },
+        {
+          "path": "Model\/DbTable\/Managedefaultkeys.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 780,
+          "sha1": "a8b0673410fe3b3b01f3c4f1849cbbb68d605d56"
+        },
+        {
+          "path": "Model\/DbTable\/Managemysteryboxs.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 783,
+          "sha1": "37bbbcc6c52e35613ad4f0a29520ee1f8763233d"
+        },
+        {
+          "path": "Model\/DbTable\/Manageuserkeys.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 619,
+          "sha1": "78ae5be3f780d3bf91e76498aeaa4587f61608c0"
+        },
+        {
+          "path": "Model\/DbTable\/Playerreviews.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 755,
+          "sha1": "278fc0e3304ff301609082876f4c9389544e4288"
+        },
+        {
+          "path": "Model\/DbTable\/Prizeinfos.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 846,
+          "sha1": "4f7037c54462c176b20112860a0cc5095ce0b9e0"
+        },
+        {
+          "path": "Model\/DbTable\/Stockinfos.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 762,
+          "sha1": "b9d1f03aaa70e0fb8682bd40c5c63ad20c15a29f"
+        },
+        {
+          "path": "Model\/DbTable\/Usergameinfos.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 1055,
+          "sha1": "fab3483567b98cc66d1f7310833eeb5f3baded40"
+        },
+        {
+          "path": "Model\/Managemysterybox.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 539,
+          "sha1": "f6b6fb5f050291036044e49cda202f1c07fc2c48"
+        },
+        {
+          "path": "Model\/Manageuserkey.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 536,
+          "sha1": "65ae197c7c69f7dd5ba7212f78978d912748ef3c"
+        },
+        {
+          "path": "Model\/Mangedefaultkey.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 539,
+          "sha1": "c031b0ca7286023547a5f16051492db3e729be3b"
+        },
+        {
+          "path": "Model\/Playerreview.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 535,
+          "sha1": "709296be9987919f83053587e785daba882afc32"
+        },
+        {
+          "path": "Model\/Prizeinfo.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 533,
+          "sha1": "033d140ab30c4da65eb00792e140045a1d58aea5"
+        },
+        {
+          "path": "Model\/Stockinfo.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 532,
+          "sha1": "576da1c74a9c9b83749d2a956143265ab1816902"
+        },
+        {
+          "path": "Model\/Usergameinfo.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 539,
+          "sha1": "ca728184e39b603550edc77a7ea7a679af8759d8"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 770,
+          "sha1": "12f9ebbc7ceb808e77ada92dc3467b7193940dd0"
+        },
+        {
+          "path": "settings\/my-install.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 170,
+          "sha1": "1a674531cf36db86f4229e7e6cab42892753f781"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/api",
+          "dir": true,
+          "file": false,
+          "perms": "0777",
+          "size": 0,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/api\/stockinfo.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0666",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        }
+      ]
+    },
+    "application\/languages\/en\/gameapi.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/gameapi.csv",
+      "structure": {
+        "path": "gameapi.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0666",
+        "size": 0,
+        "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+      }
+    }
+  }
+}

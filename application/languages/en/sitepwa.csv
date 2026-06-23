@@ -1,0 +1,55 @@
+
+# User
+"mobilepagetitle-user-home-index";"Member Home Page"
+"mobilepagetitle-user-browse-index";"Browse Members"
+"mobilepagetitle-core-index-index";""
+
+#Album
+"mobilepagetitle-album-upload-index";"Add New Photos"
+"mobilepagetitle-album-browse-index";"Browse Albums"
+"mobilepagetitle-album-manage-index";"My Albums"
+"mobilepagetitle-album-editphotos-album";"Manage Photos"
+"mobilepagetitle-album-edit-album";"Edit Settings"
+
+# Blog
+"mobilepagetitle-blog-index-index";"Browse Entries"
+"mobilepagetitle-blog-manage-index";"My Entries"
+"mobilepagetitle-blog-create-index";"Write New Entry"
+"mobilepagetitle-blog-view-index";"Blog"
+"mobilepagetitle-blog-edit-index";"Edit Blog"
+
+#Group
+"mobilepagetitle-group-browse-index";"Browse Groups"
+"mobilepagetitle-group-manage-index";"My Groups"
+"mobilepagetitle-group-create-index";"Create New Group"
+"mobilepagetitle-group-edit-group";"Edit Event"
+
+#Event
+"mobilepagetitle-event-browse-index";"Browse Events"
+"mobilepagetitle-event-manage-index";"My Events"
+"mobilepagetitle-event-create-index";"Create New Event"
+
+#Video
+"mobilepagetitle-video-browse-index";"Browse Videos"
+"mobilepagetitle-video-manage-index";"My Videos"
+"mobilepagetitle-video-create-index";"Post New video"
+"mobilepagetitle-video-edit-index";"Edit Video"
+
+#Message
+"mobilepagetitle-messages-inbox-messages";"Inbox"
+"mobilepagetitle-messages-outbox-messages";"Sent Messages"
+"mobilepagetitle-messages-compose-messages";"Compose Message"
+
+#Notifications
+"mobilepagetitle-activity-index-notifications";"Notifications"
+
+#search
+"mobilepagetitle-core-index-search";"Search"
+
+#settings
+"mobilepagetitle-user-general-settings";"Settings"
+"mobilepagetitle-user-privacy-settings";"Privacy"
+"mobilepagetitle-user-notifications-settings";"Notifications"
+"mobilepagetitle-user-password-settings";"Change Password"
+"mobilepagetitle-user-delete-settings";"Delete User"
+"mobilepagetitle-user-network-settings";"Network Setting"

@@ -1,0 +1,759 @@
+/* $Id:main.css 2010-08-17 9:40:21Z SocialEngineAddOns Copyright 2009-2010 BigStep Technologies Pvt. Ltd. $ */
+
+/* NOTIFICATION TYPE ICONS */
+.icon_int_suggestion::before {
+	content:"\\f074";
+}
+.member_suggest_friend::before {
+	content:"\\f0eb";
+}
+.notification_type_group_suggestion::before {
+	content:"\\f0c0";
+}
+
+.notification_type_siteevent_suggestion::before {
+	content:"\\f073";
+}
+
+.notification_type_sitestoreproduct_suggestion::before {
+	content:"\\f291";
+}
+.notification_type_sitestore_suggestion::before {
+	content:"\\f07a";
+}
+.notification_type_page_album_suggestion::before,.notification_type_page_report_suggestion::before, .notification_type_album_suggestion::before, .notification_type_business_album_suggestion::before, .notification_type_group_album_suggestion::before {
+	content:"\\f03e";
+}
+.notification_type_blog_suggestion::before {
+	content:"\\f0f6";
+}
+.notification_type_page_event_suggestion::before, .notification_type_event_suggestion::before, .notification_type_business_event_suggestion::before, .notification_type_group_event_suggestion::before {
+	content:"\\f073";
+}
+.notification_type_classified_suggestion::before {
+	content:"\\f1ea";
+}
+.notification_type_page_video_suggestion::before, .notification_type_video_suggestion::before, .notification_type_business_video_suggestion::before, .notification_type_group_video_suggestion::before {
+	content:"\\f03d";
+}
+.notification_type_page_music_suggestion::before, .notification_type_music_suggestion::before, .notification_type_business_music_suggestion::before, .notification_type_group_music_suggestion::before {
+	content:"\\f001";
+}
+.notification_type_page_offer_suggestion::before, .notification_type_business_offer_suggestion::before, .notification_type_group_offer_suggestion::before {
+	content:"\\f02b";
+}
+.notification_type_recipe_suggestion::before {
+	content:"\\f0f5";
+}
+.notification_type_picture_suggestion::before {
+	content:"\\f03e";
+}
+.notification_type_friend_suggestion::before {
+	content:"\\f0eb";
+}
+.notification_type_page_poll_suggestion::before, .notification_type_poll_suggestion::before, .notification_type_business_poll_suggestion::before, .notification_type_group_poll_suggestion::before {
+	content:"\\f080";
+}
+.notification_type_forum_suggestion::before {
+	content:"\\f086";
+}
+.notification_type_siteforum_suggestion::before {
+	content:"\\f086";
+}
+
+.notification_type_page_document_suggestion::before, .notification_type_document_suggestion::before, .notification_type_business_document_suggestion::before, .notification_type_group_document_suggestion::before {
+	content:"\\f0f6";
+}
+.notification_type_listing_suggestion::before {
+	content:"\\f0ca";
+}
+.notification_type_page_suggestion::before, .notification_type_business_suggestion::before, .notification_type_group_suggestion::before {
+	content:"\\f15c";
+}
+.notification_type_page_note_suggestion::before, .notification_type_business_note_suggestion::before, .notification_type_group_note_suggestion::before {
+	content:"\\f24a";
+}
+.notification_type_page_review_suggestion::before, .notification_type_business_review_suggestion::before, .notification_type_group_review_suggestion::before {
+	content:"\\f040";
+}
+.notification_type_document_popup_suggestion::before, .icon_list_friend_suggestion::before, .icon_recipe_friend_suggestion::before, .recipe_suggest_friend::before, .icon_suggestion::before{
+  content:"\\f0eb";
+}
+.suggestion_find_friend::before {content: "\\f0c0";}
+.suggestion_explore_suggestion::before {content: "\\f002";}
+.suggestion_friend_profile::before {content: "\\f0c0";}
+.notification_type_list_suggestion::before { content: "\\f0eb"; }
+.member_suggest_friend {background-image: none !important;}
+
+/* SUGGESTION WIDGETS */
+.layout_Suggestion_suggestion_link{
+	margin-bottom:15px;
+}
+.layout_Suggestion_suggestion_friend,
+.layout_Suggestion_explore_friend{
+	clear:both;
+}
+.generic_suggestion_widget{
+	+foreground;
+	+rounded;
+	padding:5px;
+	margin-bottom:15px;
+	overflow:hidden;
+}
+.dark_mode .generic_suggestion_widget {
+	background-color: #505050;
+	border-color: #666666;
+}
+.generic_suggestion_widget div.loader_text{
+	height:50px;
+	color:$theme_font_color_light;
+}
+.generic_suggestion_widget img.loader{
+	margin:15px 0;
+}
+.suggest_cancel{
+	float:right;
+	display:none;
+	position:absolute;
+	right:0;
+	top:3px;
+}
+html[dir="rtl"] .suggest_cancel{
+	float:left;
+	left:0;
+}
+.suggest_cancel:before {
+	content: "\\f00d";
+	font-family: 'Font Awesome 5 Free';
+	font-weight: 900;
+	/*color: #fff;*/
+}
+.suggestion_list:hover .suggest_cancel{
+	display:block;
+}
+.generic_suggestion_widget .suggestion_view_all {
+	overflow:hidden;
+}
+.generic_suggestion_widget .suggestion_view_all a{
+	float:right;
+	font-size:11px;
+	font-weight:bold;
+}
+html[dir="rtl"] .generic_suggestion_widget .suggestion_view_all a{
+	float:left;
+}
+.generic_suggestion_widget .tip > span{
+	margin-bottom:0 !important;
+}
+.suggestion_list{
+	padding:5px 0;
+	clear:both;
+}
+.suggestion_list .item_photo{
+	float:left;
+	margin-right:6px;
+}
+html[dir="rtl"] .suggestion_list .item_photo{
+	float:right;
+	margin-left:6px;
+	margin-right:0;
+}
+.suggestion_list .item_photo img{
+	width:48px;
+	height:48px;
+}
+.suggestion_list .item_details {
+	overflow:hidden;
+	position:relative;
+}
+.suggestion_list .item_details  .item_title{
+	padding-right:10px;
+	font-weight:bold;
+	overflow:hidden;
+}
+html[dir="rtl"] .suggestion_list .item_details  .item_title{
+	padding-left:10px;
+	padding-right:0;
+}
+.suggestion_list .item_details .item_stats{
+	margin:3px 0;
+}
+.suggestion_list .item_details .item_stats,
+.suggestion_list .item_details .item_stats div{
+	color:$theme_font_color_light;
+	font-size:11px;
+}
+.suggestion_list .item_details .item_stats .confirm_tip{
+	font-weight:bold;
+}
+.suggestion_list .item_details .item_stats .buttonlink{
+	line-height:16px;
+}
+/* EXPLORE SUGGESTION */
+.generic_suggestion_explore{
+  margin: 1% 2%;
+  width: 45%;
+  display: inline-block;
+  vertical-align: top;
+}
+.layout_Suggestion_suggestion_friend .generic_suggestion_explore{
+	height:60px;
+}
+.suggestion_invite_userlist {
+	display:block;
+	padding-top:10px;
+	border-bottom-width:1px;
+	overflow:hidden;
+	clear:both;
+}
+.generic_suggestion_find{
+	margin-top:10px;
+}
+.generic_suggestion_find .generic_suggestion_explore{
+	float:left;
+	margin:1%;
+	width:30%;
+	height:90px;
+}
+html[dir="rtl"] .generic_suggestion_explore, html[dir="rtl"] .generic_suggestion_find .generic_suggestion_explore{
+	margin-left:20px;
+	margin-right:0;
+	float:right;
+}
+/*VIEW SUGGESTION LIST*/
+.suggestion_view_list {
+	overflow:auto;
+	border-top-width:1px;
+	padding:10px 5px;
+}
+.suggestion_view_list .item_photo{
+	float:left;
+	width:120px;
+	margin-right:10px;
+}
+html[dir="rtl"] .suggestion_view_list .item_photo{
+	float:right;
+	margin-left:10px;
+	margin-right:0;
+}
+.suggestion_view_list .item_photo img{
+	max-width:120px;
+}
+.suggestion_view_list .item_details{
+	overflow:hidden;
+}
+.suggestion_view_list .item_details div.title{
+	font-size:12px;
+	overflow:hidden;
+	font-weight:bold;
+}
+.suggestion_view_list .item_details .description {
+	margin-top:5px;
+	line-height:18px;
+}
+.suggestion_view_list .item_details .description,
+.suggestion_view_list .item_details .description div{
+	font-size:11px;
+	font-weight:normal;
+	color:$theme_font_color_light;
+}
+.suggestion_view_list .item_details .item_buttons{
+	float:left;
+	margin-top:15px;
+}
+.suggestion_view_list .item_details .item_buttons a{
+	+rounded;
+	padding:5px;
+	font-weight:bold;
+	border:none;
+	background-color:$theme_button_background_color;
+	border:1px solid $theme_button_border_color;
+	color:$theme_button_font_color;
+	background-image:url(~/application/modules/Seaocore/externals/images/buttonbg.png);
+	background-repeat:repeat-x;
+	background-position:0px 1px;
+	display:inline-block;
+}
+.suggestion_view_list .item_details .item_buttons a.disabled{
+	background-color:#868686;
+}
+.suggestion_view_list .item_details .item_buttons a.disabled:hover, .suggestion_view_list .item_details .item_buttons a:hover {
+	background-color:$theme_button_background_color_hover;
+	cursor:pointer;
+	text-decoration:none;
+}
+.suggestion_view_list .item_details .item_buttons a.link{
+	background:none;
+	color:$theme_link_color;
+	text-decoration:$theme_link_decoration;
+	border:none;
+}
+.suggestion_view_list .item_details .item_buttons a.link:hover{
+	color:$theme_link_color_hover;
+	text-decoration:$theme_link_decoration_hover;
+}
+.suggestion_view_list .view_all{
+	float:right;
+	margin-right:15px;
+	font-size:12px;
+	font-weight:bold;
+}
+html[dir="rtl"] .suggestion_view_list .view_all{
+	float:left;
+	margin-right:0;
+	margin-left:15px;
+}
+.suggestions_heading{
+	font-size:13px;
+	font-weight:bold;
+	width:100%;
+	float:left;
+	padding:5px 0;
+	margin-top:10px;
+}
+html[dir="rtl"] .suggestions_heading{
+	float:right;
+}
+/* SUGGESTION UPDATED */
+.sugg-friend-sub-detail{
+	font-size:12px;
+	float:left;
+	margin-bottom:10px;
+	width:100%;
+}
+html[dir="rtl"] .sugg-friend-sub-detail{
+	float:right;
+}
+.suggestions-newupdate{
+	border-bottom-width:1px;
+	padding-bottom:10px;
+}
+.suggestions-newupdate span{
+	float:left;
+	padding-top:5px;
+	padding-left:5px;
+}
+html[dir="rtl"] .suggestions-newupdate span{
+	float:right;
+}
+span.button{
+	margin:0;
+	padding:0;
+}
+span.button a, a.button{
+	+rounded;
+	padding:6px 8px;
+	font-weight:bold !important;
+	border:none;
+	background-color:$theme_button_background_color;
+	border:1px solid $theme_button_border_color;
+	color:$theme_button_font_color !important;
+	/*background-image:url(~/application/modules/Seaocore/externals/images/buttonbg.png);
+	background-repeat:repeat-x;
+	background-position:0px 1px;*/
+}
+span.button a:hover, a.button:hover{
+	background-color:$theme_button_background_color_hover;
+	cursor:pointer;
+	text-decoration:none;
+	color:$theme_button_font_color;
+}
+ul.requests > li > div > div + div > a.button, ul.requests > li > div > div + div > span.button{
+	font-size:.8em;
+}
+.ajex-suggestion{
+	float:left;
+	width:45%;
+	height:60px;
+	margin:5px;
+}
+html[dir="rtl"] .ajex-suggestion{
+	float:right;
+}
+.ajex-suggestion .thumb-img{
+	float:left;
+	margin-right:10px;
+}
+html[dir="rtl"] .ajex-suggestion .thumb-img{
+	float:right;
+	margin-left:10px;
+	margin-right:0;
+}
+/* PHOTO UPLOAD FORM */
+#profileform .form-label, #profileform .form-element{
+	float:none;
+	clear:both;
+	text-align:left;
+}
+#profileform .form-label{
+	margin-bottom:4px;
+}
+#profileform #preview-thumbnail img{
+	margin-right:5px;
+	font-size:0px;
+	line-height:0px;
+}
+html[dir="rtl"] #profileform #preview-thumbnail img{
+	margin-left:5px;
+	margin-right:0;
+}
+#profileform #preview-thumbnail img{
+	position:relative;
+	display:block;
+	visibility:visible;
+	opacity:1;
+	float:left;
+	overflow:hidden;
+}
+#profileform #done-wrapper div{
+	margin:0px;
+	padding:0px;
+}
+.suggestion_inviter{
+	clear:both;
+	float:left;
+	width:100%;
+	padding:10px 0;
+	border-bottom-width:1px;
+}
+.suggestion_inviter .page-heading{
+	font-weight:bold;
+	font-size:14px;
+	padding:5px 0;
+}
+.suggestion_inviter .page-des {
+ color:$theme_font_color_light;
+	font-size:11px;
+}
+.suggestion_inviter .header {
+	width:100%;
+	display: flex;
+	justify-content: space-between;
+	padding: 15px;
+	box-sizing: border-box;
+	align-items: center;
+	background-color: #f1f1f1;
+}
+.suggestion_inviter .header .title {
+	font-weight:bold;
+	display: inline-block;
+}
+.suggestion_inviter .header .title img {
+	float:left;
+	margin-right:5px;
+}
+html[dir="rtl"] #profileform #preview-thumbnail img, 
+html[dir="rtl"] .suggestion_inviter,
+html[dir="rtl"] .suggestion_inviter .header,
+html[dir="rtl"] .suggestion_inviter .header .title,
+html[dir="rtl"] .suggestion_inviter .header .title img{
+	float:right;
+}
+html[dir="rtl"] .suggestion_inviter .header .title img{
+	margin-left:6px;
+	margin-right:0;
+}
+.suggestion_inviter .header .webmail-options {
+	display: inline-block;
+	font-size:11px;
+	width:100%;
+	max-width: 250px;
+}
+html[dir="rtl"] .suggestion_inviter .header .webmail-options{
+	float:left;
+}
+.suggestion_inviter .header .webmail-options .icons {
+	float:left;
+	margin-top:3px;
+}
+.suggestion_inviter .header .webmail-options .icons a {
+	margin:0 2px;
+	float:left;
+}
+.suggestion_inviter .sub-title {
+	clear:left;
+	margin:10px 0 0 10px;
+	float:left;
+	font-size:11px;
+	font-weight:bold;
+}
+.suggestion_inviter .sub-txt {
+	clear:left;
+	margin:10px 0 0 10px;
+	float:left;
+	font-size:11px;
+	color:$theme_font_color_light;
+	line-height:20px;
+}
+.suggestion_inviter .webacc-logos {
+	clear:both;
+	margin-top:10px;
+	display: flex;
+	width: 100%;
+	justify-content: space-between;
+	padding: 15px;
+	box-sizing: border-box;
+	align-items: center;
+}
+.suggestion_inviter .webacc-logos .webacc-logos-img{
+	width:100%;
+	display: inline-block;
+	padding: 15px;
+	box-sizing: border-box;
+	box-shadow: rgba(0, 0, 0, 0.05) 0 15px 20px;
+	max-width: 200px;
+	text-align: center;
+}
+html[dir="rtl"] .suggestion_inviter .header .webmail-options .icons,
+html[dir="rtl"] .suggestion_inviter .header .webmail-options .icons a,
+html[dir="rtl"] .suggestion_inviter .sub-title,
+html[dir="rtl"] .suggestion_inviter .webacc-logos,
+html[dir="rtl"] .suggestion_inviter .webacc-logos .webacc-logos-img{
+	float:right;
+}
+html[dir="rtl"] .suggestion_inviter .sub-title,
+html[dir="rtl"] .suggestion_inviter .sub-txt{
+	margin:10px 10px 0 0;
+}
+.suggestion_inviter .upload-contact-file {
+	clear:both;
+	margin-top:10px;
+	float:left;
+	margin-left:10px;
+}
+html[dir="rtl"] .suggestion_inviter .upload-contact-file{
+	float:right;
+	margin-right:10px;
+	margin-left:0;
+}
+.suggestion_inviter .upload-contact-file .op-cat {
+	float:left;
+	margin-right:10px;
+}
+html[dir="rtl"] .suggestion_inviter .upload-contact-file .op-cat{
+	float:right;
+	margin-left:10px;
+	margin-right:0;
+}
+.suggestion_inviter .upload-contact-file .op-field {
+	float:left;
+}
+html[dir="rtl"] .suggestion_inviter .upload-contact-file .op-field{
+	float:right;
+}
+.suggestion_inviter .upload-contact-file .op-field span {
+	font-size:11px;
+	color:$theme_font_color_light;
+}
+.suggestion_inviter .help-link {
+	display: inline-block;
+	margin-top:10px;
+	font-size:11px;
+}
+html[dir="rtl"] .suggestion_inviter .help-link {
+	float:left;
+}
+.suggestion_inviter .people-search {
+	float:left;
+	margin:10px 0 0 20px;
+}
+html[dir="rtl"] .suggestion_inviter .people-search{
+	float:right;
+	margin:10px 20px 0 0;
+}
+.suggestion-help-popup {
+	height:350px;
+	overflow:auto;
+	width:460px;
+	margin-bottom:15px;
+}
+.suggestion-help-popup li a {
+ color:$theme_link_color !important;
+}
+.suggestion-help-popup li {
+	padding:11px 0;
+	list-style:none;
+}
+.suggestion-help-popup li ul {
+	padding:0 10px;
+	list-style:none;
+}
+.suggestion-help-popup li ul li {
+	font-size:11px;
+	padding:2px 0;
+}
+.suggestion-mail-supported img {
+	float:left;
+	margin-right:10px;
+	vertical-align:middle;
+	margin-top:5px;
+}
+html[dir="rtl"] .suggestion-mail-supported img{
+	float:right;
+	margin-left:10px;
+	margin-right:0;
+}
+/* SITE INTRODUCTION POPUP */
+.sugg_newuser{
+	margin:0 !important;
+	float:left;
+	max-height:400px;
+	overflow:auto;
+	padding:10px 2px 10px 6px !important;
+	width:430px !important;
+}
+html[dir="rtl"] .sugg_newuser{
+	float:left;
+	padding:10px 6px 10px 2px !important;
+}
+.sugg_newuser p{
+	float:left;
+	font-size:12px;
+	line-height:1.5em;
+	text-align:left;
+}
+html[dir="rtl"] .sugg_newuser p{
+	float:right;
+}
+.sugg_newuser div {
+	margin:0px !important;
+}
+/* PHOTO SUGGESTION */
+.suggestion-profile-image{
+	margin:15px 0 0 15px;
+}
+html[dir="rtl"] .suggestion-profile-image{
+	margin:15px 15px 0 0;
+}
+.suggestion-profile-image .global_form > div > div{
+	-moz-border-radius:0 0 0 0;
+	background-color:#F4F9FB;
+	border:0 none;
+	padding:0;
+}
+.suggestion-profile-image h4{
+	margin-bottom:10px;
+	font-size:13px;
+	font-weight:bold;
+}
+/* SUGGESTION LINK */
+#sugg_display_link_album{
+	float:left;
+}
+html[dir="rtl"] #sugg_display_link_album{
+	float:right;
+}
+#sugg_display_link_album a{
+	top:0px;
+	font-weight:bold;
+}
+#user_sugg_link_album {
+	margin-bottom:10px;
+}
+#sugg_display_link_music{
+	font-weight:bold;
+}
+#sugg_display_link_forum{
+	font-weight:bold;
+	float:right;
+	margin-left:15px;
+}
+html[dir="rtl"] #sugg_display_link_forum{
+	float:left;
+}
+#sugg_display_link_forum a{
+	display:inline-block;
+	font-size:0.8em;
+	line-height:16px;
+	font-weight:normal;
+}
+#sugg_display_link_music a, #user_sugg_link_album a, #sugg_display_link_album a {
+	display:inline-block;
+	font-weight:normal;
+}
+#sugg_display_link_forum a::before, #sugg_display_link_music a::before, #user_sugg_link_album a::before, #sugg_display_link_album a::before, .icon_blog_friend_suggestion::before, .icon_page_friend_suggestion::before, .icon_review_friend_suggestion::before, .icon_classified_friend_suggestion::before, .icon_business_friend_suggestion::before, .icon_group_friend_suggestion::before {
+	content:"\\f0eb";
+	font-family: 'Font Awesome 5 Free','fontawesome';
+	margin-right: 6px;
+}
+#sugg_display_link_poll,
+#sugg_display_link_video,
+#sugg_display_link_classified{
+	float:left;
+	margin-right:5px;
+}
+html[dir="rtl"] #sugg_display_link_poll,
+html[dir="rtl"] #sugg_display_link_video,
+html[dir="rtl"] #sugg_display_link_classified{
+	float:left;
+	margin-right:0px;
+	margin-left:5px;
+}
+#sugg_display_link_poll a, 
+#sugg_display_link_classified a,
+#sugg_display_link_video a {
+	font-weight:bold;
+}
+.suggestion_signup_invite {
+	float:left;
+}
+html[dir="rtl"] .suggestion_signup_invite{
+	float:right;
+}
+.suggestion_signup_invite .global_form > div > div > h3 + p{
+	max-width:450px;
+}
+/*Suggestion Signup step*/
+.suggestion_signup_invite .global_form, .suggestion_signup_invite .global_form > div, .suggestion_signup_invite .global_form > div > div {
+	background:none !important;
+	border:none !important;
+	border-radius:0px !important;
+	padding:0!important;
+}
+.suggestion-signup-step {
+	padding:0px !important;
+	border-bottom:none !important;
+}
+.suggestion_signup_des {
+	margin-top:2px;
+	max-width:550px !important;
+	padding:2px;
+}
+.findfriend_block_title{
+	font-weight:bold;
+	margin-bottom:5px;
+}
+.findfriend_block_icons{
+	margin-bottom:5px;
+}
+
+/*--Responsive work--*/
+@media only screen and (max-width: 920px) {
+	.suggestion_inviter input[type="text"]{margin-bottom:5px;}
+}
+@media only screen and (max-width: 600px) {
+	.suggestion_inviter .webacc-logos {width:100%;}
+	/* SITE INTRODUCTION POPUP */
+	.sugg_newuser{width:97% !important;}
+	/*Suggestion Signup step*/
+	.suggestion_signup_des { max-width:100% !important;}
+	/* EXPLORE SUGGESTION */
+	.generic_suggestion_explore{ margin-right: 0px !important; width: 100% !important;}
+	.generic_suggestion_find .generic_suggestion_explore{ width:50% !important;}
+	html[dir="rtl"] .generic_suggestion_explore, html[dir="rtl"] .generic_suggestion_find .generic_suggestion_explore{ margin-left:0;}
+	/*Add Your Contacts Popup*/
+	div.suggestion-help-popup {width: 100%;}
+	/*Welcome Popup*/
+	.sugg_newuser img {margin: 0 !important;width: 100%;}
+}
+/* PHOTO UPLOAD FORM */
+@media only screen and (max-width: 380px) {
+	.generic_suggestion_find .generic_suggestion_explore{ width:100% !important;}
+	.suggestion_inviter .header .webmail-options {float:left; width:100%;}
+	html[dir="rtl"] .suggestion_inviter .header .webmail-options{float:right;}
+	.suggestion_inviter .header .title{margin-bottom:10px;}
+	.global_form input + label{margin-bottom:5px;}
+	.suggestion_inviter .help-link {margin-top:0;}
+}
+
+ 

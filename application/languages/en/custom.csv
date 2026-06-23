@@ -1,0 +1,19 @@
+"Pages";"Games"
+"CORE_FORM_ADMIN_SETTINGS_PERFORMANCE_FILE_PATH_DESCRIPTION";"This is where the
+temporary files containing the cached data are stored. Folder must be writable
+(chmod 777). This should be a path relative to the base directory where
+community is installed."
+"_EMAIL_NOTIFY_SITEREVIEW_1_SUGGESTION_TITLE";"Product Suggestion"
+"_EMAIL_NOTIFY_SITEREVIEW_1_SUGGESTION_DESCRIPTION";"This email is sent to the member when someone suggest a Product."
+"_EMAIL_NOTIFY_SITEREVIEW_1_SUGGESTION_SUBJECT";"Product Suggestion"
+"_EMAIL_NOTIFY_SITEREVIEW_1_SUGGESTION_BODY";"[header]
+
+      [sender_title] has suggested to you a Product. To view this suggestion please click on: <a href='http://[host][object_link]'>http://[host][object_link]</a>.
+
+      [footer]"
+"ACTIVITY_TYPE_SITEREVIEW_1_SUGGESTION";"When I receive a product suggestion."
+""
+0;"You have a Product suggestion"
+0;"View all Product suggestions"
+0;"This product was suggested by"
+"%s sitereview 1 suggestion";"%s product suggestion";"%s product suggestions"

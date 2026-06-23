@@ -1,0 +1,408 @@
+/* $Id: core.js 2011-02-16 9:40:21Z SocialEngineAddOns Copyright 2009-2011 BigStep Technologies Pvt. Ltd. $ */
+
+.clear {
+	clear:both;
+}
+/* ICONS */
+.cmad_icon_setting {
+	background-image: url(~/application/modules/Sitead/externals/images/admin/settings.png);
+}
+.cmad_icon_package_add {
+	background-image: url(~/application/modules/Sitead/externals/images/admin/package_add.png);
+}
+.cmad_icon_package {
+	background-image: url(~/application/modules/Sitead/externals/images/package_new.png);
+}
+.cmad_icon_create {
+	background-image: url(~/application/modules/Sitead/externals/images/admin/add.png);
+}
+.cmad_icon_help {
+	background-image: url(~/application/modules/Sitead/externals/images/admin/help.png);
+}
+.cmad_icon_back {
+	background-image: url(~/application/modules/Sitead/externals/images/admin/back.png);
+}
+.cmad_admin_vr_table {
+	clear:both;
+	float:left;
+	margin-top:5px;
+	padding-top:5px;
+	width:100%;
+	padding-bottom:20px;
+	margin-bottom:10px;
+	border-top-width:1px;
+}
+.cmad_admin_vr_table table {
+	width:80%;
+}
+.cmad_admin_vr_table table th {
+	padding:5px 10px;
+	text-align:left;
+	font-size:11px;
+	font-weight:normal;
+	color:#999999;
+}
+.cmad_admin_vr_table table td {
+	padding:5px 10px;
+	text-align: left;
+	font-size:11px;
+	color:#333
+}
+.cadva_total_reports {
+	width:100%;
+	clear:both;
+	margin-bottom:15px;
+	overflow:auto;
+	padding-left:5px;
+}
+.cadva_total_reports div {
+	float:left;
+	margin-right:20px;
+	font-size:11px;
+	color:#999;
+}
+.cadva_total_reports div span {
+	font-size:20px;
+	font-weight:bold;
+	color:#555555;
+}
+/*Site Ad Admin table start here*/
+.cmad_admin_table {
+	background-color:#E9F4FA;
+	padding:10px;
+	+rounded(3px);
+	clear:both;
+}
+.cmad_admin_table > div {
+	border:1px solid #D0E2EC;
+	background-color:#fff;
+	padding:5px;
+}
+.cmad_admin_table > div .tip > span {
+	margin:10px !important;
+}
+.cmad_admin_table > div table {
+	width:100%;
+}
+.cmad_admin_table > div table th {
+	border-bottom:1px solid #D0E2EC;
+	background-color:#E9F4FA;
+	padding:5px;
+	text-align:center;
+	font-size:11px;
+	font-weight:bold;
+}
+.cmad_admin_table > div table td {
+	padding:5px;
+	text-align:center;
+	border-bottom:1px solid #eaeaea;
+	font-size:11px;
+}
+.cmad_adst_nav {
+	padding:10px 0;
+}
+.cmad_adst_nav .selected{
+	font-weight:bold;
+}
+/*Site Ad Admin table end here*/
+
+/*ADMIN AUTOSUGGEST START HERE*/
+ul.cmad_admin-autosuggest {
+	position: absolute;
+	padding: 0px;
+	width: 300px;
+	list-style: none;
+	z-index: 50;
+	border: 1px solid #bbb;
+	margin: 0px;
+	list-style: none;
+	cursor: pointer;
+	white-space: nowrap;
+	background: #fff;
+}
+ul.cmad_admin-autosuggest > li {
+	padding: 3px;
+	overflow: hidden;
+}
+ul.cmad_admin-autosuggest > li + li {
+	border-top-width: 1px;
+}
+ul.cmad_admin-autosuggest > li img {
+	width: 25px;
+	height: 25px;
+	display: block;
+	float: left;
+	margin-right: 5px;
+}
+html[dir="rtl"] ul.cmad_admin-autosuggest > li img {
+	float: right;
+	margin-right: 0px;
+	margin-left: 5px;
+}
+ul.cmad_admin-autosuggest > li.autocompleter-selected {
+	background-color: #fff;
+}
+ul.cmad_admin-autosuggest > li.autocompleter-choices {
+	font-size: .8em;
+}
+ul.cmad_admin-autosuggest > li.autocompleter-choices .autocompleter-choice {
+	line-height: 25px;
+}
+ul.cmad_admin-autosuggest > li:hover {
+	background-color: #eee;
+}
+ul.cmad_admin-autosuggest > li span.autocompleter-queried {
+	font-weight: bold;
+}
+ul.cmad_admin-autosuggest .search-working {
+	background-image: none;
+}
+ul.cmad_admin-autosuggest .friendlist {
+	background-image: url(~/application/modules/Sitead/externals/images/admin/friends/list.png);
+	background-repeat: no-repeat;
+	padding-left: 28px;
+	background-position: 5px center;
+}
+html[dir="rtl"] ul.cmad_admin-autosuggest .friendlist {
+	background-position: 99% 50%;
+	padding-left: 0px;
+	padding-right: 28px;
+}
+.tag {
+	+rounded(3px);
+	display: inline-block;
+	background-color: #d3e6ef;
+	font-weight: bold;
+	display: inline-block;
+	float: left;
+	padding: .4em .6em .4em .6em;
+	margin: 0px 10px 5px 0px;
+	font-size: .8em;
+}
+html[dir="rtl"] .tag {
+	float: right;
+	margin: 0px 0px 5px 10px;
+}
+.tag > a {
+	text-decoration: none;
+	padding-left: 6px;
+	text-transform: uppercase;
+}
+html[dir="rtl"] .tag > a {
+	float: left;
+	padding-left: 0px;
+	padding-right: 6px;
+}
+/*ADMIN AUTOSUGGEST END HERE*/
+
+/*TABS START HERE*/
+.sitead_admin_tabs {
+	border: none;
+	background-image: none;
+	margin: 5px 0px 15px 0px;
+  	clear: both;
+	padding: 8px;
+/*	background:#E9F4FA;*/
+	overflow:auto;
+}
+.sitead_admin_tabs ul {
+	margin: 0px;
+	text-align: left;
+	font-weight: bold;
+	padding:0;
+	float:left;
+  	border-bottom: 0;
+  	border: 0;
+}
+.sitead_admin_tabs ul li {
+	padding: 0px;
+	font-size:12px;
+	float:left;
+/*	border: 1px solid #ddd;*/
+	margin-right: 20px;
+/*	background: #fff;*/
+}
+.sitead_admin_tabs ul li.active a {
+	color:var(--theme-link-color);
+	position: relative;
+	padding: 14px 0;
+	float:left;
+	margin:1px;
+  	border-bottom: 4px;
+  	border-style: solid;
+}
+.sitead_admin_tabs ul li a {
+	padding: 14px 0;
+	text-decoration: none;	
+  	color:var(--theme-font-headline-color);
+	border-bottom: 4px;
+	border-style: solid;
+	border-color: transparent;
+	outline: none;
+	font-weight: bold;
+	float:left;
+	margin:1px;
+  	font-size:0.937rem;
+  	transition:0.5s;
+}
+/*.sitead_admin_tabs ul li a:hover {
+	background-color: #fff;
+	color: #444;
+}*/
+/*TABS END HERE*/
+
+/* Site Ad preview start here */
+.admin_cmadpriview {
+	+rounded(5px);
+}
+.cmaddis_preview_wrapper {
+	overflow:hidden;
+}
+.cmaddis_preview_wrapper * {
+	outline:none;
+}
+.cmaddis_preview_wrapper > b {
+	font-weight:bold;
+	line-height:20px;
+	float:left;
+	margin-bottom:5px;
+}
+.cadcp_preview {
+	float:left;
+	background-color:$theme_body_background_color;
+	border:1px solid $theme_border_medium_color;
+	padding:5px;
+	clear:both;
+}
+.cmaddis {
+	clear:both;
+	padding-bottom:10px;
+	padding:3px 5px;
+}
+.cmaddis .cmad_addis {
+	margin-bottom:5px;
+	overflow:hidden;
+}
+.cmaddis * {
+	outline:none;
+	word-wrap: break-word;
+}
+.cmaddis .cmad_addis:hover .cmaddis_title a {
+	text-decoration:underline;
+}
+.cmaddis .cmaddis_title {
+	font-weight:bold;
+	text-align:left;
+	color:$theme_link_color;
+}
+.cmaddis .cmaddis_title a {
+	display:block;
+	overflow:hidden;
+	font-weight:bold;
+}
+.cmaddis .cmaddis_adinfo a {
+	display:block;
+	font-size:11px;
+ color:$theme_font_color_light;
+	overflow:hidden;
+}
+.cmaddis .cmaddis_image a {
+	width:100%;
+	display:block;
+}
+.cmaddis .cmaddis_image img {
+	margin:6px 0 3px;
+}
+.cmaddis .cmaddis_body {
+	font-size:11px;
+}
+.cmaddis .cmaddis_body a {
+	color:$theme_font_color;
+	text-decoration:none;
+}
+.cmaddis_cont {
+	font-size:11px;
+	margin-top:5px;
+	color:#999;
+}
+.cmad_like_button {
+	overflow:auto;
+}
+.cmaddis_cont .cmad_like_button, .cmad_like_button a {
+	clear:both;
+	font-size:11px;
+	outline:none;
+}
+.cmaddis_cont .cmad_like_button i.like_thumbup_icon, .cmad_like_button a i.like_thumbup_icon {
+	height:13px;
+	width:13px;
+	float:left;
+	margin-right:5px;
+	background-image:url(~/application/modules/Sitead/externals/images/thumb-up.png);
+}
+.cmaddis_cont .cmad_like_button span, .cmad_like_button a span {
+	float:left;
+}
+/* Site Ad preview end here */
+
+/*Show tooltip */
+.cmad_show_tooltip {
+ +rounded(3px);
+	display: none;
+	position: absolute;
+	background: #222;
+	color: #fff;
+	text-align: left;
+	padding: 5px;
+	width: 225px;
+	margin-top: 5px;
+	margin-left: 0px;
+	font-weight:normal;
+	font-size:11px !important;
+}
+.cmad_show_tooltip img {
+	margin-top:-13px;
+	position:absolute;
+	left:10px;
+}
+.cmad_show_tooltip_wrapper:hover .cmad_show_tooltip {
+	display: block;
+}
+/*admin packagelist*/
+.admin_table_packagelist th > div {
+	font-weight:bold;
+	float:left;
+	padding:0 5px;
+	white-space:normal;
+	font-size:11px;
+	box-sizing: border-box;
+}
+.admin_table_packagelist td > div {
+	float:left;
+	padding:0 5px;
+	white-space:normal;
+}
+div.admin_table_centered {
+	text-align:center;
+}
+#dummy_sitead_package-label, #dummy_sitead_title-label, #dummy_general_title-label {
+  display: none !important;
+}
+.sitead_admin_tabs ~ div select {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+[id*="global_page_sitead-admin-"] .settings .form-wrapper {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+#profile_base_targeting_others-wrapper {
+	padding: 0px;
+}
+#location_base_targeting_others-wrapper {
+	padding: 0px;
+}
+/*#global_page_sitead-admin-viewad-index .search form > div:last-child {
+	margin-left: 0;
+}*/

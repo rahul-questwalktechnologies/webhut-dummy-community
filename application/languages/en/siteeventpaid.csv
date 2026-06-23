@@ -1,0 +1,128 @@
+"Plugin class not instance of Engine_Payment_Gateway";"Plugin class not instance of Engine_Payment_Gateway"
+"Gateways do not match";"Gateways do not match"
+"There was an error processing your transaction. Please try again later.";"There was an error processing your transaction. Please try again later."
+"Unknown order type for IPN";"Unknown order type for IPN"
+"Unknown or unsupported IPN type, or missing transaction or order ID";"Unknown or unsupported IPN type, or missing transaction or order ID"
+"pending";"pending"
+"Your payment has been cancelled and not been charged. If this is not correct, please try again later.";"Your payment has been cancelled and not been charged. If this is not correct, please try again later."
+"Your payment could not be completed. Please ensure there are sufficient available funds in your account.";"Your payment could not be completed. Please ensure there are sufficient available funds in your account."
+"Your payment has been cancelled and not been charged. If this in not correct, please try again later.";"Your payment has been cancelled and not been charged. If this in not correct, please try again later."
+"The package for your Event has been successfully changed.";"The package for your Event has been successfully changed."
+"Show Profile Fields.";"Show Profile Fields."
+"No Profile Fields.";"No Profile Fields."
+"Hide Profile Fields.";"Hide Profile Fields."
+"%s package found.";"%s package found.";"%s packages found."
+"Price";"Price"
+"Billing Cycle";"Billing Cycle"
+"Billing Duration";"Billing Duration"
+"Duration";"Duration"
+"Featured";"Featured"
+"Sponsored";"Sponsored"
+"Rich Overview";"Rich Overview"
+"Videos";"Videos"
+"Unlimited";"Unlimited"
+"Photos";"Photos"
+"Commission";"Commission"
+"Commission charged for the tickets booked for events of this package.";"Commission charged for the tickets booked for Events of this package."
+"N/A";"N/A"
+"Change Package";"Change Package"
+"Create an Event";"Create an Event"
+"FREE";"FREE"
+"The package has been cancelled.";"The package has been cancelled."
+"There was a problem cancelling the package. The message was: %s";"There was a problem cancelling the package. The message was: %s"
+"Package Details";"Package Details"
+"Change Package?";"Change Package?"
+"Are you sure you want to change package for this Event? Once you change package, all the settings of this Event will be applied according to the new package, including features available, price, etc.";"Are you sure you want to change package for this Event? Once you change package, all the settings of this Event will be applied according to the new package, including features available, price, etc."
+"Change";"Change"
+"Make Payment";"Make Payment"
+"Renew";"Renew"
+"Cancel Package";"Cancel Package"
+"Current Package: ";"Current Package: "
+"Available Packages";"Available Packages"
+"If you want to change the package for your event, please select one package from the below list.";"If you want to change the package for your Event, please select one package from the below list."
+"Note: Once you change package for your event, all the settings of the event will be applied according to the new package, including features available, price, etc.";"Note: Once you change package for your Event, all the settings of the Event will be applied according to the new package, including features available, price, etc."
+"There are no other packages yet.";"There are no other packages yet."
+"Payment Pending";"Payment Pending"
+"Thank you for submitting your payment. Your payment is currently pending - your Event will be activated when we are notified that the payment has completed successfully. Please return to our login page when you receive an email notifying you that the payment has completed.";"Thank you for submitting your payment. Your payment is currently pending - your Event will be activated when we are notified that the payment has completed successfully. Please return to our login page when you receive an email notifying you that the payment has completed."
+"Back to Dashboard Event";"Back to Dashboard Event"
+"Back to My Events";"Back to My Events"
+"Payment Successful";"Payment Successful"
+"Thank you! Your payment for your Event has been completed successfully.";"Thank you! Your payment for your Event has been completed successfully."
+"Continue to Dashboard Event";"Continue to Dashboard Event"
+"Continue to My Events";"Continue to My Events"
+"Payment Failed";"Payment Failed"
+"Our payment processor has notified us that your payment could not be completed successfully. We suggest that you try again with another credit card or funding source.";"Our payment processor has notified us that your payment could not be completed successfully. We suggest that you try again with another credit card or funding source."
+"Your Event is pending payment. You will receive an email when the payment completes.";"Your Event is pending payment. You will receive an email when the payment completes."
+"Order your Event";"Order your Event"
+"You have created an Event that requires payment. You will be taken to a secure checkout area where you can pay for your Event. ";"You have created an Event that requires payment. You will be taken to a secure checkout area where you can pay for your Event. "
+"Your Event requires payment:";"Your Event requires payment:"
+"Please pay a one-time fee to continue:";"Please pay a one-time fee to continue:"
+"Pay with %1$s";"Pay with %1$s"
+"Processing Payment";"Processing Payment"
+"Processing Request. Please wait .....";"Processing Request. Please wait ....."
+"There are currently no enabled payment gateways. Please contact the site admin to get this issue resolved.";"There are currently no enabled payment gateways. Please contact the site admin to get this issue resolved."
+"There are currently no paid packages available of the site. Please upgrade your package.";"There are currently no paid packages available of the site. Please upgrade your package."
+"Create New Event";"Create New Event"
+"Create an event using these quick, easy steps and get going.";"Create an Event using these quick, easy steps and get going."
+"1. Choose an event Package";"1. Choose an Event Package"
+"Select a package that best matches your requirements. Packages differ in terms of prices and features available to events created under them. You can change your package anytime later.";"Select a package that best matches your requirements. Packages differ in terms of prices and features available to Events created under them. You can change your package anytime later."
+"There are no packages yet.";"There are no packages yet."
+"Note: this will attempt to cancel the recurring payment regardless of current package status.";"Note: this will attempt to cancel the recurring payment regardless of current package status.""This is a free Event package. One does not need to pay for creating an Event of this package.";"This is a free Event package. One does not need to pay for creating an Event of this package.""Free Event Package";"Free Event Package"
+"Allowed ticket types (Free or Paid) that you can create for events of this package.";"Allowed ticket types (Free or Paid) that you can create for Events of this package."
+"Ticket Types";"Ticket Types"
+"PAID & FREE";"PAID & FREE"
+"ACTIVITY_CATEGORY_TYPE_SITEEVENTPAID";"Events"
+"Minimum amount for this type of transaction is %s";"Minimum amount for this type of transaction is %s"
+
+# siteeventpaid_payment_package_pending
+"_EMAIL_SITEEVENTPAID_PAYMENT_PACKAGE_PENDING_TITLE";"Event Subscription Pending"
+"_EMAIL_SITEEVENTPAID_PAYMENT_PACKAGE_PENDING_DESCRIPTION";"This is the email that gets sent to a member when their event subscription is pending."
+"_EMAIL_SITEEVENTPAID_PAYMENT_PACKAGE_PENDING_SUBJECT";"Your event subscription is pending."
+"_EMAIL_SITEEVENTPAID_PAYMENT_PACKAGE_PENDING_BODY";"[header]
+
+Thank you for creating event with subscription! Your event subscription is
+pending, awaiting completion of the transaction. Your event will be
+activated soon; we will notify you by email when it is ready.
+Thank you for your patience.
+
+[package_title]
+[package_description]
+[package_terms]
+
+[footer]"
+
+# siteeventpaid_payment_subscription_active
+"_EMAIL_SITEEVENTPAID_PAYMENT_SUBSCRIPTION_ACTIVE_TITLE";"Event Subscription Activated"
+"_EMAIL_SITEEVENTPAID_PAYMENT_SUBSCRIPTION_ACTIVE_DESCRIPTION";"This is the email that gets sent to a member when their event subscription is activated."
+"_EMAIL_SITEEVENTPAID_PAYMENT_SUBSCRIPTION_ACTIVE_SUBJECT";"Your event subscription is now active."
+"_EMAIL_SITEEVENTPAID_PAYMENT_SUBSCRIPTION_ACTIVE_BODY";"[header]
+
+Thank you for creating event with subscription! Your event subscription is now active.
+
+[package_title]
+[package_description]
+[package_terms]
+
+You may follow the link below to view event.
+
+[object_link]
+
+[footer]"
+
+# siteevntpaid_payment_subscription_cancelled
+"_EMAIL_SITEEVENTPAID_PAYMENT_SUBSCRIPTION_CANCELLED_TITLE";"Event Subscription Cancelled"
+"_EMAIL_SITEEVENTPAID_PAYMENT_SUBSCRIPTION_CANCELLED_DESCRIPTION";"This is the email that gets sent to a member when their event subscription is cancelled."
+"_EMAIL_SITEEVENTPAID_PAYMENT_SUBSCRIPTION_CANCELLED_SUBJECT";"Your event subscription has been cancelled."
+"_EMAIL_SITEEVENTPAID_PAYMENT_SUBSCRIPTION_CANCELLED_BODY";"[header]
+
+Your event subscription has been cancelled.
+
+[package_title]
+[package_description]
+[package_terms]
+
+Please follow the link below to renew your event subscription.
+
+[object_link]
+
+[footer]"

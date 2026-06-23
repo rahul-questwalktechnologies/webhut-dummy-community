@@ -1,0 +1,1322 @@
+{
+  "type": "module",
+  "name": "nestedcomment",
+  "version": "6.5.0p1",
+  "revision": null,
+  "path": "application\/modules\/Nestedcomment",
+  "repository": null,
+  "sku": null,
+  "date": "Wed, 27 Dec 2023 12:49:39 +0000",
+  "title": "Advanced Comments Plugin - Nested Comments, Replies, Voting & Attachments",
+  "description": "Advanced Comments Plugin - Nested Comments, Replies, Voting & Attachments",
+  "thumb": "application\/modules\/Nestedcomment\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Wed, 27 Dec 2023 12:49:39 +0000",
+    "title": "Advanced Comments Plugin - Nested Comments, Replies, Voting & Attachments",
+    "description": "Advanced Comments Plugin - Nested Comments, Replies, Voting & Attachments",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Nestedcomment\/settings\/install.php",
+    "class": "Nestedcomment_Installer",
+    "priority": 1900
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Nestedcomment": {
+      "type": "directory",
+      "path": "application\/modules\/Nestedcomment",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/siteapi",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/siteapi\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 158938,
+          "sha1": "ad9ef8f5fb7f4dd3885144bb466c49826819ef47"
+        },
+        {
+          "path": "controllers\/siteapi\/FriendsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14198,
+          "sha1": "a8c0524cd9e561748362b67222aedc451956ecd0"
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 46034,
+          "sha1": "01aaa1f316449b4723c17c38a417d016062a9e05"
+        },
+        {
+          "path": "controllers\/AlbumController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7276,
+          "sha1": "a3fe03ab21abd7ff1377a1b179f820c7e7106f85"
+        },
+        {
+          "path": "controllers\/CommentController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 104320,
+          "sha1": "2a4430002bc5d1f5c6cc8323db2408dec8721cd1"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1538,
+          "sha1": "c07de83cdf2cf24aa07089cf8fc6e77af092b697"
+        },
+        {
+          "path": "controllers\/FriendsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 16540,
+          "sha1": "b5469756c0bdc8170495c542a13d2d4243d87933"
+        },
+        {
+          "path": "controllers\/ReplyController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 53243,
+          "sha1": "fd9c54e06deb849d0d7d067772cffc40ff215059"
+        },
+        {
+          "path": "controllers\/AdminModuleController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17706,
+          "sha1": "9214940957e845410517bb15859c3f30cf478cdd"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8098,
+          "sha1": "abc9329840c194f60dd637afa10c828c87550b92"
+        },
+        {
+          "path": "controllers\/license\/license1.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 31155,
+          "sha1": "b6a9156efec6953c92b53a4614137e8771f76b64"
+        },
+        {
+          "path": "controllers\/license\/widgetSettings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 414,
+          "sha1": "e92d974bba10aefbab09c1638c6dd79ea01388c6"
+        },
+        {
+          "path": "controllers\/license\/license3.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7766,
+          "sha1": "d085e351160399f067a397bb0f45104e46c7a867"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6278,
+          "sha1": "5b2307f4608e2efe3c5444bc6f60353809ef461b"
+        },
+        {
+          "path": "controllers\/LikeController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24262,
+          "sha1": "3e2ccfc8a9ba3bb5d3969ce47375b9aebe628682"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/comments",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/comments\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13288,
+          "sha1": "fd725bf257e40c03d41023746db21f1ec5008f5f"
+        },
+        {
+          "path": "widgets\/comments\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6666,
+          "sha1": "2b6d8f00c2d97518d43b538a570482fd9679d9e6"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/style_nestedcomment.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9307,
+          "sha1": "72c93175342c6e9e46173bb3f42cdd0e943a5ebf"
+        },
+        {
+          "path": "externals\/styles\/mobile.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4959,
+          "sha1": "3c2d4662c377a8278334de1351a3e689f13f05d8"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13526,
+          "sha1": "55097511573a50d13ed08a2b1947ee2fda4aea4e"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/core.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 63419,
+          "sha1": "b8c19036e51561f7a0636da145e22c412eebd45b"
+        },
+        {
+          "path": "externals\/scripts\/like.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3390,
+          "sha1": "2a2b6f4b6e1b91ad47c308a8ebf3b05ef98ebf85"
+        },
+        {
+          "path": "externals\/scripts\/composer_tag.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14277,
+          "sha1": "d5918ec9521ac1711c46ef7cb1247d16fadbaa0e"
+        },
+        {
+          "path": "externals\/scripts\/composer_link.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21783,
+          "sha1": "68ed89a87679a18353502e79e17bd9c7ba3ac615"
+        },
+        {
+          "path": "externals\/scripts\/composer_nested_comment_tag.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14866,
+          "sha1": "7feb691480acd266eb44cecbab95ed23cf307d58"
+        },
+        {
+          "path": "externals\/scripts\/composernestedcomment.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 27203,
+          "sha1": "d2f5dd18435b242f442befb68465960a24c1f13e"
+        },
+        {
+          "path": "externals\/scripts\/composer.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 46042,
+          "sha1": "9f0f56afd20e6fccceb8cf61a5dc341172fcb72b"
+        },
+        {
+          "path": "externals\/scripts\/composer_photo.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8391,
+          "sha1": "1fd2a135d69653c6b05bf5c21a09627532583d7e"
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/scripts\/comment_photo.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14353,
+          "sha1": "4f114a4a3696bc460da4f50b84c6f0a7aea353a5"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/spinner.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1849,
+          "sha1": "dcabdd743fd3e9d7bd5647abeb86e66a3e6f9597"
+        },
+        {
+          "path": "externals\/images\/arrow-down.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15650,
+          "sha1": "bdb42f507675131f208271d9f3447cc112103f6f"
+        },
+        {
+          "path": "externals\/images\/cross.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14770,
+          "sha1": "007bc7bebef991e2cc72b6b2f429803dbfd14b64"
+        },
+        {
+          "path": "externals\/images\/icon",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/icon\/photo-add.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15163,
+          "sha1": "e363bc456449a9e62c26e01a372594899c523275"
+        },
+        {
+          "path": "externals\/images\/icon\/smile-add.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15401,
+          "sha1": "63c7b759b8bfe46f59fa9de6a1a96c425806cb4f"
+        },
+        {
+          "path": "externals\/images\/arrow-up_light.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15656,
+          "sha1": "df853e934a6ab114b0c81641f11d09fa43fd0c03"
+        },
+        {
+          "path": "externals\/images\/like_light.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15805,
+          "sha1": "f7e89c70e3ad739cceedae038546eb9a4496f2e9"
+        },
+        {
+          "path": "externals\/images\/arrow-down_light.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15666,
+          "sha1": "32c59725624d0ce85294cf92ecdf08c8719c5d5d"
+        },
+        {
+          "path": "externals\/images\/like.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15827,
+          "sha1": "2d0d63f776da4d799f64c95526334b9e570f9b3d"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6009,
+          "sha1": "11e4159f96501bf287b4b2c62b18183c2da56846"
+        },
+        {
+          "path": "externals\/images\/arrow-up.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15659,
+          "sha1": "8a9e27a1841a2b30f0e4d41cc50b6fe422573c91"
+        },
+        {
+          "path": "externals\/images\/dislike.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15811,
+          "sha1": "e346296391b3d0b125a636779bbecd9cc4df7766"
+        },
+        {
+          "path": "externals\/images\/dislike_light.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15666,
+          "sha1": "78379b4b76bc2f741d4e31f3d6f37be3e9a6eb71"
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/images\/more.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 188,
+          "sha1": "08b66e8b16840436dc1694dffa80632ceecdf987"
+        },
+        {
+          "path": "externals\/images\/reply.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14729,
+          "sha1": "8957b63554e9e9490c6de5cf2a2ec5eb07a71e48"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 704,
+          "sha1": "7d2adb92a93d63bffe578db4274a2e58fb459aa5"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8938,
+          "sha1": "a6c77eae03484dc857bba62a78cd9461a282aa8e"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 22637,
+          "sha1": "a70cfe460519712d6fb878bc2b29fde8b0af01a0"
+        },
+        {
+          "path": "settings\/my-upgrade-5.5.0p1-5.5.0p2.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 71,
+          "sha1": "13e6226c2d8b189e862e599a991ced1579334e29"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2366,
+          "sha1": "39d816f7121baa63f3cc03ba7e7bc02b10aabd0e"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/album",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/album\/compose-upload.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 640,
+          "sha1": "62d744e3a407f66a59f84bc5bf58e024cc03bc76"
+        },
+        {
+          "path": "views\/scripts\/_editComment.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1134,
+          "sha1": "b03c9f7fde51e420a0ee69b4822174321d10d775"
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/list.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7838,
+          "sha1": "6ae35146de8a3dd534f6465a40eb4b54282e068f"
+        },
+        {
+          "path": "views\/scripts\/_nestedcomment_activityComments_reverse_chronological.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 94995,
+          "sha1": "ce1767b7032572b3c9c492de58e0819917b02632"
+        },
+        {
+          "path": "views\/scripts\/_nestedcomment_activityComments.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 99661,
+          "sha1": "73748d7194900423fe2e3c50bcf32ca877f92c0d"
+        },
+        {
+          "path": "views\/scripts\/_activityViewerActions.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 115841,
+          "sha1": "aba745d1878a2c7b904db17b002b0ca38e3ec226"
+        },
+        {
+          "path": "views\/scripts\/like",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/like\/activity-dislike.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6810,
+          "sha1": "673e870777cc86db9416844b10623c9f2fbe2e02"
+        },
+        {
+          "path": "views\/scripts\/like\/likelist.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7611,
+          "sha1": "661a96d471827aba7476768591c2bc2605c3c91b"
+        },
+        {
+          "path": "views\/scripts\/like\/dislikelist.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7642,
+          "sha1": "268d37065f8effb04b921a1189b13d6f5d93d894"
+        },
+        {
+          "path": "views\/scripts\/like\/activity-like.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6794,
+          "sha1": "9596a274988abe9b2367545be8065b2506764dcf"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1258,
+          "sha1": "832e7766d1380f2b379537938b125307ed1d666b"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1840,
+          "sha1": "3a8774c642165aeb1807bbbc1b2bd9ca37ed9ae4"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15473,
+          "sha1": "b3791d9dbf8834b67d088bbdeab7e08d9f274b50"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 754,
+          "sha1": "a44ee5688413692419d0b14019de8b67d8daf344"
+        },
+        {
+          "path": "views\/scripts\/admin-module",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-module\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10520,
+          "sha1": "f3a340679bc40825aa1e429577f35468833d7b8d"
+        },
+        {
+          "path": "views\/scripts\/admin-module\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1098,
+          "sha1": "d42886ae9a8712158977066556a4c13eb2cfdce4"
+        },
+        {
+          "path": "views\/scripts\/admin-module\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3878,
+          "sha1": "2344ebb9b6b8c0187206a4d6e7d9f3a4e81b3a5b"
+        },
+        {
+          "path": "views\/scripts\/admin-module\/add.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2025,
+          "sha1": "fbf0376227517bc51eff18c7c3a7d8639decd1ca"
+        },
+        {
+          "path": "views\/scripts\/_nestedcomment_activityText.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 160851,
+          "sha1": "cc50352b86e1c88dff6f1f9b938e8c999dc48d53"
+        },
+        {
+          "path": "views\/scripts\/_nestedComment.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4891,
+          "sha1": "950257d2d05c861623495667616303d5bbc5173c"
+        },
+        {
+          "path": "views\/scripts\/_nestedcomment_activityText_reverse_chronological.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 154157,
+          "sha1": "a3b7845c693b070d008687f5dcb21464c3c00c41"
+        },
+        {
+          "path": "views\/scripts\/comment",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/comment\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3254,
+          "sha1": "fcd46b7f9467b64afe0b272f5f1c9bf9b17f4f0a"
+        },
+        {
+          "path": "views\/scripts\/comment\/list_both_like_dislike.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 63522,
+          "sha1": "2c3fa6a8e1d626e72a2b9ac05d9719648352ac1e"
+        },
+        {
+          "path": "views\/scripts\/comment\/list.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 52014,
+          "sha1": "e882b12d94d5b0ea2500e180ab96afbd05cd9c5a"
+        },
+        {
+          "path": "views\/scripts\/_editReply.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1079,
+          "sha1": "131935b2cc4861d86602f1954ad0e7fb977e8fab"
+        },
+        {
+          "path": "views\/scripts\/_smiliesComment.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2463,
+          "sha1": "d4e93e5a58d93316c04384c15ff0f3ad9f091b40"
+        },
+        {
+          "path": "views\/scripts\/_activitySettings.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5127,
+          "sha1": "f1aaab16b94d04105cb7125ff726965c49ef48f2"
+        },
+        {
+          "path": "views\/scripts\/_smilies.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2419,
+          "sha1": "8933c2f0c98070e0fa923ad5f07de908d9a509e4"
+        },
+        {
+          "path": "views\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/_activityText.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 43056,
+          "sha1": "6c87329504bf943864fd523767ef36db1c802af4"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/_comments-stats.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3037,
+          "sha1": "f65375555c46866783f8ef4c9112de761c891daf"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/reply",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/reply\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9374,
+          "sha1": "66d5546d67b823966ebcde53ce4b0cb4fc3a8831"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/reply\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 35981,
+          "sha1": "4a61e8ea55dc00d44a10910a73e05c18a7a4e170"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/reply\/list.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 34195,
+          "sha1": "8842481e0e1ee416c06c4f39b1d5d00179bedde8"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/get-reply-likes.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4961,
+          "sha1": "daf85508d91462d7cae6299f25aba43bdf2941bb"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/viewreply.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15392,
+          "sha1": "0a83ff7fe256a6aa634541d86755fc22a1b4bde7"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/list-reply.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2155,
+          "sha1": "342d00ceea7a2ebdbe3f66f9cf8ba6e87b1dded7"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12706,
+          "sha1": "23dcc90088c514f893497310943329538900bfce"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/viewcomment.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 38230,
+          "sha1": "56c894765cf9cb21a6019e99da5da2a15f09f9b0"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/_activityComments.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19215,
+          "sha1": "77be91e7b34438551169dba021955b26bdc5538c"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/getcomment.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21672,
+          "sha1": "52bd0bcf1e1fd47df77ce38f4b2f27102de1a882"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/getreply.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2406,
+          "sha1": "4ac47cd5ba4785f34711110773314354426a27d4"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/list.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 20126,
+          "sha1": "4e891a3289245b033fe3ec027db13e7f7372f51b"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/get-reply-dislikes.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4985,
+          "sha1": "e86bdafaacc65ea7945c2d3eb2bc484879f1d1e6"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/_activitySettings.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3744,
+          "sha1": "22128e9ac3460f71135ddadc10ba868f47f34384"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2955,
+          "sha1": "724a6b3dfd47ad07719c6d8cd0c52ca16ecb4898"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11050,
+          "sha1": "dbc257a9796cc6f0d86471726a96441e9c0d2d55"
+        },
+        {
+          "path": "Api\/Dislike.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7416,
+          "sha1": "0f1e6bb41d11e74ce2b3c2fc6f483580b314ed13"
+        },
+        {
+          "path": "Api\/Like.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7135,
+          "sha1": "f9919c9d59f936d67d2b5c433d2cc0455a9aad73"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Comment.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 439,
+          "sha1": "a9f8cfc1d392d496a5b918188d6d5f63d3885d03"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Comments.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1753,
+          "sha1": "5949fe494007d98a0f67807427bfab164c9f5571"
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/DbTable\/Modules.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5094,
+          "sha1": "c1bd577b820f6fb53d9320dc9a186b39aebd6e38"
+        },
+        {
+          "path": "Model\/DbTable\/Likes.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 780,
+          "sha1": "ed75b88d11c081507eec721990a548dc404403fd"
+        },
+        {
+          "path": "Model\/DbTable\/Dislikes.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5213,
+          "sha1": "2c12a36534346fce7be78428c457d466c42bf253"
+        },
+        {
+          "path": "Model\/Dislike.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 887,
+          "sha1": "a566f01a2a74eb8488d656f710a1752df412ee93"
+        },
+        {
+          "path": "Model\/Module.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 405,
+          "sha1": "185544db0c3e4549f2f1cf126b95a28e6a0e8fb4"
+        },
+        {
+          "path": "Model\/Like.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 430,
+          "sha1": "f227e3dc86139d94f1156580427911174d41f7af"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Reply.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3861,
+          "sha1": "05846167bd463ee5162fd4573db26d1e2cfe3ecd"
+        },
+        {
+          "path": "Form\/Comment",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Comment\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2873,
+          "sha1": "aa4b3ff64692b816203b19478bc115e9056122f1"
+        },
+        {
+          "path": "Form\/Reply",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Reply\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2402,
+          "sha1": "3562c6c204674cbc999bef7399858a91b0185b4a"
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Module",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Module\/Add.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15527,
+          "sha1": "2065474d1ded2997d3ee76ccbf0a2a4420702368"
+        },
+        {
+          "path": "Form\/Admin\/Module\/AdvancedActivityEdit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10748,
+          "sha1": "e96506d2abccbda29a71cb6abad8a9b4842343fe"
+        },
+        {
+          "path": "Form\/Admin\/Module\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9550,
+          "sha1": "c1a27b557b92d2dc28f280c45a6efbc7b63e0fa4"
+        },
+        {
+          "path": "Form\/Admin\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5785,
+          "sha1": "c0bcaca277dc4e3bace9607fa8fc88623a775e92"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2481,
+          "sha1": "0a7cb3022e05c27c0bf59df48cbc0a74ffc0b7ec"
+        },
+        {
+          "path": "Form\/Censor.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2094,
+          "sha1": "c57409ed78bd554c520b6cb772e1d347b75c5dc2"
+        },
+        {
+          "path": "View",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper\/AafFluentDisLikeList.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6451,
+          "sha1": "e2d4ea0d75611c82eb32220189fc46e95c00ee6d"
+        },
+        {
+          "path": "View\/Helper\/FluentDisLikeList.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6747,
+          "sha1": "1d5d8182d51448ce935e48c255dc51168d157a4e"
+        },
+        {
+          "path": "View\/Helper\/AafNCFluentList.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5647,
+          "sha1": "32ff2dbcba14c098a8217c5de0f65b8078a6ccc4"
+        },
+        {
+          "path": "View\/Helper\/FluentLikeList.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6686,
+          "sha1": "fa59ec32309d6408ac22ed41cae4cfbccb806f2c"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 630,
+          "sha1": "d7d9bc3808310df3e4efc0f317a3000315ace1b3"
+        }
+      ]
+    },
+    "application\/languages\/en\/nestedcomment.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/nestedcomment.csv",
+      "structure": {
+        "path": "nestedcomment.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 38139,
+        "sha1": "04296b33f4ab2dc4b638558244751562d794b019"
+      }
+    }
+  }
+}

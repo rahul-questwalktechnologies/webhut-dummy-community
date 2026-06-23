@@ -1,0 +1,6 @@
+#sitepagereview-wrapper {
+   display: none; 
+}
+.dark_mode #sitepage_review_create {
+   padding: 20px;
+}

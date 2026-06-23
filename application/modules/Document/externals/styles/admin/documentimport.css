@@ -1,0 +1,19 @@
+select{ 
+	display: inline-block;
+}
+
+input[type="text"], input[type="password"], textarea{
+	padding: 0.6em;
+}
+
+.settings .form-element{
+ float:left !important;
+}
+
+#global_content_simple{
+	display: block !important;
+}
+/*.seaocore_admin_tabs{
+	margin:0 !important; 
+	padding:0 !important; 
+}*/

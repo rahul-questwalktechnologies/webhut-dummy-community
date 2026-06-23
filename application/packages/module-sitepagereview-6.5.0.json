@@ -1,0 +1,1762 @@
+{
+  "type": "module",
+  "name": "sitepagereview",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Sitepagereview",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:27:36 +0000",
+  "title": "Directory \/ Pages - Reviews and Ratings Extension",
+  "description": "Directory \/ Pages - Reviews and Ratings Extension",
+  "thumb": "application\/modules\/Sitepagereview\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:27:36 +0000",
+    "title": "Directory \/ Pages - Reviews and Ratings Extension",
+    "description": "Directory \/ Pages - Reviews and Ratings Extension",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Sitepagereview\/settings\/install.php",
+    "class": "Sitepagereview_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Sitepagereview": {
+      "type": "directory",
+      "path": "application\/modules\/Sitepagereview",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/siteapi",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/siteapi\/ReviewController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 55384,
+          "sha1": "56696a6ee15843354b339938f9765ad51b200e46"
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 22155,
+          "sha1": "24cbac6a31e9b4ec398fccec7c8523b7aaa989eb"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8907,
+          "sha1": "b179ed052f4049b6491aeedec71668d24bdb6ac8"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7307,
+          "sha1": "c16c37d4878afe0bd36e8c1c5bd0d7f0b058d30c"
+        },
+        {
+          "path": "controllers\/license\/license1.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 35447,
+          "sha1": "4ec9da7bcc4fb8ca60b033e708a7cec87d08ddc2"
+        },
+        {
+          "path": "controllers\/license\/widgetSettings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 26194,
+          "sha1": "03b416fae359895b259b4b4b84b9ae861668f49e"
+        },
+        {
+          "path": "controllers\/license\/license.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7320,
+          "sha1": "e23436cf613cf5d4793759e56fdf296ff12830b6"
+        },
+        {
+          "path": "controllers\/license\/README.txt",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 456,
+          "sha1": "0ae94f034c0d2d2010470a40e64e3bd5eeb5e0bd"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5231,
+          "sha1": "42923d3e5e4685111e3905f00a0e205b9e87edbc"
+        },
+        {
+          "path": "controllers\/license\/mobileLayoutCreation.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2615,
+          "sha1": "f533b0f8433b9b6daeb668db28a167326d6c8ac7"
+        },
+        {
+          "path": "controllers\/AdminRatingparameterController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5487,
+          "sha1": "1035f8727509e3c6659f4a4bf4692cdfa42c1910"
+        },
+        {
+          "path": "controllers\/MobiController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1103,
+          "sha1": "904622cd096c8a5dea070f9f7eb4cb2292cd4991"
+        },
+        {
+          "path": "controllers\/AdminManageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5132,
+          "sha1": "5e3cabfec652652a697a89fc3c0c3d91153986b3"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/like-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/like-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1748,
+          "sha1": "1194347281530b0db297dee799872984cda7218a"
+        },
+        {
+          "path": "widgets\/like-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1635,
+          "sha1": "1e0ccfc78322e17b58986132d49d169764bb0064"
+        },
+        {
+          "path": "widgets\/review-content",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/review-content\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4213,
+          "sha1": "13bcce05d3f3ee7624d1d887e51af55dc6966a77"
+        },
+        {
+          "path": "widgets\/review-content\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6463,
+          "sha1": "407b770bdb1c9382f853df01ccfe06004f78f158"
+        },
+        {
+          "path": "widgets\/review-content\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/review-content\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2990,
+          "sha1": "1fa25dff1c036fb8b96624bdbf492ebf46c87e02"
+        },
+        {
+          "path": "widgets\/review-tabs",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/review-tabs\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1888,
+          "sha1": "94e2d05cac44008cb612986b8eabe98dc097385b"
+        },
+        {
+          "path": "widgets\/review-tabs\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8564,
+          "sha1": "492caa0f1a065a94ae9097616b2a6c9fed692f28"
+        },
+        {
+          "path": "widgets\/recent-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/recent-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1118,
+          "sha1": "9d01682462c4c354ee98bef51e0e3fd481bd4d81"
+        },
+        {
+          "path": "widgets\/recent-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3040,
+          "sha1": "a54c7e9e9cce15c4dc0d6ce7cd8a0ccf8bf30e6d"
+        },
+        {
+          "path": "widgets\/profile-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6483,
+          "sha1": "6c768282bb0d1d7a99c30c6b09eb2859cf0e48b2"
+        },
+        {
+          "path": "widgets\/profile-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 20644,
+          "sha1": "d3d05fa45453440d36cc299d90b8c12fbd16b624"
+        },
+        {
+          "path": "widgets\/homelike-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homelike-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 960,
+          "sha1": "bf18768d480e93e265d6acdc7a4dbb343d49193c"
+        },
+        {
+          "path": "widgets\/homelike-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2236,
+          "sha1": "ae1c30d83e5c2ac5b813fba91f3be315d845d6f4"
+        },
+        {
+          "path": "widgets\/popular-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/popular-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1755,
+          "sha1": "b305acc73d628998f52edea0ad619fc8502054d3"
+        },
+        {
+          "path": "widgets\/popular-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1848,
+          "sha1": "b59c45db44a7d3774a15f3a6e9a76327cb375d5b"
+        },
+        {
+          "path": "widgets\/featured-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1508,
+          "sha1": "f1173dcf5e7325f55d8db365816562c75b911a0e"
+        },
+        {
+          "path": "widgets\/featured-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4806,
+          "sha1": "4e18a0f5df337479548072e45caa6cddf92d3875"
+        },
+        {
+          "path": "widgets\/reviewer-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/reviewer-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 880,
+          "sha1": "de22bc8ea544e5ef5449de7946c82b129a475dfa"
+        },
+        {
+          "path": "widgets\/reviewer-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1118,
+          "sha1": "3b04e0700e39078607c06087c6de1b9e2d18216a"
+        },
+        {
+          "path": "widgets\/homecomment-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homecomment-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 966,
+          "sha1": "1097bcc055a5d0ea5965daad34826e1950874f30"
+        },
+        {
+          "path": "widgets\/homecomment-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2248,
+          "sha1": "c2af1f4da69ed52a4c7c8cbe6759c265fbfb1b1e"
+        },
+        {
+          "path": "widgets\/search-sitepagereview",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/search-sitepagereview\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7055,
+          "sha1": "172ced406eea76fb7f1071fd0ad66ec63d9248d2"
+        },
+        {
+          "path": "widgets\/search-sitepagereview\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10855,
+          "sha1": "5a1da11e7c381858d43497f3bd99a7bd72745c8f"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3998,
+          "sha1": "1322c3bf8eec65ad88ce0e60bf1c5b031988d448"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5782,
+          "sha1": "56235002e47c6ac8e1af2c69e3e301ed1a2df741"
+        },
+        {
+          "path": "widgets\/homeratings-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homeratings-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 878,
+          "sha1": "eef4581e39047a9c66fc4bd2f51bacc9437d33f6"
+        },
+        {
+          "path": "widgets\/homeratings-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5676,
+          "sha1": "7f0e5be0b4d62f5298760f315be5c368bbbdbfac"
+        },
+        {
+          "path": "widgets\/ratings-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/ratings-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3607,
+          "sha1": "f30b8eb23cfbf8e1976134444249587edca9f0a6"
+        },
+        {
+          "path": "widgets\/ratings-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6139,
+          "sha1": "762e050bf6d662c5cf75d87562a1edc47d81ed95"
+        },
+        {
+          "path": "widgets\/topratedpages-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/topratedpages-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1342,
+          "sha1": "18b8c8c1f81da1bf711db14e0069a163ed7fec24"
+        },
+        {
+          "path": "widgets\/topratedpages-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2171,
+          "sha1": "dbc8af06799cc3ad53d2439d3cef058d67a10804"
+        },
+        {
+          "path": "widgets\/sitepagereviewlist-link",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepagereviewlist-link\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 483,
+          "sha1": "155e39819a47a40493fe93bb954b22e9af568d90"
+        },
+        {
+          "path": "widgets\/sitepagereviewlist-link\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 720,
+          "sha1": "2eb3e6ae1d793bf89addca1e14be5e9098376e2d"
+        },
+        {
+          "path": "widgets\/review-of-the-day",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/review-of-the-day\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 747,
+          "sha1": "c1a1630f4d62475e26e213305fc67148bbedfe8a"
+        },
+        {
+          "path": "widgets\/review-of-the-day\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3483,
+          "sha1": "9777fbb0028d5e6b45e73147ed5e58e76864ad70"
+        },
+        {
+          "path": "widgets\/comment-sitepagereviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/comment-sitepagereviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1769,
+          "sha1": "07927d0e4b86df0e60d8779ad23861b2c3599042"
+        },
+        {
+          "path": "widgets\/comment-sitepagereviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1648,
+          "sha1": "22998a2096756323c0fd539d39391b17eea4c515"
+        },
+        {
+          "path": "widgets\/featured-reviews-slideshow",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-reviews-slideshow\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1121,
+          "sha1": "7ab7f879669da3eda4d525853dc5b3b48b29c7cc"
+        },
+        {
+          "path": "widgets\/featured-reviews-slideshow\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8751,
+          "sha1": "c1121eb13ddab924782a1ecb140dd02c8c4b5f23"
+        },
+        {
+          "path": "widgets\/featured-reviews-carousel",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-reviews-carousel\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1763,
+          "sha1": "acdf17d5a07c0f691340ec91691218381f970457"
+        },
+        {
+          "path": "widgets\/featured-reviews-carousel\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10803,
+          "sha1": "d75277200957eda23443f213b2bae4e692314268"
+        },
+        {
+          "path": "widgets\/topcreators-sitepagereview",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/topcreators-sitepagereview\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 871,
+          "sha1": "aebce7fecdee1aa9bd6638f2bae802891ae9b674"
+        },
+        {
+          "path": "widgets\/topcreators-sitepagereview\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2094,
+          "sha1": "45e4f061a6b2020fb22c26903c80f81da6a47dda"
+        },
+        {
+          "path": "widgets\/sitepage-review",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-review\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5001,
+          "sha1": "a2b058082348618f63167c0ea9c65133625a12fa"
+        },
+        {
+          "path": "widgets\/sitepage-review\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10051,
+          "sha1": "7e640c29db6776d642620bfc667d6ce24e80e137"
+        },
+        {
+          "path": "widgets\/sitepage-review\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-review\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5939,
+          "sha1": "dbfd8bffa80cfee122c8822d1518be3950ca751e"
+        },
+        {
+          "path": "widgets\/sitepage-review-detail",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-review-detail\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 736,
+          "sha1": "4f8dc8ed5faf39069003fcab640e99ae80c69a4f"
+        },
+        {
+          "path": "widgets\/sitepage-review-detail\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3004,
+          "sha1": "dce3c6958835630c0cde74f517077573ed6844b3"
+        },
+        {
+          "path": "widgets\/sitepage-review-detail\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-review-detail\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3931,
+          "sha1": "1e2e7a9a52eebcf0935f0223811b099613b0672e"
+        },
+        {
+          "path": "widgets\/site-popular-reviews",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/site-popular-reviews\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1261,
+          "sha1": "213543b69018ece9e2ef818bc034ccc6e75cea8f"
+        },
+        {
+          "path": "widgets\/site-popular-reviews\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3132,
+          "sha1": "96c111397310ab464460363d6d867657abf85160"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/mobile_tablet.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4646,
+          "sha1": "77e46ba1c3ec4953830a17235933200dc45044d3"
+        },
+        {
+          "path": "externals\/styles\/style_sitepagereview.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8159,
+          "sha1": "63fab8d04d292a96856a67c05caf89f1516adf4c"
+        },
+        {
+          "path": "externals\/styles\/show_star_rating.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1527,
+          "sha1": "8942bd26699465979c9cee6a5c1a1ff3bb1265d3"
+        },
+        {
+          "path": "externals\/styles\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1253,
+          "sha1": "daeae75c1e3de0170a836085fa21985fc21df74b"
+        },
+        {
+          "path": "externals\/styles\/mobile.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 581,
+          "sha1": "a487a1b3387fb35bd1027496b0179a0fe010f62f"
+        },
+        {
+          "path": "externals\/styles\/star-rating.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3066,
+          "sha1": "dc2e0a265afcce0b7e1e71ca63093761156ede16"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 103,
+          "sha1": "4fbbe8ba9b65ce13a4e2b6d9034b1d1f220e52f9"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/rev-code.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 442,
+          "sha1": "d4887fe9d07a8e9c29158b2f5476f538e2ef3209"
+        },
+        {
+          "path": "externals\/images\/star_half.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2885,
+          "sha1": "1cb3a424b11161426a7d5fa647a19b7f08d8c7bf"
+        },
+        {
+          "path": "externals\/images\/back16.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 569,
+          "sha1": "d3c6a8d5a3641e0a2ada69e9215c8f31d2dd078f"
+        },
+        {
+          "path": "externals\/images\/show-star-matrix.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4077,
+          "sha1": "29013611ed923ff4e7ad529172fcab1f36e2806e"
+        },
+        {
+          "path": "externals\/images\/nophoto_review_thumb_profile.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 19603,
+          "sha1": "27cdfdd338bf266b2d0d681d1017953a0a8fb2d1"
+        },
+        {
+          "path": "externals\/images\/review.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 618,
+          "sha1": "31ccb1b272ca4499219c8759be04535779967ff6"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15533,
+          "sha1": "eecaaee92aa654ae0e75da3e914bf77f8f241a42"
+        },
+        {
+          "path": "externals\/images\/rating-img.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2595,
+          "sha1": "827b9d99bde2a15c45c6eacec3b15d8ee155035a"
+        },
+        {
+          "path": "externals\/images\/star_half_rtl.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2887,
+          "sha1": "a60094883d456573b3e120c3dbf7c781a3476ff3"
+        },
+        {
+          "path": "externals\/images\/star-matrix.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2955,
+          "sha1": "77d05fc30371c899704449bd25526695b9b7c4fb"
+        },
+        {
+          "path": "externals\/images\/rating-img-small.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 348,
+          "sha1": "c9a81b85545e97185107ca97dc48932561c5f861"
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/images\/star.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3003,
+          "sha1": "6dac4a9d5f4b0b1f767ab3c7c4674aab7fb298cb"
+        },
+        {
+          "path": "externals\/images\/nophoto_review_thumb_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2176,
+          "sha1": "d455b5c7cbfa0d5ff09dfd96e24c8871760772e3"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.5-4.1.5p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 123,
+          "sha1": "b8dd9b713e615f31a2944082ed6a775d196e150c"
+        },
+        {
+          "path": "settings\/content_user.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2754,
+          "sha1": "0fe6d6e7b100ef143c167c26316a3d3fbad124bb"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.6p3-4.1.7.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 287,
+          "sha1": "a80809c1a136cd280bcd88f636f063ac1b67dad1"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.7-4.1.7p2.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1139,
+          "sha1": "2311b648a26df150cf6eaf9ca1733e4b33c27de7"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.6-4.2.9.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 499,
+          "sha1": "df4446145ae2194b5af7717c76322e548d22a2c3"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2537,
+          "sha1": "c8f3f6ba1c3a97b5e0c84f34eb373fd99566e111"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.6-4.1.6p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 863,
+          "sha1": "c4eea29b8f9ecd3a0ff1ba2fe0561f02f0189ec8"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 23159,
+          "sha1": "5308d31e4b3a3de1fed4c6629f1a9dfd0d0e7afe"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 38288,
+          "sha1": "0552c6c74681f90c28e640353db02c58876e6b8e"
+        },
+        {
+          "path": "settings\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/sitemobile\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2037,
+          "sha1": "fb0523d8c9866751f25a5289be35fb612b2d0e17"
+        },
+        {
+          "path": "settings\/sitemobile\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2619,
+          "sha1": "e2ebfee3eb7876df6d9c91c74804c28398c1821d"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.8p3-4.2.0.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 969,
+          "sha1": "5499f34c33dbfef83debfdb3087cbf6d3681c222"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.0-4.2.1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 321,
+          "sha1": "9bda17b3a7243ab877006d3f4d37d42f538ce948"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4650,
+          "sha1": "ab4bc7bcc82a93e0fc7ab867acd41eca8b558fac"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-ratingparameter",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-ratingparameter\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3881,
+          "sha1": "974b746e174b05fd1db0d345b178419bdd359584"
+        },
+        {
+          "path": "views\/scripts\/admin-ratingparameter\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 578,
+          "sha1": "39b7677ce4cbf2ffeff7bae190f6af7df80d372c"
+        },
+        {
+          "path": "views\/scripts\/admin-ratingparameter\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 576,
+          "sha1": "02345b11ce9c85373c10254b76632b4bca77699e"
+        },
+        {
+          "path": "views\/scripts\/admin-ratingparameter\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 578,
+          "sha1": "498e2573c2ff8cf73454a009b944b75d6f1805b6"
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/featured-reviews-carousel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9588,
+          "sha1": "c14ff0a86a250a26bf1b246c3eea675d26ff9a1d"
+        },
+        {
+          "path": "views\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2342,
+          "sha1": "e17001c744d2b70c6f841cc8e6b6c48b256868e4"
+        },
+        {
+          "path": "views\/scripts\/index\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13820,
+          "sha1": "3eb1f672e07a284562e6c19b32ec5f6bd05d8125"
+        },
+        {
+          "path": "views\/scripts\/index\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9618,
+          "sha1": "cc91cf87b5fb4e91cecdcb3e9ff9a48d7737d4eb"
+        },
+        {
+          "path": "views\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13999,
+          "sha1": "981941f43b47e76d56c3a3074abed34f6b687391"
+        },
+        {
+          "path": "views\/scripts\/partialWidget.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2463,
+          "sha1": "7cfd2ce39cb8ec7e7c59945ff797165edd85d6cb"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1227,
+          "sha1": "d283c0427bc1c74cc04783f72f8d0d812ee7ad92"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/add-day-item.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4554,
+          "sha1": "9c7e7b762b24873919ccbe91b08b59bc86317c85"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2452,
+          "sha1": "56745165f3caef7ed4cd779eea85f4c7fe454623"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6014,
+          "sha1": "7a0fd9c51f21826a9eb2da60350506a245d051a7"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/level.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1025,
+          "sha1": "4a9ad648e286a721026cc62216dbfa35e49ec831"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/widget.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 941,
+          "sha1": "daa989a792daac0a3a35048df9623302f88fc2f3"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 834,
+          "sha1": "1ea9628706793d9043b9551d2ba1010492a3c7d2"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/delete-day-item.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1133,
+          "sha1": "f998b74698bf2c366f7edf7d15b23fc93177a5d3"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/manage-day-items.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7081,
+          "sha1": "e4bf195afe64b974784102faab3e94f58570a5e1"
+        },
+        {
+          "path": "views\/scripts\/_formButtonCancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 724,
+          "sha1": "62ee30e67552d1cbe6c74953bccac1f8a213e961"
+        },
+        {
+          "path": "views\/scripts\/pagination",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/pagination\/pagination.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1488,
+          "sha1": "4d5273eded524572db4a07af9a912a7cb3afff5b"
+        },
+        {
+          "path": "views\/scripts\/_sitepagereview.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1014,
+          "sha1": "9483795d338137ed01d92eab54ba2c77b44f176c"
+        },
+        {
+          "path": "views\/scripts\/admin-manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/manage.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9179,
+          "sha1": "bcece4ef727ca6853696ad6ef801bdfe13424ec5"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1067,
+          "sha1": "ae5b4cd950c34af5b362d4d05969dabcffebae3a"
+        },
+        {
+          "path": "views\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1132,
+          "sha1": "1edbce185381ddfb3a7c3e7b218e7b33342d9eab"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14056,
+          "sha1": "c29fc7739ea16d2de8b0f73d4ceefbe2a05dca23"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/view.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8882,
+          "sha1": "ccb6b3337da7c305d27f2b1e54e2d8e7a7ac9056"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14193,
+          "sha1": "a291dcba245ed9afe8d77f6eaa04554fe2006655"
+        },
+        {
+          "path": "views\/sitemobile\/partialWidget.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2463,
+          "sha1": "7cfd2ce39cb8ec7e7c59945ff797165edd85d6cb"
+        },
+        {
+          "path": "views\/sitemobile\/_formButtonCancel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 724,
+          "sha1": "62ee30e67552d1cbe6c74953bccac1f8a213e961"
+        },
+        {
+          "path": "views\/sitemobile\/_sitepagereview.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1014,
+          "sha1": "9483795d338137ed01d92eab54ba2c77b44f176c"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4611,
+          "sha1": "882a4ee8bbc4183340becbcada94cff88dcd5341"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 975,
+          "sha1": "748dd5b9e36ad8a2b79ee6fea8d1d06119b1c9d6"
+        },
+        {
+          "path": "Plugin\/Sitemobile.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8698,
+          "sha1": "7bfac3915b0f2abd3d9d7e60f65f7b78e149c99c"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Siteapi",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Siteapi\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 29377,
+          "sha1": "aa99795c9648c0f5e2eafa6f505137b6b1e8a320"
+        },
+        {
+          "path": "Api\/Siteapi\/FormValidators.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3804,
+          "sha1": "b64a1c692374663c3a61e99d53b4b5c0cfbfd3aa"
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9682,
+          "sha1": "823ebfc0996da726937829d0d2763bafc796adb1"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Rating.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 406,
+          "sha1": "6633de3cb391167b33792b161fdfb8acf642b9ed"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Reviews.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 15443,
+          "sha1": "f71e58746b064e9fd982de292ffee0e09cf67da6"
+        },
+        {
+          "path": "Model\/DbTable\/Ratings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4572,
+          "sha1": "4a1d85b51cc097eb279d8488728a705e818b5c17"
+        },
+        {
+          "path": "Model\/DbTable\/Reviewcats.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1771,
+          "sha1": "888e783c96cadcbc96dc6766cfd0b95941b7fca0"
+        },
+        {
+          "path": "Model\/Reviewcat.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 412,
+          "sha1": "c4e9722026ccaa5e2f394a7f5af4c94669bde6de"
+        },
+        {
+          "path": "Model\/Review.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4603,
+          "sha1": "64114b4bf0e648cd86c0a303a397cbb346314e77"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 850,
+          "sha1": "f3080c3cfb784cb3ae3db352dbe8f765040d1c64"
+        },
+        {
+          "path": "Form\/Admin\/Ratingparameter",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Ratingparameter\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1309,
+          "sha1": "ecfb0b5400250ca6749011c4e3610f67cb163f94"
+        },
+        {
+          "path": "Form\/Admin\/Ratingparameter\/Delete.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2107,
+          "sha1": "52016d53769ab6638bf6e1803d7b64abe367f0a7"
+        },
+        {
+          "path": "Form\/Admin\/Ratingparameter\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2179,
+          "sha1": "35084e47e3c4e696b1ab5da8a774988cd9a03c84"
+        },
+        {
+          "path": "Form\/Admin\/Settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Level.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1134,
+          "sha1": "3d8937a794c2553bd2a9993dbf5ce835bfe09fca"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/AddDayItem.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2560,
+          "sha1": "9c86ffbe92c864a5fc418699b19f0cfb51285104"
+        },
+        {
+          "path": "Form\/Admin\/Settings\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7516,
+          "sha1": "b538ab3ab62c839459fb39ff999ac3b28e4150b1"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form\/Searchwidget.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9108,
+          "sha1": "8ee1213de3a9352cb609b575ec2c22dc83401d96"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 596,
+          "sha1": "d69c6ddd75c6046e2f30fc3199fe7c8af7348ccb"
+        }
+      ]
+    },
+    "application\/languages\/en\/sitepagereview.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/sitepagereview.csv",
+      "structure": {
+        "path": "sitepagereview.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 11016,
+        "sha1": "0453fa24316dbeecb8d0ec8b210ccd72560a9914"
+      }
+    }
+  }
+}

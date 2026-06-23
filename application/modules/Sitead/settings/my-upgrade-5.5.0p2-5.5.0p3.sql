@@ -1,0 +1,1 @@
+ALTER TABLE `engine4_sitead_transactions` ADD `file_id` INT(11) NOT NULL DEFAULT '0' AFTER `currency`;

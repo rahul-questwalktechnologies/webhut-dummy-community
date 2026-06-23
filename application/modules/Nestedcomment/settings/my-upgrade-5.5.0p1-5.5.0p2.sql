@@ -1,0 +1,1 @@
+ALTER TABLE `engine4_core_comments` CHANGE `body` `body` BLOB NOT NULL;

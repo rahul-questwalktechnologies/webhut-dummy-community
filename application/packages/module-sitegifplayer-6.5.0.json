@@ -1,0 +1,923 @@
+{
+  "type": "module",
+  "name": "sitegifplayer",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Sitegifplayer",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:49:46 +0000",
+  "title": "GIF Player Plugin",
+  "description": "GIF Player Plugin",
+  "thumb": "application\/modules\/Sitegifplayer\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:49:46 +0000",
+    "title": "GIF Player Plugin",
+    "description": "GIF Player Plugin",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Sitegifplayer\/settings\/install.php",
+    "class": "Sitegifplayer_Installer",
+    "priority": 100
+  },
+  "dependencies": {
+    "module-core": {
+      "type": "module",
+      "name": "core",
+      "guid": "module-core",
+      "minVersion": "6.0.0",
+      "maxVersion": null,
+      "excludeExcept": null
+    }
+  },
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Sitegifplayer": {
+      "type": "directory",
+      "path": "application\/modules\/Sitegifplayer",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/AjaxController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 976,
+          "sha1": "1a86734e4cd2206d4bd4cc274adffd6608d93e16"
+        },
+        {
+          "path": "controllers\/siteapi",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/siteapi\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6909,
+          "sha1": "012dc949d7a640627c52f6d5d9491f147954364d"
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1198,
+          "sha1": "315a7ee1d668435cfa67fc6ba3239e07de01873c"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2053,
+          "sha1": "09cb4854a8f0b425c75f7cb9dbef0c838ca5d60c"
+        },
+        {
+          "path": "controllers\/AdminLevelController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2091,
+          "sha1": "d634fd72f19b9979c113f71855a3879e47f21ad4"
+        },
+        {
+          "path": "controllers\/AdminGifphotoController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10083,
+          "sha1": "f9da01a55cb6dbd7f1967f61b875b5e397f0b965"
+        },
+        {
+          "path": "Image",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Image\/Adapter",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Image\/Adapter\/Gd.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 20211,
+          "sha1": "206e7085fbff345e730230a7f3051d06022d770e"
+        },
+        {
+          "path": "Image\/Adapter\/Imagick.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8880,
+          "sha1": "2ba30ee7b277210a06bfc33ea3be0723cff375bf"
+        },
+        {
+          "path": "Image\/Adapter\/Exception.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 423,
+          "sha1": "6c69161aa148d4ee23ccebc553a31be86f913685"
+        },
+        {
+          "path": "Image\/Exception.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 408,
+          "sha1": "c6abc0958cbf7c0ee2bf386d0fdd0ed10ef71f8f"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/admin\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4629,
+          "sha1": "b3ae2137af3f2b68ba4024a9005fa8193c396ef0"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9719,
+          "sha1": "7bfb836b90e89883ef421786fa6fb38868c1c3a9"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/composer_gif.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17469,
+          "sha1": "7ac94f856866ca33af921b4d09b701c93bdcccf3"
+        },
+        {
+          "path": "externals\/scripts\/core.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9749,
+          "sha1": "804b4f7931fa64cf7db99a7f1b3adce37dbad41c"
+        },
+        {
+          "path": "externals\/scripts\/gifmooscroll",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/gifmooscroll\/GIFMooVerticalScroll.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5113,
+          "sha1": "d02f345a3a8cd165a0d7c6e757ae5696d8dea0fb"
+        },
+        {
+          "path": "externals\/scripts\/composer_nested_comment_activity_gif.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17826,
+          "sha1": "f100c3e441a3ff8e3b3f5d4ac991be3a1f68b249"
+        },
+        {
+          "path": "externals\/scripts\/composer_nested_comment_gif.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17505,
+          "sha1": "4abffee55567b34b7b6bf75b2e0ea0a7507a4cac"
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/close.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 995,
+          "sha1": "483f75e3252b40f08b91a8bc4bc027e9da4207c9"
+        },
+        {
+          "path": "externals\/images\/spinner.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 56379,
+          "sha1": "6f835cd682e127beaeb784017c5261af10d38e82"
+        },
+        {
+          "path": "externals\/images\/icons",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/icons\/gif-add.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14976,
+          "sha1": "8a2ad02ff6ff5dc84750f49bb9c8dbd0dd21436c"
+        },
+        {
+          "path": "externals\/images\/icons\/photo.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 653,
+          "sha1": "124dd7319ae3eebfe028991d6c3b162180b73e14"
+        },
+        {
+          "path": "externals\/images\/icons\/gif-add.svg",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1172,
+          "sha1": "60b08fe8dabb2f9406059eba7cdea03d6a7f661c"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 22491,
+          "sha1": "e1a873bba5efe4581ff3c18922b4f60aa91c0134"
+        },
+        {
+          "path": "externals\/images\/admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/admin\/add.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3211,
+          "sha1": "7f29f4889c9f28c1afa2ee0776b4957353bea97e"
+        },
+        {
+          "path": "externals\/images\/admin\/enabled0.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1018,
+          "sha1": "8f57c40b6a771c8695d412ca34beac2d46a7d22d"
+        },
+        {
+          "path": "externals\/images\/admin\/delete.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 715,
+          "sha1": "8f0ebcb45d7ba71a541d4781329f4a6900c7ee65"
+        },
+        {
+          "path": "externals\/images\/admin\/enabled1.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1012,
+          "sha1": "5c19528232d7dca4d2eb8eb55064f6d4bdcc3e69"
+        },
+        {
+          "path": "externals\/images\/search.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1217,
+          "sha1": "b793ef4e20ad12a564e0ed81c1c058e01df237f2"
+        },
+        {
+          "path": "externals\/images\/loading.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1588,
+          "sha1": "a6621b4c1ea148c727cc2b1a360261b9e1317c8b"
+        },
+        {
+          "path": "externals\/images\/arrow-bottom.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1024,
+          "sha1": "ac03503439d2d9d81fb55c4327c8aa1a2c400cd0"
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/images\/not-found.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3712,
+          "sha1": "51543a947219cb554d6e6a69231139ef84a23690"
+        },
+        {
+          "path": "externals\/images\/arrow-top.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 185,
+          "sha1": "bcd636abc82133cb7db2083b93329dc0533fdf56"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.9.2p1-4.9.4p4.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2686,
+          "sha1": "8e19ab3ee45e5727e419c2adcc4da437a138398c"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3469,
+          "sha1": "eac7a37905786c7cb7fede7023c40082622ca8c5"
+        },
+        {
+          "path": "settings\/my-upgrade-4.10.3-4.10.3p1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 113,
+          "sha1": "164ab05649db399589d49c39788e4273ece84a4f"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4449,
+          "sha1": "0d8e6992b46139165c4ecd65f463162bebbd5ac4"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2100,
+          "sha1": "a632caefe0b9280b81ea1c1235ca9a73a5ed4523"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-level",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-level\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 604,
+          "sha1": "b2a122b0fcf445d6efae14618712a39b975ff7b8"
+        },
+        {
+          "path": "views\/scripts\/admin-gifphoto",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-gifphoto\/upload-giphy-url.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 334,
+          "sha1": "9eae2d9928fc852bf7e389adf545d395fba83959"
+        },
+        {
+          "path": "views\/scripts\/admin-gifphoto\/add-more.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 790,
+          "sha1": "9b15d6308aea2e15c4583a4cd378d5c5788ddccb"
+        },
+        {
+          "path": "views\/scripts\/admin-gifphoto\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8738,
+          "sha1": "899b40975b3e89190e84b0687aff98a8381cbe14"
+        },
+        {
+          "path": "views\/scripts\/admin-gifphoto\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1162,
+          "sha1": "92a7496ebf3e5bee0130a36681da5da0b54c3f54"
+        },
+        {
+          "path": "views\/scripts\/admin-gifphoto\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 403,
+          "sha1": "1b4bccb08f63495f66d15831ccef509317dc539a"
+        },
+        {
+          "path": "views\/scripts\/admin-gifphoto\/add-giphy-images.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 334,
+          "sha1": "9eae2d9928fc852bf7e389adf545d395fba83959"
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/load-gif.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3280,
+          "sha1": "d8bb49146c2e1fdb2e3725d3fa189e976d004c02"
+        },
+        {
+          "path": "views\/scripts\/_composeGif.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1279,
+          "sha1": "a6a922e84361a21a44f32201e196eff5fb4cd6cb"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 896,
+          "sha1": "26473f251108c8d6eb6c70526f0903256768e3db"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1537,
+          "sha1": "bbb503936d350539f63fe3497f832a68795b7914"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 722,
+          "sha1": "f1a1dd8ee0b66c261f7d1311ad5f0f93214bc97b"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/integration.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 726,
+          "sha1": "97811b4c44f007938b0f41389643db0de2b8596a"
+        },
+        {
+          "path": "Service",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Service\/GiphyAPI.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6520,
+          "sha1": "c7ce128b2f789817da93d189a6412c4640a281ad"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Composer",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Composer\/GifPhoto.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1237,
+          "sha1": "e65ed5a2066ab9e243a228218d3f699aabada325"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4857,
+          "sha1": "ed263792c8b011b3845f74fce8a55d109756d0dd"
+        },
+        {
+          "path": "Plugin\/Job",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Job\/Import.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1625,
+          "sha1": "bdbd30525fd4cba2e6612510bb4a0242fe3a7e2b"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 466,
+          "sha1": "cd3cf1dfd71a1d6af54736b1290ad4dbabcc1b77"
+        },
+        {
+          "path": "lite.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1279,
+          "sha1": "82c9b8291c1fb086a7c297cadd3248e693ca800e"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/DbTable\/Photos.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2459,
+          "sha1": "d222569f03f87df12b659c0c3328a6fd0f318a2a"
+        },
+        {
+          "path": "Model\/Photo.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3809,
+          "sha1": "9df33e712f147d691cf2aa082efc673aa4a93a37"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Gifintegration.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2496,
+          "sha1": "f651c1f14d46a1993b33d983e223eba5455a9498"
+        },
+        {
+          "path": "Form\/Admin\/Level.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1623,
+          "sha1": "1f1bb5b1c6d535ca91c448fdbb3d3c08c4fbe69c"
+        },
+        {
+          "path": "Form\/Admin\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1598,
+          "sha1": "85603bb122da334649ae682feb2968e55d2a7575"
+        },
+        {
+          "path": "Form\/Admin\/Gifphoto",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Gifphoto\/AddGiphyImages.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2268,
+          "sha1": "87ea08e6b06acd1a03c22ada7af378891ddb9a3c"
+        },
+        {
+          "path": "Form\/Admin\/Gifphoto\/Add.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1950,
+          "sha1": "fa09596b89366383c62148bd5e5247760a51961a"
+        },
+        {
+          "path": "Form\/Admin\/Gifphoto\/AddGiphyImageUrl.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1734,
+          "sha1": "554a194493e905a16a9c940ac373fd6b1772766e"
+        },
+        {
+          "path": "Form\/Admin\/Gifphoto\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1370,
+          "sha1": "4ef050e4ca539022938fc83920d056a1427c9092"
+        },
+        {
+          "path": "Form\/Admin\/Gifphoto\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2387,
+          "sha1": "cd57674c607643f00144acb3b1edc756cc26b5a2"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Image.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6986,
+          "sha1": "b3eb60ac1b4c51e3c1cb1ef49369fd151e74e3e9"
+        },
+        {
+          "path": "View",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "View\/Helper\/ItemBackgroundPhoto.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1352,
+          "sha1": "e94c26d6fc7b1a72cf9d96e9f6cf179e0684a420"
+        },
+        {
+          "path": "View\/Helper\/ItemPhoto.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2549,
+          "sha1": "e9307bb1fcbd3edd4fa7d61625f44520a769291c"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1100,
+          "sha1": "20e2675d2a6c408c4527d24d079f4344e659329e"
+        }
+      ]
+    },
+    "gif.php": {
+      "type": "file",
+      "path": "gif.php",
+      "structure": {
+        "path": "gif.php",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 261,
+        "sha1": "dd65a6ee793d224d20a3ffc2509a2460b6445e4a"
+      }
+    }
+  }
+}

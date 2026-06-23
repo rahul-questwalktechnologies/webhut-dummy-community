@@ -1,0 +1,76 @@
+
+/*Listings*/
+#global_content_simple{
+	width:100%;
+}
+#global_content_simple *{
+	font-family:Arial, Helvetica, sans-serif;
+}
+.sitecoupon_view_wrapper{
+	margin:10px;
+}
+.sitecoupon_view_title{
+	margin-bottom:10px;
+	font-weight:bold;
+	font-size:17px;
+}
+.view_coupon_listing{
+	clear:both;
+	margin:0 0 10px;
+	padding:0px;
+	overflow:hidden;
+	list-style:none;
+	width:100%;
+}
+.view_coupon_listing > li{
+	clear:both;
+	background-color:#fff;
+	border:2px dashed #ccc;
+	padding:10px;
+	margin:0px;
+	border-radius:5px;
+	overflow:hidden;
+}
+.view_coupon_img{
+	float:left;
+	margin:0 10px 0 0;
+	width:142px;
+}
+html[dir="rtl"] .view_coupon_img{
+	float:right;
+	margin:0 0 0 10px;
+}
+.view_coupon_img > span{
+	float:left;
+	width:140px;
+	height:140px;
+	border:1px solid #ccc;
+	background-color:#fff;
+}
+.view_coupon_img img{
+	max-width:140px;
+	max-height:140px;
+	border:none;
+}
+.view_coupon_det{
+	font-size:11px;
+	font-weight:bold;
+	text-align:center;
+	padding-top:3px;
+}
+.view_coupon_info{
+	overflow:hidden;
+}
+.view_coupon_title{
+	font-weight:bold;
+	margin-bottom:5px;
+	font-size:17px;
+}
+.view_coupon_date{
+	margin-bottom:5px;
+	font-size:.8em;
+}
+.view_coupon_stats{
+	margin-bottom:5px;
+	font-weight:bold;
+}

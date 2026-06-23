@@ -1,0 +1,65 @@
+/* $Id: main.css 2011-05-05 9:40:21Z SocialEngineAddOns Copyright 2010-2011 BigStep Technologies Pvt. Ltd. $ */
+/*icons*/
+.sitelike_icon_add {
+	background-image:url(~/application/modules/Sitelike/externals/images/admin/add.png);
+}
+#global_page_sitelike-admin-settings-index .settings .form-element .description,
+#global_page_sitelike-admin-global-index .settings .form-element .description,
+#global_page_sitelike-admin-mix-index .settings .form-element .description,
+#global_page_sitelike-admin-settings-likesettings .settings .form-element .description,
+#global_page_sitelike-admin-settings-index .settings p.form-description,
+#global_page_sitelike-admin-mix-index .settings p.form-description,
+#global_page_sitelike-admin-settings-likesettings .settings p.form-description,
+#global_page_sitelike-admin-global-index .settings p.form-description {
+	max-width: inherit;
+}
+
+/*ADMIN FAQ PAGES START HERE*/
+.admin_sitelike_files_wrapper {
+ +rounded;
+	background: #e9f4fa;
+	padding: 10px;
+}
+.dark_mode .admin_sitelike_files_wrapper,
+.dark_mode .admin_sitelike_files,
+.dark_mode .admin_sitelike_files>li+li {
+	background: #505050;
+	border-color: #666666;
+}
+.admin_sitelike_files {
+ +rounded;
+	overflow: hidden;
+	background: #fff;
+	border: 1px solid #ccc;
+	overflow-y: auto;
+	list-style:decimal !important;
+	padding-left:10px;
+}
+.admin_sitelike_files > li {
+	margin-left: 20px;
+	padding: 7px 12px 7px 1px;
+}
+.admin_sitelike_files > li + li {
+	border-top: 1px solid #eee;
+}
+.sitelike_faq li > div {
+	clear:both;
+	border-left:3px solid #ccc;
+	padding:5px 5px 5px 10px;
+	margin:5px;
+	font-family:arial;
+	line-height:18px;
+}
+.sitelike_faq li > div b {
+	font-weight:bold;
+}
+.sitelike_faq li div ul li ul {
+	list-style: circle;
+	padding-left: 10px;
+	margin-left:5px;
+}
+.sitelike_faq li div ul {
+	list-style: disc;
+	padding-left: 10px;
+}
+/*ADMIN FAQ PAGES END HERE*/

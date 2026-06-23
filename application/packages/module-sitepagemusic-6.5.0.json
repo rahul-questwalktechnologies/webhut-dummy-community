@@ -1,0 +1,2010 @@
+{
+  "type": "module",
+  "name": "sitepagemusic",
+  "version": "6.5.0",
+  "revision": null,
+  "path": "application\/modules\/Sitepagemusic",
+  "repository": null,
+  "sku": null,
+  "date": "Tue, 26 Dec 2023 09:27:35 +0000",
+  "title": "Directory \/ Pages - Music Extension",
+  "description": "Directory \/ Pages - Music Extension",
+  "thumb": "application\/modules\/Sitepagemusic\/externals\/images\/thumb.png",
+  "developer": null,
+  "authors": [
+    "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+  ],
+  "meta": {
+    "date": "Tue, 26 Dec 2023 09:27:35 +0000",
+    "title": "Directory \/ Pages - Music Extension",
+    "description": "Directory \/ Pages - Music Extension",
+    "developer": null,
+    "authors": [
+      "<a href=\"http:\/\/www.socialapps.tech\" style=\"text-decoration:underline;\" target=\"_blank\">SocialApps.tech<\/a>"
+    ],
+    "changeLog": null
+  },
+  "actions": [
+    "install",
+    "upgrade",
+    "refresh",
+    "enable",
+    "disable"
+  ],
+  "callback": {
+    "path": "application\/modules\/Sitepagemusic\/settings\/install.php",
+    "class": "Sitepagemusic_Installer",
+    "priority": 100
+  },
+  "dependencies": null,
+  "tests": [
+    
+  ],
+  "permissions": [
+    
+  ],
+  "structure": {
+    "application\/modules\/Sitepagemusic": {
+      "type": "directory",
+      "path": "application\/modules\/Sitepagemusic",
+      "structure": [
+        {
+          "path": "controllers",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/AdminWidgetsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 892,
+          "sha1": "2c9c131faa52d3fffc0b993a8e5d9fff9e83385c"
+        },
+        {
+          "path": "controllers\/IndexController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13134,
+          "sha1": "e4ed8e91304ced354a988835145db28dfe77255c"
+        },
+        {
+          "path": "controllers\/AdminSettingsController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10943,
+          "sha1": "40da67882dd3c7387f30bf6193fbd0af36491509"
+        },
+        {
+          "path": "controllers\/license",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "controllers\/license\/license2.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7138,
+          "sha1": "10bed4612268410997b856cfb98e2a7a72fecc2e"
+        },
+        {
+          "path": "controllers\/license\/license1.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 35290,
+          "sha1": "2d1cac868924ee5ba198dd8003620f5e0f4a47f4"
+        },
+        {
+          "path": "controllers\/license\/widgetSettings.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 23079,
+          "sha1": "5b8fe2c0f5c164bf252afc2902aabed392c03a1c"
+        },
+        {
+          "path": "controllers\/license\/license.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7306,
+          "sha1": "a3d7f2fac7941ef25127a17eabdbe899c3a16651"
+        },
+        {
+          "path": "controllers\/license\/README.txt",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 464,
+          "sha1": "afc112a2c6af280d3dd44b280af56f487be7686b"
+        },
+        {
+          "path": "controllers\/license\/license.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5030,
+          "sha1": "286534a24a76c150abaa4ade399d1df07e7c7268"
+        },
+        {
+          "path": "controllers\/license\/mobileLayoutCreation.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2603,
+          "sha1": "9d2bb97d0cc727645aae32e9fa59e948a1dbf344"
+        },
+        {
+          "path": "controllers\/SongController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 13176,
+          "sha1": "b67ebf32f555aa8d3ee04378743b71eb1c7b196a"
+        },
+        {
+          "path": "controllers\/MobiController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2137,
+          "sha1": "cf9a493325925fdba6ed269881838ea4b39b713c"
+        },
+        {
+          "path": "controllers\/PlaylistController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21910,
+          "sha1": "53a4e69b4150b06655e4d38aab8e6c428ca35616"
+        },
+        {
+          "path": "controllers\/AdminManageController.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5301,
+          "sha1": "c3d740358ac551ced5f83db0c4c309e158fc1443"
+        },
+        {
+          "path": "widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4488,
+          "sha1": "381d59750574e32b1115876abc9cbd3019bca329"
+        },
+        {
+          "path": "widgets\/sitemobile-profile-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3170,
+          "sha1": "1b4515e385bfe23dbbf75b835f86f83d3b41a923"
+        },
+        {
+          "path": "widgets\/homecomment-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homecomment-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1017,
+          "sha1": "d9110a5b3fc9b3a148d4c1aa422769a3c84a72cc"
+        },
+        {
+          "path": "widgets\/homecomment-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3000,
+          "sha1": "42dd0507761eadbae0cc1d23de3384a12bf21180"
+        },
+        {
+          "path": "widgets\/list-musics-tabs-view",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/list-musics-tabs-view\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3526,
+          "sha1": "6a09b921ccc58a96cddf8bff01c461014bacc6c7"
+        },
+        {
+          "path": "widgets\/list-musics-tabs-view\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8915,
+          "sha1": "db01e474f0d9661cf69c8664bfbe7681820930e4"
+        },
+        {
+          "path": "widgets\/topcreators-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/topcreators-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 869,
+          "sha1": "533a79b4fe8b942bfedc8fefc4ceaa7c5247b034"
+        },
+        {
+          "path": "widgets\/topcreators-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2205,
+          "sha1": "f5f68961c62518ab56e984c1d531adad8c8c57f6"
+        },
+        {
+          "path": "widgets\/search-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/search-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7500,
+          "sha1": "5fe2287cb1e2d67cc9c53adcafd25dd3ec6ffb9d"
+        },
+        {
+          "path": "widgets\/search-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11112,
+          "sha1": "ad42ce930d0f0ed8d73e08ef60b3b74c525b48c9"
+        },
+        {
+          "path": "widgets\/profile-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7027,
+          "sha1": "67e9776a0301f361565a5a3fbbecc12db05a14ca"
+        },
+        {
+          "path": "widgets\/profile-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 21275,
+          "sha1": "cc01627afdbe16404ed542e3145dd67d0cdab6d1"
+        },
+        {
+          "path": "widgets\/homepopular-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homepopular-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1108,
+          "sha1": "a7082121aea5887b6e84b5e8c02b3cbd96184c01"
+        },
+        {
+          "path": "widgets\/homepopular-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2612,
+          "sha1": "afc34d182316cd21af5df1d0c9be8454e748ec5f"
+        },
+        {
+          "path": "widgets\/sitepagemusiclist-link",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepagemusiclist-link\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 480,
+          "sha1": "e5f1bd0de3fc7ebe98614c6b70a08ed369e551ef"
+        },
+        {
+          "path": "widgets\/sitepagemusiclist-link\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 714,
+          "sha1": "63e48bbcddc637b5459161100988e3c1be9410c4"
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredmusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredmusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1225,
+          "sha1": "ec1834b5b0401542f3d9c2f03542bcd6ea309e55"
+        },
+        {
+          "path": "widgets\/sitepage-sponsoredmusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3000,
+          "sha1": "d4ac6d28667ad5cddeac6d910a90520dd3047e81"
+        },
+        {
+          "path": "widgets\/homelike-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homelike-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1013,
+          "sha1": "5bb9387bc4eed830f1893e5864577005553e7d0a"
+        },
+        {
+          "path": "widgets\/homelike-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2975,
+          "sha1": "fcda280715c1a4e164d0be3cf57b213684769b96"
+        },
+        {
+          "path": "widgets\/comment-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/comment-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2111,
+          "sha1": "2bcca35a123b795e59cb62b6f566064950e16a08"
+        },
+        {
+          "path": "widgets\/comment-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 993,
+          "sha1": "0059f1d63831231febf7b8ce80ba50ed14cc4a22"
+        },
+        {
+          "path": "widgets\/sitepage-music",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-music\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4671,
+          "sha1": "a2204134e2537287f8bc6b09865b2ba5b3a06759"
+        },
+        {
+          "path": "widgets\/sitepage-music\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4046,
+          "sha1": "c26808b9bc9c4373ed410ef701cc2b4e58dfac36"
+        },
+        {
+          "path": "widgets\/sitepage-music\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/sitepage-music\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2428,
+          "sha1": "faae8357e0857dcb841117c2158ece6ace89251c"
+        },
+        {
+          "path": "widgets\/like-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/like-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2086,
+          "sha1": "753af321636c36b0e9b9fe56b215c6502fac326f"
+        },
+        {
+          "path": "widgets\/like-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 979,
+          "sha1": "a0b993f9eb80b49333cd0dab2db74080f07c1997"
+        },
+        {
+          "path": "widgets\/homerecent-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homerecent-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1006,
+          "sha1": "c3ff2531a8061361be273c2deea0d4efc987948e"
+        },
+        {
+          "path": "widgets\/homerecent-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2799,
+          "sha1": "4e43cbb1717aace8a62b0be61f83380f4896f8fc"
+        },
+        {
+          "path": "widgets\/popular-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/popular-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2153,
+          "sha1": "a5aba3741a4d3d9b97754cea3ccc6ba0a931fcb3"
+        },
+        {
+          "path": "widgets\/popular-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 979,
+          "sha1": "b683a2fa7cdb678a6d51cd9d28150bbd4d41d0bd"
+        },
+        {
+          "path": "widgets\/homefeaturelist-sitepagemusics",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/homefeaturelist-sitepagemusics\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1012,
+          "sha1": "f9f9a790feda02bf1af2e964d429843576eaa8c4"
+        },
+        {
+          "path": "widgets\/homefeaturelist-sitepagemusics\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2999,
+          "sha1": "f580e68886a3a0241a3024b102f87f09e838e245"
+        },
+        {
+          "path": "widgets\/music-of-the-day",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/music-of-the-day\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 660,
+          "sha1": "e1a8ef1ed672e4eef8d0b22c6577738a2f70e5ac"
+        },
+        {
+          "path": "widgets\/music-of-the-day\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1922,
+          "sha1": "512a55d4b5ac561cb7f68dba61cb41e3bc5ca83f"
+        },
+        {
+          "path": "widgets\/recent-sitepagemusic",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/recent-sitepagemusic\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2108,
+          "sha1": "b2106f86d37ad82c1ae6ae58ada4e62b5ca13ed9"
+        },
+        {
+          "path": "widgets\/recent-sitepagemusic\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 991,
+          "sha1": "d74afd9bb354c8d2f935989277cf4a7c52a0e3b1"
+        },
+        {
+          "path": "widgets\/featured-musics-slideshow",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-musics-slideshow\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1090,
+          "sha1": "3e0afbda85d687efe9ec78ed1e17ac4af8860f70"
+        },
+        {
+          "path": "widgets\/featured-musics-slideshow\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8218,
+          "sha1": "50bf7ecfb5b401b2814a4b93a905def6f9508665"
+        },
+        {
+          "path": "widgets\/featured-musics-carousel",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/featured-musics-carousel\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1689,
+          "sha1": "654b28c488c726bb039ec2c06d1ce542905e767d"
+        },
+        {
+          "path": "widgets\/featured-musics-carousel\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10562,
+          "sha1": "f4dfce8ad53cadbc7ae8ede7e241c3d2c7385601"
+        },
+        {
+          "path": "widgets\/profile-player",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/profile-player\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1950,
+          "sha1": "e74912a5d59f212aeb48572fda311610fa6b2eee"
+        },
+        {
+          "path": "widgets\/profile-player\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1242,
+          "sha1": "582764e26898a12ebb04c6be85853b86c4a5e1bb"
+        },
+        {
+          "path": "widgets\/music-content",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/music-content\/Controller.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4991,
+          "sha1": "97a38c6df491c192737758211e2741f3ec4c9c5e"
+        },
+        {
+          "path": "widgets\/music-content\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7884,
+          "sha1": "6f32cfe603ee05f42ba23e26d6af2b722aababef"
+        },
+        {
+          "path": "widgets\/music-content\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "widgets\/music-content\/sitemobile\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2008,
+          "sha1": "3f979fa5a484c1446a42a7c1f90ef4076dd3cc15"
+        },
+        {
+          "path": "externals",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/styles\/style_sitepagemusic.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 771,
+          "sha1": "f15393ae4cf982c34d3b5f4bf65ffcdaf4f267af"
+        },
+        {
+          "path": "externals\/styles\/mobile.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4291,
+          "sha1": "1e021711892f64c00652887649dd5bf6d95c69be"
+        },
+        {
+          "path": "externals\/styles\/main.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8106,
+          "sha1": "eddf6e022335efa48725f8a0dbbf9746e8d6a2b4"
+        },
+        {
+          "path": "externals\/soundmanager",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/script",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/script\/ThreeSixtyPlayer.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 42718,
+          "sha1": "9a3e00c2a83c16de61a72d75049b6a288ec98c72"
+        },
+        {
+          "path": "externals\/soundmanager\/script\/animator.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 23496,
+          "sha1": "1f123a500e0a488458504a8f437e8d47cfcdd99b"
+        },
+        {
+          "path": "externals\/soundmanager\/script\/soundmanager2.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 67008,
+          "sha1": "807b5e4f7ce150758c09fcc9d93f219aac40cad1"
+        },
+        {
+          "path": "externals\/soundmanager\/script\/soundmanager2-nodebug-jsmin.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 26021,
+          "sha1": "ed027a1d37195e1a115f306433ddf09a4ee5fefd"
+        },
+        {
+          "path": "externals\/soundmanager\/doc",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/index.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 84013,
+          "sha1": "548306beba545f34b15b752f26184f7f60fec5b6"
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/resources",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/resources\/index.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9499,
+          "sha1": "f6b579a7a155ad0ae2fce2764a3f5c481cc7e595"
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/download",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/download\/index.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 49793,
+          "sha1": "c886b1cd58e4d57c1bfae6efeafbbfadce7091bc"
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/technotes",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/technotes\/index.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14576,
+          "sha1": "b5709fc4ba590cc2047735a7c0816966c9cef656"
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/getstarted",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/doc\/getstarted\/index.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 22671,
+          "sha1": "8cc7767e2999670b80f0d664142902567cff98ed"
+        },
+        {
+          "path": "externals\/soundmanager\/troubleshoot",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/troubleshoot\/fpgss-added-location.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 24125,
+          "sha1": "72f56414772a4e3cc62f7599836236ec4caa608c"
+        },
+        {
+          "path": "externals\/soundmanager\/troubleshoot\/index.html",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8841,
+          "sha1": "a19309172a700f18cf60a752d30323478def6f5f"
+        },
+        {
+          "path": "externals\/soundmanager\/troubleshoot\/fpgss-add-location.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 25513,
+          "sha1": "5e025d1c09bd1e66e8991e2d4b6d4cf7affd2b98"
+        },
+        {
+          "path": "externals\/soundmanager\/troubleshoot\/debug.css",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2412,
+          "sha1": "6c15916956d359357ceddce547bf9d785ce3e6de"
+        },
+        {
+          "path": "externals\/soundmanager\/troubleshoot\/debug.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7730,
+          "sha1": "9c2b8f38449c110c6bff85ec0293d6b12133eb85"
+        },
+        {
+          "path": "externals\/soundmanager\/license.txt",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1595,
+          "sha1": "7fafb4f1798fe3c2f9da4fa768a8e9a110546fdc"
+        },
+        {
+          "path": "externals\/soundmanager\/src",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/src\/SoundManager2_SMSound_AS3.as",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 11710,
+          "sha1": "d4b9152dc283b2d55aa9042ff9aefb04cf48faad"
+        },
+        {
+          "path": "externals\/soundmanager\/src\/make-flash9.bat",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 227,
+          "sha1": "ecffd4c7765724778c00b539004e86aa2aa75f99"
+        },
+        {
+          "path": "externals\/soundmanager\/src\/SoundManager2.as",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 16245,
+          "sha1": "582d4c097fc9eb279884604871fef5372e355972"
+        },
+        {
+          "path": "externals\/soundmanager\/src\/make-flash8.bat",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 153,
+          "sha1": "0e715442f4ebdfaa84860aae62294ab5d573555d"
+        },
+        {
+          "path": "externals\/soundmanager\/src\/SoundManager2_AS3.as",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 41524,
+          "sha1": "d4ce2f77e16c094ac7724444f4bd37d42d55db05"
+        },
+        {
+          "path": "externals\/soundmanager\/src\/make-flash8.sh",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 120,
+          "sha1": "9bd21a58cc064144879b2745a41f565f5b77cc9b"
+        },
+        {
+          "path": "externals\/soundmanager\/src\/make-flash9.sh",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 133,
+          "sha1": "d2a6e2516d6d721fff588735d0122b7af5056762"
+        },
+        {
+          "path": "externals\/soundmanager\/swf",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/soundmanager\/swf\/soundmanager2_flash9.swf",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10576,
+          "sha1": "7389be265cc913b189ca581a2c6a9b5236da0b37"
+        },
+        {
+          "path": "externals\/soundmanager\/swf\/soundmanager2_flash_xdomain.zip",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14222,
+          "sha1": "54413c1748a366928488e6c443fa52253efd62e1"
+        },
+        {
+          "path": "externals\/soundmanager\/swf\/soundmanager2.swf",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3349,
+          "sha1": "0085119a1d9d5074592573b2929454f058667e5f"
+        },
+        {
+          "path": "externals\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/scripts\/core.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5750,
+          "sha1": "657038744535015e1438d58cb706d27a2ca38a1f"
+        },
+        {
+          "path": "externals\/scripts\/composer_music.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 12939,
+          "sha1": "0df423995dfc653a400acfcbb10dbf22302aa4cc"
+        },
+        {
+          "path": "externals\/scripts\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/scripts\/player.js",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9252,
+          "sha1": "1fccb07f5d469e4291ca750d7a0990ddc64f9598"
+        },
+        {
+          "path": "externals\/.htaccess",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 147,
+          "sha1": "9f1638a8edbe1c5d28789e017fb35b2f2465f01e"
+        },
+        {
+          "path": "externals\/images",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/nophoto_music_playlist.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8930,
+          "sha1": "f540c3591e7a260a6f8b66898598e65b4e40924f"
+        },
+        {
+          "path": "externals\/images\/nophoto_playlist_main.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8930,
+          "sha1": "f540c3591e7a260a6f8b66898598e65b4e40924f"
+        },
+        {
+          "path": "externals\/images\/spinner_temp.gif",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 404,
+          "sha1": "d5f3b09999556ecb5da33466f4233d1d31b885d0"
+        },
+        {
+          "path": "externals\/images\/play.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 710,
+          "sha1": "ac0429f6d1a531fe49b97c2c33accfb7d23a8a72"
+        },
+        {
+          "path": "externals\/images\/app_music.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2455,
+          "sha1": "a5cb876b3249696b572cbff87d2005efb6e0149e"
+        },
+        {
+          "path": "externals\/images\/thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 14139,
+          "sha1": "71dea2c88cbe8e1280fffce84f7350d4b930103b"
+        },
+        {
+          "path": "externals\/images\/nophoto_playlist_thumb_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5249,
+          "sha1": "3e2460bd9caca9c725e453c724467b3d394c17bf"
+        },
+        {
+          "path": "externals\/images\/types",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "externals\/images\/types\/music.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 385,
+          "sha1": "64b959f3975586119cde2bd5c7141038330678da"
+        },
+        {
+          "path": "externals\/images\/music_noart.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8930,
+          "sha1": "f540c3591e7a260a6f8b66898598e65b4e40924f"
+        },
+        {
+          "path": "externals\/images\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "externals\/images\/nophoto_playlist_thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2878,
+          "sha1": "ff76b170a85d0228653670491bb24fa9f6169c3f"
+        },
+        {
+          "path": "externals\/images\/music_noart_thumb.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2878,
+          "sha1": "ff76b170a85d0228653670491bb24fa9f6169c3f"
+        },
+        {
+          "path": "externals\/images\/Thumbs.db",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 49664,
+          "sha1": "4c33e380a5404069b8f5096e5d64e7d17db45daa"
+        },
+        {
+          "path": "externals\/images\/nophoto_playlist_song_thumb_icon.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5249,
+          "sha1": "3e2460bd9caca9c725e453c724467b3d394c17bf"
+        },
+        {
+          "path": "externals\/images\/new.png",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 713,
+          "sha1": "e7199f19204b178a59d9eb7bbe1522bec4ce48a8"
+        },
+        {
+          "path": "settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.7p2-4.1.7p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 711,
+          "sha1": "acf036e50457d82775600a1d3e79da1c063658e9"
+        },
+        {
+          "path": "settings\/content_user.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3277,
+          "sha1": "50b76b16cb5b1383d6c44dc4e05794b66ea43ff3"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.6p3-4.1.7.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 379,
+          "sha1": "897f92a6929009af5553394bd74d6c7f70098ed8"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.6-4.2.9.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 476,
+          "sha1": "efed0ff8b95e6734af054258acb3a53ea0e55cbd"
+        },
+        {
+          "path": "settings\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2239,
+          "sha1": "052ca439cc128a576102c1340eeaf2ab3cfb340e"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.6-4.1.6p3.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 872,
+          "sha1": "793bb8c86dc140c3fa90f729230a3a5464f46ec9"
+        },
+        {
+          "path": "settings\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 22484,
+          "sha1": "4ee49f9bacded63a242a027a0e65d3753dbfb174"
+        },
+        {
+          "path": "settings\/install.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 40836,
+          "sha1": "c84d788c8643dc3650d0e09715600cb642434ebc"
+        },
+        {
+          "path": "settings\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "settings\/sitemobile\/my.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2303,
+          "sha1": "87ad431dafc567bdf1ecf47bbf272d6a7d39e216"
+        },
+        {
+          "path": "settings\/sitemobile\/content.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2644,
+          "sha1": "344c1272857e86da90938a45253a666d83e46926"
+        },
+        {
+          "path": "settings\/my-upgrade-4.1.8p3-4.2.0.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 577,
+          "sha1": "b36763a6e3ec759e0595ef5202e02e04ebb88e05"
+        },
+        {
+          "path": "settings\/my-upgrade-4.2.0-4.2.1.sql",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 916,
+          "sha1": "5fdb74df2a0369f5c5802d8c12ab2d8b1717bb81"
+        },
+        {
+          "path": "settings\/manifest.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7153,
+          "sha1": "a6d2f1e7eb8e59365517ba550e03285fe3f851bf"
+        },
+        {
+          "path": "views",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/_sitemobilePlayer.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 17715,
+          "sha1": "cad07cb6ea839426c1aecd98161b095d6f47a687"
+        },
+        {
+          "path": "views\/scripts\/playlist",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/playlist\/featured.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2385,
+          "sha1": "371b84fb14bdfe09e3d6369c9929af6db2f9d97a"
+        },
+        {
+          "path": "views\/scripts\/playlist\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1987,
+          "sha1": "d868671e50b440562f27a6e40505b3cae8e3d129"
+        },
+        {
+          "path": "views\/scripts\/playlist\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5416,
+          "sha1": "6fe7ef3669bc3662f34b27786c2ae137e44f6776"
+        },
+        {
+          "path": "views\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/index\/add-music-of-day.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1537,
+          "sha1": "e558db947bb6110a259d158cb0778f4948a62253"
+        },
+        {
+          "path": "views\/scripts\/index\/featured-musics-carousel.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10078,
+          "sha1": "75a9df266cf29615388c2d8ace771bd011916c0b"
+        },
+        {
+          "path": "views\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2938,
+          "sha1": "369230ff0ee92b058d537647e3df3b69d3abe2a1"
+        },
+        {
+          "path": "views\/scripts\/_composeMusic.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5648,
+          "sha1": "2126df2324aae6834a8bbaebed28e2048414a566"
+        },
+        {
+          "path": "views\/scripts\/song",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/song\/append.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1649,
+          "sha1": "c60cf6aa45bd638f5991f7a711f1f5cabd2906b5"
+        },
+        {
+          "path": "views\/scripts\/partialWidget.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1333,
+          "sha1": "907a8d63c43071072ffea6704d0f1442ebad49e7"
+        },
+        {
+          "path": "views\/scripts\/admin-widgets",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-widgets\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1203,
+          "sha1": "da46cc7010b2d1c679d669afc0967a9a946f3904"
+        },
+        {
+          "path": "views\/scripts\/admin-settings",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/readme.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1208,
+          "sha1": "2c34c383e75d012ddd967f3dfbd8943e7dab7154"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 971,
+          "sha1": "fc800aad80cfe6bbd32bca05f066c21b7e85843b"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq_help.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5654,
+          "sha1": "851bddf2ab93f60b98b89aa13f6897082975df41"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/edit-tab.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 452,
+          "sha1": "dfb751880594f2eb9705b05328a4619a0e258f6a"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1120,
+          "sha1": "97e1fe906034ce4360e65bfbeea9b8f0315deb5f"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/add-music-of-day.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 3459,
+          "sha1": "108816be931732e149971386eec0840036cbf3ad"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/widget.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 5539,
+          "sha1": "3f752a48352ac4f8e99fb42a044f8e80451db4bc"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/faq.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 818,
+          "sha1": "1a356f13fad96d671ed0beae976256388df29c07"
+        },
+        {
+          "path": "views\/scripts\/admin-settings\/manage-day-items.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7235,
+          "sha1": "51ce5dfff4c279e3ddf950962fc9ed46ffeed17a"
+        },
+        {
+          "path": "views\/scripts\/_Player.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8403,
+          "sha1": "3866eda0ada0e0595ca4bc02bae964329895d227"
+        },
+        {
+          "path": "views\/scripts\/pagination",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/pagination\/pagination.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1477,
+          "sha1": "86dae28ffbd1e754164a62de8114e5d73afa5b0a"
+        },
+        {
+          "path": "views\/scripts\/admin-manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/index.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 9076,
+          "sha1": "f20eb1b76c1ba94e17a46d400f5984c0abda58e6"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1148,
+          "sha1": "d8727b35b325f7a9df0cf9916d5c175d7b487032"
+        },
+        {
+          "path": "views\/scripts\/admin-manage\/multi-delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1659,
+          "sha1": "f642aa6894b107b1f12664dca6dcf40e7366a0ac"
+        },
+        {
+          "path": "views\/sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/playlist",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/playlist\/delete.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1291,
+          "sha1": "439cc6fce8e1974075a3d661ce6cc6934ce8878a"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/playlist\/edit.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2184,
+          "sha1": "a064d0fdff3a150b738446573bcb3cd43c9ee807"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/index\/create.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2148,
+          "sha1": "d464eb2b70789d0c68a444fdfe447f3006e0cea9"
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/song",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "views\/sitemobile\/scripts\/song\/append.tpl",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 737,
+          "sha1": "a5f5d3c9f4e45c2ca8ada02871891b632e865484"
+        },
+        {
+          "path": "Plugin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Plugin\/Menus.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6689,
+          "sha1": "18abe951638293bd3fe8457e6c5b4a95f2735358"
+        },
+        {
+          "path": "Plugin\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1736,
+          "sha1": "b5a8d92ad9f87564b23c2000e047a2ad1789a0b3"
+        },
+        {
+          "path": "Plugin\/Sitemobile.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8237,
+          "sha1": "eb9bd93aead712669fd8691d6d69495675c26e59"
+        },
+        {
+          "path": "Plugin\/Composer.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 732,
+          "sha1": "755a754c5af2877ebce4cd4000958bc4ff7775b6"
+        },
+        {
+          "path": "Api",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Api\/Core.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1921,
+          "sha1": "22942d1149a3a335214a365f6c30d3010d4691af"
+        },
+        {
+          "path": "Model",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/Playlist.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 10189,
+          "sha1": "13a4edd9d2f08b8ffa817acb236805d2b5f5024e"
+        },
+        {
+          "path": "Model\/DbTable",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Model\/DbTable\/Playlists.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 18461,
+          "sha1": "6d2f456afe70c624b884442c948ed76be2681c80"
+        },
+        {
+          "path": "Model\/DbTable\/PlaylistSongs.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2184,
+          "sha1": "febb0cbeedd83c7083dc2dcf772b06985742e3e5"
+        },
+        {
+          "path": "Model\/DbTable\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Model\/PlaylistSong.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4551,
+          "sha1": "25dde358b70f0cc19091d06ebd26011fd0526d8e"
+        },
+        {
+          "path": "Model\/Exception.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 406,
+          "sha1": "62497e4c659347efceda6a0cc4cc547fdd690c3c"
+        },
+        {
+          "path": "Form",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/ItemOfDayday.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2329,
+          "sha1": "2fb8d0d7c39d30a2027d9df68ed968a4bcbc7574"
+        },
+        {
+          "path": "Form\/Song",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Song\/Append.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2183,
+          "sha1": "6ade4dee650bba76e9b624aa2eaf0141f1cecf6c"
+        },
+        {
+          "path": "Form\/Admin",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Admin\/Manage\/Filter.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 853,
+          "sha1": "58d7195e38009a38ea8eff935d5c7f060efb9ed3"
+        },
+        {
+          "path": "Form\/Admin\/ItemOfDayday.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2674,
+          "sha1": "4ce2a8c9ed3bc986a6003298186e87a2cd2ffbf5"
+        },
+        {
+          "path": "Form\/Admin\/Widget.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 4180,
+          "sha1": "96ae2431e14e9f1a8c9383622484ce9c9aec9f73"
+        },
+        {
+          "path": "Form\/Admin\/EditTab.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2160,
+          "sha1": "cd254d575f5588837b2c23646db52bd40f175939"
+        },
+        {
+          "path": "Form\/Admin\/Global.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 6541,
+          "sha1": "52b3c7abb431179449504d9d8e6b7d69e518bcf3"
+        },
+        {
+          "path": "Form\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7543,
+          "sha1": "55f495a6766095759ba94fa54cfbb624df44cea9"
+        },
+        {
+          "path": "Form\/Delete.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1331,
+          "sha1": "fb9d4509793229cb555d3f303d12e19e2aff9d71"
+        },
+        {
+          "path": "Form\/.htempty",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 0,
+          "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+        },
+        {
+          "path": "Form\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 1954,
+          "sha1": "d7debc66dc4dc61bbfdbd33dd13e0864a4f02c63"
+        },
+        {
+          "path": "Form\/Searchwidget.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 8767,
+          "sha1": "083651792b530bae8d6544791fe94bc775e04fd7"
+        },
+        {
+          "path": "Form\/Sitemobile",
+          "dir": true,
+          "file": false,
+          "perms": "2777",
+          "size": 4096,
+          "sha1": null
+        },
+        {
+          "path": "Form\/Sitemobile\/Create.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 7003,
+          "sha1": "c0816bc1c4f8062d4570f618962471251ad7fb9d"
+        },
+        {
+          "path": "Form\/Sitemobile\/Edit.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 2567,
+          "sha1": "3848eeb70de4c5b6058ae0d120b6af15890ad888"
+        },
+        {
+          "path": "Bootstrap.php",
+          "dir": false,
+          "file": true,
+          "perms": "0777",
+          "size": 593,
+          "sha1": "c6c65e562cdf37b67a6813f5a76b7f2eb6f80e9d"
+        }
+      ]
+    },
+    "application\/languages\/en\/sitepagemusic.csv": {
+      "type": "file",
+      "path": "application\/languages\/en\/sitepagemusic.csv",
+      "structure": {
+        "path": "sitepagemusic.csv",
+        "dir": false,
+        "file": true,
+        "perms": "0777",
+        "size": 13314,
+        "sha1": "9fbfd4dba72f757532a25719499c79a1ff2d1a6f"
+      }
+    }
+  }
+}

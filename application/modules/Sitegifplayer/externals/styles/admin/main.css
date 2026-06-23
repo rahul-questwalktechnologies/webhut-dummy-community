@@ -1,0 +1,184 @@
+/*ADMIN FAQ PAGES START HERE*/
+.sitegifplayer_faq_tabs ul li a {
+	font-size:11px !important;
+}
+.admin_sitegifplayer_files_wrapper {
+ +rounded;
+	background: #e9f4fa;
+	padding: 10px;
+}
+.dark_mode .admin_sitegifplayer_files_wrapper,
+.dark_mode .admin_sitegifplayer_files,
+.dark_mode .admin_sitegifplayer_files > li + li {
+  background: #505050;
+  border-color: #666666;
+}
+.dark_mode .sitegifplayer_collection ul li .info {
+  background: #505050;
+}
+.admin_sitegifplayer_files {
+ +rounded;
+	overflow: hidden;
+	background: #fff;
+	border: 1px solid #ccc;
+	overflow-y: auto;
+	list-style:decimal !important;
+	padding-left:10px;
+}
+.admin_sitegifplayer_files > li {
+	margin-left: 20px;
+	padding: 7px 12px 7px 1px;
+}
+.admin_sitegifplayer_files > li + li {
+	border-top: 1px solid #eee;
+}
+.sitegifplayer_faq li > div {
+	clear:both;
+	border-left:3px solid #ccc;
+	padding:5px 5px 5px 10px;
+	margin:5px;
+	font-family:arial;
+	line-height:18px;
+}
+.sitegifplayer_faq li > div b {
+	font-weight:bold;
+}
+.sitegifplayer_faq li div ul li ul {
+	list-style: circle;
+	padding-left: 10px;
+	margin-left:5px;
+}
+.sitegifplayer_faq li div ul {
+	list-style: disc;
+	padding-left: 10px;
+}
+
+/*ADMIN FAQ PAGES END HERE*/
+
+/* $Id: main.css 2018-01-25 00:00:00Z SocialEngineAddOns Copyright 2018-2019 BigStep Technologies Pvt.Ltd. $ */
+  .sitegifplayer_collection {
+    margin-top: 15px;
+  }
+  .sitegifplayer_collection ul {
+    display: block;
+    overflow: hidden;;
+  }
+.sitegifplayer_collection ul li {
+  border: 1px solid #dfdfdf;
+  box-sizing: border-box;
+  display: inline-block;
+  margin-bottom: 15px;
+  margin-right: .5%;
+  margin-left: .5%;
+  padding: 0;
+  position: relative;
+  vertical-align: top;
+  width: 23.5%;
+  min-height: 200px;
+  cursor: move;
+}
+.sitegifplayer_collection ul li .image {
+  width: 100%;
+  text-align: center;
+  vertical-align:middle;
+  height: 200px;
+  padding-bottom: 60px;
+  background: rgba(0, 0, 0, .05);
+}
+.sitegifplayer_collection ul li .image img {
+max-width: 100%;
+max-height: 200px;
+object-fit: contain;
+width: 100%;
+height: 100%;
+cursor: move !important;
+}
+.sitegifplayer_collection ul li .info {
+  width: 100%;
+  padding: 10px;
+  position: absolute;
+  bottom: 0;
+  box-sizing:border-box;
+  border-bottom: 2px solid #4CAF50;
+  border-top: 1px solid #dfdfdf;
+  background-color: #fff;
+  min-height: 60px;
+}
+.sitegifplayer_collection ul li .info .searchtags {
+  display: inline-block;
+  overflow: hidden;
+  max-height: 36px;
+  width: 90%;
+}
+.sitegifplayer_collection ul li:hover .info .searchtags {
+  max-height: 100%;
+}
+.sitegifplayer_collection ul li .actions {
+  position: absolute;
+top: 10px;
+right: 10px;
+line-height: 30px;
+opacity: 0;
+transition: opacity 0.3s ease-in 0s;
+}
+.sitegifplayer_collection ul li:hover .actions {
+  opacity: 1;
+  transition: opacity 0.3s ease-in 0s;
+}
+.sitegifplayer_collection ul li .actions .buttonlink,
+.sitegifplayer_collection ul li .actions span {
+  margin-right: 0;
+  margin-left: 5px;
+  background-color: rgba(0, 0, 0, .5);
+  border-radius: 2px;
+  padding: 6px 6px 6px 21px;
+  background-position: center;
+}
+.sitegifplayer_collection ul li .actions span {
+  padding: 0px 7px;
+  display: inline;
+  float: left;
+}
+.sitegifplayer_collection ul li .actions span input {
+  margin: 0;
+ }
+.sitegifplayer_collection .buttonlink.aaf_banner_icon_edit, .sitegifplayer_collection .buttonlink.aaf_banner_icon_delete {
+  padding: 0px 0px 0px 8px !important;	
+}
+.sitegifplayer_collection .aaf_banner_icon_edit::before {
+  content: '\\f040';
+  font-family: fontawesome;
+  color: #fff;
+  font-weight: normal;
+  font-size: 14px;
+  text-decoration: none;
+}
+.sitegifplayer_collection .aaf_banner_icon_delete::before {
+  content: '\\f1f8';
+  font-family: fontawesome;
+  color: #fff;
+  font-size: 16px;
+  font-weight: normal;
+  text-decoration: none;
+}
+.sitegifplayer_collection .aaf_banner_icon_edit:hover, .sitegifplayer_collection .aaf_banner_icon_delete:hover {
+	text-decoration: none;
+}
+.giphy_import_progress .info {
+border-bottom-color: #ff9800 !important; 
+}
+.sitegifplayer_play,
+.sitegifplayer_stop  {
+display: none !important;
+}
+.sitegifplayer_icon_upload{
+  background-image: url(~/application/modules/Sitegifplayer/externals/images/icons/photo.png);
+}
+.sitegifplayer_icon_add {
+  background-image:url(~/application/modules/Sitegifplayer/externals/images/admin/add.png);
+}
+#global_page_sitegifplayer-admin-gifphoto-add-more #demo-fallback #fallback {
+  outline: none;
+  -moz-outline: none;
+  -webkit-outline: none;
+}

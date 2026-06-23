@@ -1,0 +1,69 @@
+# Email notification for page admins contacts
+"_EMAIL_SITECOUPON_EMAIL_NOTIFICATION_TITLE";"Coupon Code Email Notification"
+"_EMAIL_SITECOUPON_EMAIL_NOTIFICATION_DESCRIPTION";"This email is sent to Selected users."
+"_EMAIL_SITECOUPON_EMAIL_NOTIFICATION_SUBJECT";"[subject]"
+"_EMAIL_SITECOUPON_EMAIL_NOTIFICATION_BODY";"
+[template_header]
+[header]
+
+Coupon Code: [code]
+
+[message]
+
+To see other available coupons, click on the link below, or copy-paste it in your browser: 
+[object_link]
+
+[footer]
+[template_footer]"
+
+
+"Coupons";"Coupons"
+"For Advertising";"For Advertising"
+"Coupons";"Coupons"
+"Processing Payment";"Processing Payment"
+"Processing Request. Please wait .....";"Processing Request. Please wait ....."
+"All Items";"All Items"
+"For ";"For "
+"Valid Till:";"Valid Till:"
+"Never Expire";"Never Expire"
+"Coupon Code: ";"Coupon Code: "
+"Discount Value: ";"Discount Value: "
+"Take Print";"Take Print"
+"Select and Copy Code to use";"Select and Copy Code to use"
+"Coupon Discount Value";"Coupon Discount Value"
+" coupons left.";" coupons left."
+" coupon left.";" coupon left."
+"More Coupons";"More Coupons"
+"See All";"See All"
+"Select & Copy to Use";"Select & Copy to Use"
+"There are no coupons.";"There are no coupons."
+"This coupon code is valid.";"This coupon code is valid."
+"Discount Price:";"Discount Price:"
+"Free";"Free"
+"daily";"daily"
+"Show Coupons For:";"Show Coupons For:"
+"Print Coupon";"Print Coupon"
+"No Coupons have been created yet.";"No Coupons have been created yet."
+"This is a free page package. One does not need to pay for creating a page of this package.";"This is a free page package. One does not need to pay for creating a page of this package."
+"Tip: How to Use Coupon Codes?";"Tip: How to Use Coupon Codes?"
+"1. Select and copy the ""Coupon Code"".";"1. Select and copy the ""Coupon Code""."
+"2. While making payment, paste or type the coupon code in the ""Coupon Code"" box.";"2. While making payment, paste or type the coupon code in the ""Coupon Code"" box."
+"3. Click on ""Apply Code"" button.";"3. Click on ""Apply Code"" button."
+"4. Complete your order.";"4. Complete your order."
+"Avaible Networks";"Avaible Networks"
+"There are no coupons.";"There are no coupons."
+"Discount Coupons";"Discount Coupons"
+
+
+
+"For Pages";"For Pages"
+"For Advertising";"For Advertising"
+"For Subscription";"For Subscription"
+"For Businesses";"For Businesses"
+"For All Items";"For All Items"
+
+"Coupon discount";"Coupon discount"
+"Have a coupon code? Enter it to avail discount.";"Have a coupon code? Enter it to avail discount."
+"Apply Code";"Apply Code"
+"Discount Coupons";"Discount Coupons"
+"ACTIVITY_CATEGORY_TYPE_SITECOUPON";"Coupon / Offers"
