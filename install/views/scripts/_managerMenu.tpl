@@ -10,7 +10,11 @@
  * @author     John
  */
 ?>
-
+<style>
+.packagemanager .navigation {
+  width: 158px !important;
+}
+</style>
 <?php if( isset($this->layout()->mainNavigation) ): ?>
   <div class="tabs packagemanager">
     <?php

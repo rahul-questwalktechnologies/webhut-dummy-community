@@ -58,7 +58,7 @@
       <div class='topbar_wrapper'>
         <div class="topbar">
           <div class='logo'>
-            <img src="externals/images/socialengine_logo_admin.png" alt="" />
+            <p style="color:#0b578c!important;font-size: 30px;">WebHut</p>
           </div>
           <?php if( !$this->layout()->inInstall ): ?>
             <div class='topmenu'>

@@ -21,7 +21,7 @@
 </p>
 
 <?php
-echo 'More info: <a href="https://community.socialengine.com/blogs/597/22/packages-plugins" target="_blank">See KB article</a>.';
+// echo 'More info: <a href="https://community.socialengine.com/blogs/597/22/packages-plugins" target="_blank">See KB article</a>.';
 ?>
 <br />
 

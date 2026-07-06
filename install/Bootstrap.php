@@ -415,28 +415,28 @@ class Install_Bootstrap extends Zend_Application_Bootstrap_Bootstrap
                 'label' => 'Manage Packages',
                 'route' => 'manage',
             ),
-            array(
-                'label' => 'Developer SDK',
-                //'route' => 'sdk',
-                'route' => 'default',
-                'controller' => 'sdk',
-            ),
-            array(
-                'label' => 'Import Tools',
-                //'route' => 'import',
-                'route' => 'default',
-                'controller' => 'import',
-            ),
-            array(
-                'label' => 'Other Tools',
-                //'route' => 'tools',
-                'route' => 'default',
-                'controller' => 'tools',
-            ),
-            array(
-                'label' => 'Logout',
-                'route' => 'logout',
-            ),
+            // array(
+            //     'label' => 'Developer SDK',
+            //     //'route' => 'sdk',
+            //     'route' => 'default',
+            //     'controller' => 'sdk',
+            // ),
+            // array(
+            //     'label' => 'Import Tools',
+            //     //'route' => 'import',
+            //     'route' => 'default',
+            //     'controller' => 'import',
+            // ),
+            // array(
+            //     'label' => 'Other Tools',
+            //     //'route' => 'tools',
+            //     'route' => 'default',
+            //     'controller' => 'tools',
+            // ),
+            // array(
+            //     'label' => 'Logout',
+            //     'route' => 'logout',
+            // ),
         ));
 
         Zend_Registry::set('Install_Navigation_Main', $navigation);
