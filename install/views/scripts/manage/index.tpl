@@ -28,14 +28,15 @@
 <br />
 
 <div>
-    <a class="buttonlink admin_packages_add" href="<?php echo $this->url(array('action' => 'select')) ?>">Install New Packages</a>
+    <a class="buttonlink admin_packages_add" href="<?php echo $this->url(array('action' => 'select')) ?>">Install New
+        Packages</a>
 </div>
 
 <br />
 
 <?php if( !empty($this->installedPackages) ): ?>
-    <ul class="admin_packages">
-        <?php foreach( $this->installedPackages as $packageInfo ):
+<ul class="admin_packages">
+    <?php foreach( $this->installedPackages as $packageInfo ):
             $package = $packageInfo['package'];
             $upgradeable = $packageInfo['upgradeable'];
             $upgrade_version = null;
@@ -44,50 +45,50 @@
                 $upgrade_version = $this->remoteVersions[$package->getGuid()]['version'];
             }
             ?>
-            <li<?php if( $upgradeable ) echo ' class="upgradeable"' ?>>
+    <li<?php if( $upgradeable ) echo ' class="upgradeable"' ?>>
 
-                <?php if( !empty($packageInfo['navigation']) ): ?>
-                    <div class='admin_packages_options'>
-                        <ul>
-                            <?php foreach( $packageInfo['navigation'] as $navInfo ): ?>
-                                <li>
-                                    <a href="<?php echo $navInfo['href'] ?>">
-                                        <?php echo $navInfo['label'] ?>
-                                    </a>
-                                </li>
-                            <?php endforeach; ?>
-                        </ul>
-                    </div>
-                <?php endif; ?>
+        <?php if( !empty($packageInfo['navigation']) ): ?>
+        <div class='admin_packages_options'>
+            <ul>
+                <?php foreach( $packageInfo['navigation'] as $navInfo ): ?>
+                <li>
+                    <a href="<?php echo $navInfo['href'] ?>">
+                        <?php echo $navInfo['label'] ?>
+                    </a>
+                </li>
+                <?php endforeach; ?>
+            </ul>
+        </div>
+        <?php endif; ?>
 
-                <div class="admin_packages_title">
-                    <h4>
-                        <?php echo $package->getMeta()->getTitle() ?>
-                        <span class="admin_packages_version">
-              <?php echo $package->getVersion() ?>
+        <div class="admin_packages_title">
+            <h4>
+                <?php echo $package->getMeta()->getTitle() ?>
+                <span class="admin_packages_version">
+                    <?php echo $package->getVersion() ?>
+                </span>
+            </h4>
+            <!-- <span class="admin_packages_author">
+                by <?php //echo join(', ', $package->getMeta()->getAuthors()) ?>
+            </span> -->
+            <?php if( isset($packageInfo['database']['version']) && version_compare($packageInfo['database']['version'], $package->getVersion(), '<') ): ?>
+            <span class="admin_packages_warning">
+                Warning: Your database structure for this package is out of date.
+                The version you currently have is <?php echo $packageInfo['database']['version'] ?>.
+                Please complete the installation of this package to resolve this problem.
             </span>
-                    </h4>
-                    <span class="admin_packages_author">
-            by <?php echo join(', ', $package->getMeta()->getAuthors()) ?>
-          </span>
-                    <?php if( isset($packageInfo['database']['version']) && version_compare($packageInfo['database']['version'], $package->getVersion(), '<') ): ?>
-                        <span class="admin_packages_warning">
-            Warning: Your database structure for this package is out of date.
-            The version you currently have is <?php echo $packageInfo['database']['version'] ?>.
-            Please complete the installation of this package to resolve this problem.
-          </span>
-                    <?php endif; ?>
-                </div>
+            <?php endif; ?>
+        </div>
 
-            </li>
+        </li>
         <?php endforeach; ?>
-    </ul>
+</ul>
 <?php else: ?>
-    <div class="tip">
+<div class="tip">
     <span>
-      You do not have any packages installed yet.
+        You do not have any packages installed yet.
     </span>
-    </div>
+</div>
 <?php endif; ?>
 
 
@@ -140,8 +141,3 @@
   </li>
 </ul>
 -->
-
-
-
-
-
