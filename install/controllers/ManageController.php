@@ -501,6 +501,54 @@ class ManageController extends Zend_Controller_Action
                 @unlink($removeFile);
             }
         }
+            
+        $packageData = $packageFile->toArray();
+
+        $pluginName = $packageData['name'] ?? '';
+        $hostname = $_SERVER['HTTP_HOST'];
+            
+        $secretKey = 'WEBHUT_PLUGIN_SECRET_2026';
+
+        $signature = hash_hmac(
+            'sha256',
+            $pluginName . '|' . strtolower($hostname),
+            $secretKey
+        );
+        
+        $url = "https://webhut.net/store-admin/index.php/License/verify_plugin?"
+            . http_build_query([
+                'name'      => $pluginName,
+                'hostname'  => $hostname,
+                'signature' => $signature
+            ]);
+
+        $ch = curl_init($url);
+
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        curl_setopt($ch, CURLOPT_TIMEOUT, 15);
+
+        $response = curl_exec($ch);
+
+        curl_close($ch);
+
+        $result = json_decode($response, true);
+
+        if (empty($result['success'])) {
+            // Remove extracted package if license verification fails
+            if (isset($outputPath) && is_dir($outputPath)) {
+                try {
+                    Engine_Package_Utilities::fsRmdirRecursive($outputPath, true);
+                } catch (Exception $e) {
+                    // Ignore cleanup error
+                }
+            }
+
+            $this->view->error = !empty($result['message'])
+                ? $result['message']
+                : 'Plugin license verification failed.';
+
+            return;
+        }
 
         $this->view->status = 1;
         $this->view->packagesInfo = $packagesInfo;
