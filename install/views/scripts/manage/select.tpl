@@ -218,11 +218,13 @@
 
         // Bad response
         if( !$type(responseJSON) ) {
-          uploadMessageEl.set('html', 'Extract error: Bad response');
+          // uploadMessageEl.set('html', 'Extract error: Bad response');
+          uploadMessageEl.html('Extract error: ' + responseJSON.error);
 
         // Error
         } else if( $type(responseJSON.error) ) {
-          uploadMessageEl.set('html', 'Extract error: ' + responseJSON.error);
+          // uploadMessageEl.set('html', 'Extract error: ' + responseJSON.error);
+          uploadMessageEl.html('Extract error: ' + responseJSON.error);
 
         // Okay
         } else if( $type(responseJSON.status) ) {
@@ -230,7 +232,8 @@
 
         // Wth
         } else {
-          uploadMessageEl.set('html', 'Unknown extract error: ' + responseText);
+          // uploadMessageEl.set('html', 'Unknown extract error: ' + responseText);
+          uploadMessageEl.html('Unknown extract error: ' + responseText);
         }
 
         // Check for more extraction
