@@ -10,7 +10,7 @@ defined('_ENGINE') or die('Access Denied'); return array(
   'options' => array(
     'save_path' => 'session',
     'use_only_cookies' => true,
-    'remember_me_seconds' => 864000,
+    'remember_me_seconds' => 86400,
     'gc_maxlifetime' => 86400,
     'cookie_httponly' => false,
   ),

@@ -487,7 +487,7 @@ class User_AuthController extends Core_Controller_Action_Standard
 
         // Remember
         if( @$remember ) {
-            $lifetime = 1209600; // Two weeks
+            $lifetime = 86400; // 24 hours
             Zend_Session::getSaveHandler()->setLifetime($lifetime, true);
             Zend_Session::rememberMe($lifetime);
         }
