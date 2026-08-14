@@ -18,6 +18,7 @@
  */
  
 require(realpath(dirname(__FILE__) . '/..') . DIRECTORY_SEPARATOR . 'Api' . DIRECTORY_SEPARATOR . 'Twitter'.DIRECTORY_SEPARATOR.'autoload.php');
+require_once APPLICATION_PATH . '/application/settings/license.php'; 
 use TwitterSE\TwitterOAuth\TwitterOAuth;
 
 class User_AuthController extends Core_Controller_Action_Standard
@@ -317,6 +318,23 @@ class User_AuthController extends Core_Controller_Action_Standard
             }
             // Should be handled by hooks or payment
             //return;
+        }
+
+        if ($_SERVER['HTTP_HOST'] != 'localhost') {
+            $licenseStatus = $this->_checkLicenseStatus($_SERVER['HTTP_HOST']);
+            if ($licenseStatus !== 'active') {
+                $this->view->status = false;
+
+                if ($licenseStatus === 'expired') {
+                    $error = Zend_Registry::get('Zend_Translate')->_('Your subscription has expired. Please contact support to renew your plan.');
+                } else {
+                    $error = Zend_Registry::get('Zend_Translate')->_('Unable to verify your subscription right now. Please try again in a few minutes.');
+                }
+
+                $form->getDecorator('errors')->setOption('escape', false);
+                $form->addError($error);
+                return;
+            }
         }
 
         // Handle subscriptions
@@ -1206,5 +1224,27 @@ class User_AuthController extends Core_Controller_Action_Standard
                     return false;
                 }
             }
-        }        
+        } 
+        
+        protected function _checkLicenseStatus($domain) {
+            $license_key = defined('WEBHUT_LICENSE_KEY') ? WEBHUT_LICENSE_KEY : '';
+            $tempUrl = 'https://webhut.net/store-admin/index.php/api/check_license?domain_name=' . urlencode($domain) . '&license_key=' . urlencode($license_key);
+
+            $ch = curl_init();
+            curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
+            curl_setopt($ch, CURLOPT_URL, $tempUrl);
+            curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 3);
+            curl_setopt($ch, CURLOPT_TIMEOUT, 5);
+            $response = curl_exec($ch);
+            curl_close($ch);
+
+            if ($response) {
+                $data = json_decode($response, true);
+                if (isset($data['status'])) {
+                    return $data['status'];
+                }
+            }
+
+            return 'unreachable';
+        }
 }
