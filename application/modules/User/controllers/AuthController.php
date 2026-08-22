@@ -94,7 +94,157 @@ class User_AuthController extends Core_Controller_Action_Standard
            $user_select = $user_table->select()
                         ->where('email = ?', $user_email_community);          // If post exists
            $user = $user_table->fetchRow($user_select);
-           if(isset($user->user_id) && !empty($user->user_id)) {          
+           if(isset($user->user_id) && !empty($user->user_id)) {  
+                // Check license before auto-login
+                if ($_SERVER['HTTP_HOST'] != 'localhost') {
+                    $licenseStatus = $this->_checkLicenseStatus($_SERVER['HTTP_HOST']);
+                    if ($licenseStatus !== 'active') {
+
+                        $heading = ($licenseStatus === 'expired') ? 'Your plan has expired' : "Can't verify your subscription";
+                        $message = ($licenseStatus === 'expired')
+                            ? 'Renew your plan from the dashboard to restore access to your community.'
+                            : "We couldn't reach the subscription server. Please try again in a few minutes.";
+                        $statusLabel = ($licenseStatus === 'expired') ? 'STATUS: EXPIRED' : 'STATUS: UNREACHABLE';
+
+                        $heading = htmlspecialchars($heading);
+                        $message = htmlspecialchars($message);
+                        $statusLabel = htmlspecialchars($statusLabel);
+
+                        echo <<<HTML
+                            <!DOCTYPE html>
+                            <html lang="en">
+                            <head>
+                            <meta charset="UTF-8">
+                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                            <title>{$heading}</title>
+                            <link rel="preconnect" href="https://fonts.googleapis.com">
+                            <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+                            <style>
+                            :root {
+                                --blue-900: #0a2e52;
+                                --blue-700: #12508c;
+                                --blue-500: #1a7fe8;
+                                --amber-500: #e8a33d;
+                                --amber-100: #fdf1de;
+                                --ink: #1a1a2e;
+                                --slate: #5b6b82;
+                                --white: #ffffff;
+                            }
+                            * { box-sizing: border-box; }
+                            body {
+                                margin: 0;
+                                min-height: 100vh;
+                                display: flex;
+                                align-items: center;
+                                justify-content: center;
+                                padding: 24px;
+                                font-family: 'Nunito', sans-serif;
+                                background:
+                                radial-gradient(circle at 15% 20%, rgba(255,255,255,0.06), transparent 40%),
+                                radial-gradient(circle at 85% 80%, rgba(255,255,255,0.05), transparent 40%),
+                                linear-gradient(135deg, var(--blue-900), var(--blue-700) 55%, var(--blue-500));
+                            }
+                            .card {
+                                background: var(--white);
+                                border-radius: 20px;
+                                padding: 48px 40px 40px;
+                                max-width: 420px;
+                                width: 100%;
+                                text-align: center;
+                                box-shadow: 0 24px 60px rgba(10, 46, 82, 0.35);
+                                animation: rise 0.5s ease-out;
+                            }
+                            @media (prefers-reduced-motion: reduce) {
+                                .card { animation: none; }
+                            }
+                            @keyframes rise {
+                                from { opacity: 0; transform: translateY(12px); }
+                                to { opacity: 1; transform: translateY(0); }
+                            }
+                            .status-chip {
+                                display: inline-block;
+                                font-family: 'Roboto Mono', monospace;
+                                font-size: 11px;
+                                font-weight: 500;
+                                letter-spacing: 0.08em;
+                                color: var(--amber-500);
+                                background: var(--amber-100);
+                                padding: 5px 12px;
+                                border-radius: 20px;
+                                margin-bottom: 24px;
+                            }
+                            .ring-wrap {
+                                position: relative;
+                                width: 96px;
+                                height: 96px;
+                                margin: 0 auto 24px;
+                            }
+                            .ring-wrap svg.ring { position: absolute; top: 0; left: 0; }
+                            .ring-wrap .glass {
+                                position: absolute;
+                                top: 50%;
+                                left: 50%;
+                                transform: translate(-50%, -50%);
+                            }
+                            h1 {
+                                font-size: 24px;
+                                font-weight: 800;
+                                color: var(--ink);
+                                margin: 0 0 12px;
+                                line-height: 1.3;
+                            }
+                            p {
+                                font-size: 15px;
+                                font-weight: 600;
+                                color: var(--slate);
+                                line-height: 1.6;
+                                margin: 0 0 32px;
+                            }
+                            .btn-dashboard {
+                                display: inline-block;
+                                background: linear-gradient(135deg, var(--blue-500), #3faeff);
+                                color: var(--white);
+                                text-decoration: none;
+                                font-weight: 800;
+                                font-size: 15px;
+                                padding: 14px 32px;
+                                border-radius: 10px;
+                                box-shadow: 0 6px 18px rgba(26, 127, 232, 0.35);
+                                transition: transform 0.15s, opacity 0.15s;
+                            }
+                            .btn-dashboard:hover { transform: translateY(-2px); opacity: 0.92; }
+                            .btn-dashboard:focus-visible { outline: 3px solid var(--amber-500); outline-offset: 3px; }
+                            </style>
+                            </head>
+                            <body>
+                            <div class="card">
+                                <span class="status-chip">{$statusLabel}</span>
+
+                                <div class="ring-wrap">
+                                <svg class="ring" width="96" height="96" viewBox="0 0 96 96">
+                                    <circle cx="48" cy="48" r="42" fill="none" stroke="#eef2f7" stroke-width="7"/>
+                                    <circle cx="48" cy="48" r="42" fill="none" stroke="var(--amber-500)" stroke-width="7"
+                                    stroke-linecap="round" stroke-dasharray="22 242" transform="rotate(-90 48 48)"/>
+                                </svg>
+                                <svg class="glass" width="34" height="34" viewBox="0 0 44 44">
+                                    <path d="M10 4 H34 M10 40 H34" stroke="var(--amber-500)" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M12 6 L32 6 L22 21 Z" fill="none" stroke="var(--amber-500)" stroke-width="2.5" stroke-linejoin="round"/>
+                                    <path d="M12 38 L32 38 L22 23 Z" fill="var(--amber-500)"/>
+                                </svg>
+                                </div>
+
+                                <h1>{$heading}</h1>
+                                <p>{$message}</p>
+
+                                <a class="btn-dashboard" href="https://webhut.net/store-admin/">Go to Dashboard</a>
+                            </div>
+                            </body>
+                            </html>
+                            HTML;
+                        die();
+                    }
+                }
+
                 // Login
                 Zend_Auth::getInstance()->getStorage()->write($user->getIdentity());
                 if ($user_auto_login_admin) {
@@ -326,9 +476,17 @@ class User_AuthController extends Core_Controller_Action_Standard
                 $this->view->status = false;
 
                 if ($licenseStatus === 'expired') {
-                    $error = Zend_Registry::get('Zend_Translate')->_('Your subscription has expired. Please contact support to renew your plan.');
+                    if($user->level_id == 1 || $user->level_id == 2) {
+                        $error = Zend_Registry::get('Zend_Translate')->_('Your subscription has expired. Please contact support to renew your plan.');
+                    } else {
+                        $error = Zend_Registry::get('Zend_Translate')->_("This account can't sign in right now. Please try again later or contact the site administrator.");
+                    }
                 } else {
-                    $error = Zend_Registry::get('Zend_Translate')->_('Unable to verify your subscription right now. Please try again in a few minutes.');
+                    if($user->level_id == 1 || $user->level_id == 2) {
+                        $error = Zend_Registry::get('Zend_Translate')->_('Unable to verify your subscription right now. Please try again in a few minutes.');
+                    } else {
+                        $error = Zend_Registry::get('Zend_Translate')->_("This account can't sign in right now. Please try again later or contact the site administrator.");
+                    }
                 }
 
                 $form->getDecorator('errors')->setOption('escape', false);
