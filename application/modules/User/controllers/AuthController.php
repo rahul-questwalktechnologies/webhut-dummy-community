@@ -103,7 +103,7 @@ class User_AuthController extends Core_Controller_Action_Standard
                         $heading = ($licenseStatus === 'expired') ? 'Your plan has expired' : "Can't verify your subscription";
                         $message = ($licenseStatus === 'expired')
                             ? 'Renew your plan from the dashboard to restore access to your community.'
-                            : "We couldn't reach the subscription server. Please try again in a few minutes.";
+                            : "We couldn't reach the subscription server.";
                         $statusLabel = ($licenseStatus === 'expired') ? 'STATUS: EXPIRED' : 'STATUS: UNREACHABLE';
 
                         $heading = htmlspecialchars($heading);
@@ -477,15 +477,15 @@ class User_AuthController extends Core_Controller_Action_Standard
 
                 if ($licenseStatus === 'expired') {
                     if($user->level_id == 1 || $user->level_id == 2) {
-                        $error = Zend_Registry::get('Zend_Translate')->_('Your subscription has expired. Please contact support to renew your plan.');
+                        $error = Zend_Registry::get('Zend_Translate')->_('Your subscription has expired. <a href="https://webhut.net/store-admin/index.php/dashboard">Click here to renew</a>.');
                     } else {
-                        $error = Zend_Registry::get('Zend_Translate')->_("This account can't sign in right now. Please try again later or contact the site administrator.");
+                        $error = Zend_Registry::get('Zend_Translate')->_("This account can't sign in right now. Please try again later.");
                     }
                 } else {
                     if($user->level_id == 1 || $user->level_id == 2) {
-                        $error = Zend_Registry::get('Zend_Translate')->_('Unable to verify your subscription right now. Please try again in a few minutes.');
+                        $error = Zend_Registry::get('Zend_Translate')->_("This account can't sign in right now. Please try again later.");
                     } else {
-                        $error = Zend_Registry::get('Zend_Translate')->_("This account can't sign in right now. Please try again later or contact the site administrator.");
+                        $error = Zend_Registry::get('Zend_Translate')->_("This account can't sign in right now. Please try again later.");
                     }
                 }
 
