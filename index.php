@@ -1,4 +1,5 @@
 <?php
+
 /**
  * @package     Engine_Core
  * @version     $Id: index.php 9764 2012-08-17 00:04:31Z matthew $
@@ -17,7 +18,7 @@ define('_ENGINE_R_BASE', dirname($_SERVER['SCRIPT_NAME']));
 define('_ENGINE_R_FILE', $_SERVER['SCRIPT_NAME']);
 
 include dirname(__FILE__)
-    . DIRECTORY_SEPARATOR.
+    . DIRECTORY_SEPARATOR .
     'boot.php';
 
 $boot = new Engine_Boot(dirname(__FILE__));

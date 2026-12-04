@@ -301,7 +301,7 @@ class Core_AdminSettingsController extends Core_Controller_Action_Admin
     public function performanceAction()
     {
         $settingFile = APPLICATION_PATH . '/application/settings/cache.php';
-        $defaultFilePath = APPLICATION_PATH . '/temporary/cache';
+        $defaultFilePath = Engine_Cache_Directory::resolve();
 
         if (file_exists($settingFile)) {
             $currentCache = include $settingFile;
@@ -325,6 +325,11 @@ class Core_AdminSettingsController extends Core_Controller_Action_Admin
             );
         }
         $currentCache['default_file_path'] = $defaultFilePath;
+        if (isset($currentCache['backend']['File'])) {
+            $currentCache['backend']['File']['cache_dir'] = Engine_Cache_Directory::resolve(
+                $currentCache['backend']['File']['cache_dir'] ?? null
+            );
+        }
         $this->view->form = $form = new Core_Form_Admin_Settings_Performance();
 
         // pre-fill form with proper cache type
@@ -390,7 +395,7 @@ class Core_AdminSettingsController extends Core_Controller_Action_Admin
             switch ($this->getRequest()->getPost('type')) {
                 case 'File':
                     $options['file_locking'] = (bool) $this->_getParam('file_locking');
-                    $options['cache_dir'] = $this->_getParam('file_path');
+                    $options['cache_dir'] = Engine_Cache_Directory::resolve($this->_getParam('file_path'));
                     if (!is_writable($options['cache_dir'])) {
                         $options['cache_dir'] = $defaultFilePath;
                         $form->getElement('file_path')->setValue($defaultFilePath);

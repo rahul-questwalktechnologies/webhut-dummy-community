@@ -280,6 +280,13 @@ class Core_Bootstrap extends Engine_Application_Bootstrap_Abstract
             return null;
         }
 
+        // Keep the environment override effective after admin settings are saved.
+        if (isset($options['backend']['File'])) {
+            $options['backend']['File']['cache_dir'] = Engine_Cache_Directory::resolve(
+                $options['backend']['File']['cache_dir'] ?? null
+            );
+        }
+
         // Create cache
         $frontend = key($options['frontend']);
         $backend = key($options['backend']);

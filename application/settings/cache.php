@@ -1,5 +1,6 @@
 <?php
 defined('_ENGINE') or die('Access Denied');
+require_once APPLICATION_PATH . '/application/libraries/Engine/Cache/Directory.php';
 return array (
   'default_backend' => 'File',
   'frontend' => 
@@ -18,8 +19,8 @@ return array (
     'File' => 
     array (
       'file_locking' => true,
-      'cache_dir' => '/var/www/html/dummy-community/temporary/cache',
+      'cache_dir' => Engine_Cache_Directory::resolve(),
     ),
   ),
-  'default_file_path' => '/var/www/html/dummy-community/temporary/cache',
+  'default_file_path' => Engine_Cache_Directory::resolve(),
 ); ?>

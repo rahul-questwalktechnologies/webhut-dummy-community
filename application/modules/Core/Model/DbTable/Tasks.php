@@ -465,6 +465,11 @@ class Core_Model_DbTable_Tasks extends Engine_Db_Table
     curl_setopt($curl_handle, CURLOPT_RETURNTRANSFER, true);
     curl_setopt($curl_handle, CURLOPT_HTTPHEADER, array('Host: ' . $_SERVER['HTTP_HOST']));
 
+    // Only dispatch the background task. Waiting for it can deadlock a single
+    // FastCGI worker, because that worker is still serving this request.
+    curl_setopt($curl_handle, CURLOPT_CONNECTTIMEOUT_MS, 500);
+    curl_setopt($curl_handle, CURLOPT_TIMEOUT_MS, 1000);
+
     // Try to handle basic htauth
     if( !empty($_SERVER['PHP_AUTH_USER']) && !empty($_SERVER['PHP_AUTH_PW']) ) {
       curl_setopt($curl_handle, CURLOPT_HTTPAUTH, CURLAUTH_BASIC);

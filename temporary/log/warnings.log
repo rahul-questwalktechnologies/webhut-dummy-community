@@ -61278,3 +61278,1495 @@ Stack trace:
 #8 /var/www/html/dummy-community/index.php(24): Engine_Boot->boot()
 #9 {main}
 
+2026-12-04T08:18:28+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 778e73
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T08:18:30+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: d875e3
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T08:18:30+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: d43014
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T08:18:30+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: 481c2d
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T08:23:32+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 029366
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T08:25:14+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: ded7a2
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T08:25:15+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 6d1620
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T08:25:15+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: c1e836
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T08:25:15+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: 1ae47f
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T08:30:16+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 6fb993
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T09:04:02+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: d6dbe0
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T09:04:03+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 13fdd4
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T09:04:03+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: 1b3f0d
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T09:04:03+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: dea5d4
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T09:09:05+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: c2652a
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(24): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T09:15:53+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 1962a9
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T09:15:55+00:00 WARN (4): [2] Undefined variable $mod (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Seaocore\customFunctions.php) [13]
+Error Code: 576217
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Seaocore\widgets\menu-mini\index.tpl(61): engine_array_filter(Array)
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(128): Engine_View_Helper_Content->renderWidget('seaocore.menu-mini', Array)
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#32 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#33 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#34 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#35 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#36 {main}
+
+2026-12-04T09:15:55+00:00 WARN (4): [2] Undefined variable $mod (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Seaocore\customFunctions.php) [13]
+Error Code: 54e959
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Seaocore\widgets\menu-mini\index.tpl(61): engine_array_filter(Array)
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(128): Engine_View_Helper_Content->renderWidget('seaocore.menu-mini', Array)
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#32 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#33 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#34 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#35 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#36 {main}
+
+2026-12-04T09:15:56+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: a53429
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:56+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: b3c8dd
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:56+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 086f17
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:56+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 7a838d
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:56+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 5ee02d
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:56+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 378c6b
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:56+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 384c99
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:56+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: fa09ed
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: bf9191
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: cfb374
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: b0f4e2
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 2fee8a
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 2a965f
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: d9c140
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 9c34d5
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: b44ca5
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 087bf3
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: e7be36
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:57+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 732d2a
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:58+00:00 NOTICE (5): [8] Only variables should be passed by reference (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\menu-main\Controller.php) [30]
+Error Code: 02722a
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(260): Sitecoretheme_Widget_MenuMainController->indexAction()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(80): Engine_Content_Element_Abstract->render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl(144): Engine_View_Helper_Content->renderWidget('sitecoretheme.menu-main', Array)
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#25 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#26 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#27 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#28 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#29 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#30 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#31 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#32 {main}
+
+2026-12-04T09:15:58+00:00 WARN (4): [2] Undefined array key "searched_from_page" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl) [302]
+Error Code: a1d033
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#25 {main}
+
+2026-12-04T09:15:58+00:00 WARN (4): [2] Undefined array key "searched_from_page_id" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Sitecoretheme\widgets\header\index.tpl) [304]
+Error Code: 269a06
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(298): Zend_View_Abstract->render()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Widget\Abstract.php(264): Engine_Content_Widget_Abstract->renderScript()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Widget.php(73): Engine_Content_Widget_Abstract->render('index')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(583): Engine_Content_Element_Widget->_render()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Decorator\Children.php(31): Engine_Content_Element_Abstract->render()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content\Element\Abstract.php(594): Engine_Content_Decorator_Children->render('')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Content.php(219): Engine_Content_Element_Abstract->render()
+#11 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\View\Helper\Content.php(47): Engine_Content->render('header')
+#12 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(349): Engine_View_Helper_Content->content('header')
+#13 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\layouts\scripts\default.tpl(15): Zend_View_Abstract->__call('content', Array)
+#14 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View.php(157): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#15 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\View\Abstract.php(888): Zend_View->_run('D:\xampp_3\htdocs\matt\webhut-du...')
+#16 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout.php(796): Zend_View_Abstract->render()
+#17 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Layout\Controller\Plugin\Layout.php(143): Zend_Layout->render()
+#18 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Plugin\Broker.php(333): Zend_Layout_Controller_Plugin_Layout->postDispatch(Zend_Controller_Request_Http)
+#19 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(965): Zend_Controller_Plugin_Broker->postDispatch(Zend_Controller_Request_Http)
+#20 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#21 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#22 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#23 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#24 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#25 {main}
+
+2026-12-04T09:20:59+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: eaa2cb
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:37:34+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: f5fff9
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:37:35+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 32d8ff
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:37:35+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: f614e1
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:37:35+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: cd664e
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:38:27+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 7e7554
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:38:28+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: 736114
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:38:28+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: 074295
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:40:42+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 2b7d1c
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:40:43+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 969060
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:40:43+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: 754ebd
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:40:43+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: e00b07
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:40:45+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: e9e3dc
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:40:55+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: a97f7e
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:40:55+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: 703d50
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:40:56+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: 5d011b
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:42:29+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 2bce5d
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:42:29+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 905b8d
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:42:30+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: 277ff9
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:42:30+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: 81b368
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:42:31+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 07d0ab
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:44:10+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: 4879aa
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+
+2026-12-04T10:44:11+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [45]
+Error Code: fd08db
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:44:11+00:00 WARN (4): [2] Undefined array key "format" (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\Form\Login.php) [114]
+Error Code: be5f0c
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Form.php(239): User_Form_Login->init()
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Form.php(146): Zend_Form->__construct()
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\User\controllers\AuthController.php(268): Engine_Form->__construct()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Action.php(516): User_AuthController->loginAction()
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Dispatcher\Standard.php(308): Zend_Controller_Action->dispatch('loginAction')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Zend\Controller\Front.php(954): Zend_Controller_Dispatcher_Standard->dispatch(Zend_Controller_Request_Http, Zend_Controller_Response_Http)
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(87): Zend_Controller_Front->dispatch()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(160): Core_Bootstrap->run()
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(237): Engine_Application->run()
+#9 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#10 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#11 {main}
+
+2026-12-04T10:44:13+00:00 WARN (4): [2] Trying to access array offset on value of type bool (D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\controllers\license\license.php) [18]
+Error Code: c00c17
+Stack trace:
+#0 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Advancedactivity\Bootstrap.php(8): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#1 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\modules\Core\Bootstrap.php(950): Advancedactivity_Bootstrap->__construct(Core_Bootstrap)
+#2 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(256): Core_Bootstrap->_initModules()
+#3 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(207): Engine_Application_Bootstrap_Abstract->_executeResource('modules')
+#4 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application\Bootstrap\Abstract.php(150): Engine_Application_Bootstrap_Abstract->_bootstrap('modules')
+#5 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\libraries\Engine\Application.php(149): Engine_Application_Bootstrap_Abstract->bootstrap()
+#6 D:\xampp_3\htdocs\matt\webhut-dummy-community\application\index.php(236): Engine_Application->bootstrap()
+#7 D:\xampp_3\htdocs\matt\webhut-dummy-community\boot.php(47): include('D:\xampp_3\htdocs\matt\webhut-du...')
+#8 D:\xampp_3\htdocs\matt\webhut-dummy-community\index.php(25): Engine_Boot->boot()
+#9 {main}
+

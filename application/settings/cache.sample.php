@@ -7,6 +7,7 @@
  * @version    $Id: cache.sample.php 9747 2012-07-26 02:08:08Z john $
  */
 defined('_ENGINE') or die('Access Denied');
+require_once APPLICATION_PATH . '/application/libraries/Engine/Cache/Directory.php';
 return array (
   'default_backend' => 'File',
   'frontend' => 
@@ -21,7 +22,7 @@ return array (
   ),
   'backend' => array(
     'File' => array(
-      'cache_dir' => APPLICATION_PATH . '/temporary/cache'
+      'cache_dir' => Engine_Cache_Directory::resolve()
     )
   )
 );
