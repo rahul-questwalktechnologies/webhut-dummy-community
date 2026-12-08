@@ -2,3 +2,8 @@ application-old
 externals-old
 vendor
 .env
+temporary/cache/*
+temporary/scaffold/*
+!temporary/scaffold/index.html
+temporary/log/*
+!temporary/log/index.html
