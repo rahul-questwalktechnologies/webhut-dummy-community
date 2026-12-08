@@ -7,3 +7,5 @@ temporary/scaffold/*
 !temporary/scaffold/index.html
 temporary/log/*
 !temporary/log/index.html
+temporary/session/*
+!temporary/session/index.html
