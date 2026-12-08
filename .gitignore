@@ -9,3 +9,5 @@ temporary/log/*
 !temporary/log/index.html
 temporary/session/*
 !temporary/session/index.html
+temporary/package/sdk/*
+!temporary/package/sdk/index.html
