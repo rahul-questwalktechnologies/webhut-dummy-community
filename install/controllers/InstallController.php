@@ -1,4 +1,5 @@
 <?php
+
 /**
  * SocialEngine
  *
@@ -27,15 +28,15 @@ class InstallController extends Zend_Controller_Action
     $this->view->layout()->inInstall = true;
 
     // Redirect on failed auth
-    if( empty($this->_session->inProgress) && (!Zend_Registry::isRegistered('Engine/Installed') || Zend_Registry::get('Engine/Installed')) ) {
+    if (empty($this->_session->inProgress) && (!Zend_Registry::isRegistered('Engine/Installed') || Zend_Registry::get('Engine/Installed'))) {
       return $this->_helper->redirector->gotoRoute(array(), 'default', true);
     }
 
     $this->_session->inProgress = true;
 
-//     if( empty($this->_session->license) && $this->_getParam('action') != 'license' ) {
-//       return $this->_helper->redirector->gotoRoute(array('action' => 'license'));
-//     }
+    //     if( empty($this->_session->license) && $this->_getParam('action') != 'license' ) {
+    //       return $this->_helper->redirector->gotoRoute(array('action' => 'license'));
+    //     }
 
     $this->_createAuthFile();
 
@@ -49,11 +50,11 @@ class InstallController extends Zend_Controller_Action
 
     $form->removeElement('email');
 
-    if( !$this->getRequest()->isPost() ) {
+    if (!$this->getRequest()->isPost()) {
       return;
     }
 
-    if( !$form->isValid($this->getRequest()->getPost()) ) {
+    if (!$form->isValid($this->getRequest()->getPost())) {
       return;
     }
 
@@ -106,15 +107,15 @@ class InstallController extends Zend_Controller_Action
         ),
       ),
       // PHP allow_url_fopen
-//      array(
-//        'type' => 'PhpConfig',
-//        'name' => 'allow_url_fopen',
-//        'directive' => 'allow_url_fopen',
-//        'comparisonValue' => 1,
-//        'messages' => array(
-//          'badValue' => 'allow_url_fopen is currently OFF. This is OK, but it might prevent you from sharing files from other sites.',
-//        ),
-//      ),
+      //      array(
+      //        'type' => 'PhpConfig',
+      //        'name' => 'allow_url_fopen',
+      //        'directive' => 'allow_url_fopen',
+      //        'comparisonValue' => 1,
+      //        'messages' => array(
+      //          'badValue' => 'allow_url_fopen is currently OFF. This is OK, but it might prevent you from sharing files from other sites.',
+      //        ),
+      //      ),
       // PHP SAFE_MODE
       array(
         'type' => 'PhpConfig',
@@ -358,7 +359,7 @@ class InstallController extends Zend_Controller_Action
       ),
     );
 
-    $sanityTestArray = _ENGINE_SSL ? array_merge($sanityTestArray, array( array(
+    $sanityTestArray = _ENGINE_SSL ? array_merge($sanityTestArray, array(array(
       'type' => 'PhpExtension',
       'name' => 'OpenSSL',
       'extension' => 'openssl',
@@ -376,20 +377,20 @@ class InstallController extends Zend_Controller_Action
     // Check error levels
     $maxFileErrorLevel = 0;
     $maxOtherErrorLevel = 0;
-    foreach( $test->getTests() as $stest ) {
+    foreach ($test->getTests() as $stest) {
       $isFile = false;
-      if( $stest->getType() == 'FilePermission' ) {
+      if ($stest->getType() == 'FilePermission') {
         $isFile = true;
-      } else if( $stest->getType() == 'Multi' ) {
+      } else if ($stest->getType() == 'Multi') {
         $isFile = true;
-        foreach( $stest->getTests() as $stest2 ) {
-          if( $stest2->getType() !== 'FilePermission' ) {
+        foreach ($stest->getTests() as $stest2) {
+          if ($stest2->getType() !== 'FilePermission') {
             $isFile = false;
           }
         }
       }
 
-      if( $isFile ) {
+      if ($isFile) {
         $maxFileErrorLevel = max($maxFileErrorLevel, $stest->getMaxErrorLevel());
       } else {
         $maxOtherErrorLevel = max($maxOtherErrorLevel, $stest->getMaxErrorLevel());
@@ -412,7 +413,7 @@ class InstallController extends Zend_Controller_Action
   public function vfsAction()
   {
     $adapterType = $this->_getParam('adapter');
-    if( null === $adapterType ) {
+    if (null === $adapterType) {
       $adapterType = $this->_session->vfsAdapter;
     }
     $previousAdapterType = $this->_getParam('previousAdapter');
@@ -423,10 +424,10 @@ class InstallController extends Zend_Controller_Action
 
     $form->setTitle(null)->setDescription(null);
 
-    if( !$this->getRequest()->isPost() || $adapterType != $previousAdapterType ) {
-      if( !$adapterType ) {
+    if (!$this->getRequest()->isPost() || $adapterType != $previousAdapterType) {
+      if (!$adapterType) {
         // Ignore
-      } else if( $adapterType == @$this->_session->vfsAdapter ) {
+      } else if ($adapterType == @$this->_session->vfsAdapter) {
         // Load from session
         $form->populate(array(
           'adapter' => $adapterType,
@@ -440,7 +441,7 @@ class InstallController extends Zend_Controller_Action
       return;
     }
 
-    if( !$form->isValid($this->getRequest()->getPost()) ) {
+    if (!$form->isValid($this->getRequest()->getPost())) {
       return;
     }
 
@@ -452,7 +453,7 @@ class InstallController extends Zend_Controller_Action
     // Try to load adapter
     try {
       $vfs = Engine_Vfs::factory($vfsAdapter, $vfsConfig);
-    } catch( Exception $e ) {
+    } catch (Exception $e) {
       $form->addError('Connection error: ' . $e->getMessage());
       return;
     }
@@ -460,16 +461,16 @@ class InstallController extends Zend_Controller_Action
     // Try to connect (getResource will force connect)
     try {
       $vfs->getResource();
-    } catch( Exception $e ) {
+    } catch (Exception $e) {
       $form->addError('Connection error: ' . $e->getMessage());
       return;
     }
 
     // Search for target
     $path = null;
-    if( !empty($vfsConfig['search']) && $vfsConfig['search'] !== '0' ) {
+    if (!empty($vfsConfig['search']) && $vfsConfig['search'] !== '0') {
       $path = $vfs->findJailedPath($vfsConfig['path'], APPLICATION_PATH . '/install/ftp_search_will_look_for_this_file');
-      if( !$path ) {
+      if (!$path) {
         $form->addError('Your installation could not be found. Please double check your connection info and starting path. Your starting path needs to be your SocialEngine path, or a parent directory of it.');
         return;
       }
@@ -479,7 +480,7 @@ class InstallController extends Zend_Controller_Action
     }
 
     // Verify path
-    if( !$vfs->exists($path . '/install/ftp_search_will_look_for_this_file') ) {
+    if (!$vfs->exists($path . '/install/ftp_search_will_look_for_this_file')) {
       $form->addError('Specified path is not a SocialEngine install directory.');
       return;
     }
@@ -511,7 +512,7 @@ class InstallController extends Zend_Controller_Action
   public function permsAction()
   {
     // Leave if not ready
-    if( empty($this->_session->vfsInstance) ) {
+    if (empty($this->_session->vfsInstance)) {
       return $this->_helper->redirector->gotoRoute(array('action' => 'vfs'));
     }
 
@@ -531,10 +532,10 @@ class InstallController extends Zend_Controller_Action
     );
 
     $errors = array();
-    foreach( $paths as $path => $mode ) {
+    foreach ($paths as $path => $mode) {
       try {
         $vfs->mode($path, $mode, true);
-      } catch( Exception $e ) {
+      } catch (Exception $e) {
         $errors[] = $e->getMessage();
       }
     }
@@ -546,25 +547,25 @@ class InstallController extends Zend_Controller_Action
     $this->view->form = $form = new Install_Form_DbInfo();
 
     // Make session
-    if( $this->_getParam('clear') ) {
+    if ($this->_getParam('clear')) {
       $this->_session->mysql = array();
     }
 
-    if ( Zend_Registry::isRegistered('Zend_Db') && $this->_getParam('clear', false) === false ) {
+    if (Zend_Registry::isRegistered('Zend_Db') && $this->_getParam('clear', false) === false) {
       $this->_session->mysql = true;
       return $this->_helper->redirector->gotoRoute(array('action' => 'db-sanity'), 'install', true);
     }
 
     // Check post
-    if( $this->getRequest()->isPost() ) {
-      if( $form->isValid($this->getRequest()->getPost()) ) {
+    if ($this->getRequest()->isPost()) {
+      if ($form->isValid($this->getRequest()->getPost())) {
         $this->_session->mysql = $form->getValues();
       } else {
         return;
       }
     }
 
-    if( empty($this->_session->mysql) ) {
+    if (empty($this->_session->mysql)) {
       return;
     }
 
@@ -573,11 +574,11 @@ class InstallController extends Zend_Controller_Action
       $config = $this->dbFormToConfig($this->_session->mysql);
 
       // Add some special magic
-      if( $config['adapter'] == 'mysqli' ) {
+      if ($config['adapter'] == 'mysqli') {
         $config['params']['driver_options'] = array(
           'MYSQLI_OPT_CONNECT_TIMEOUT' => '2',
         );
-      } else if( $config['adapter'] == 'pdo_mysql' ) {
+      } else if ($config['adapter'] == 'pdo_mysql') {
         $config['params']['driver_options'] = array(
           Zend_Db::ATTR_TIMEOUT => '2',
         );
@@ -586,11 +587,10 @@ class InstallController extends Zend_Controller_Action
       // Connect!
       $adapter = Zend_Db::factory($config['adapter'], $config['params']);
       $adapter->getServerVersion();
-
-    } catch( Exception $e ) {
+    } catch (Exception $e) {
       $form->addError('Adapter Error: ' . $e->getMessage());
 
-      if( APPLICATION_ENV == 'development' ) {
+      if (APPLICATION_ENV == 'development') {
         echo $e;
       }
 
@@ -604,28 +604,26 @@ class InstallController extends Zend_Controller_Action
   public function dbSanityAction()
   {
     // Leave if not ready
-    if( empty($this->_session->mysql) ) {
+    if (empty($this->_session->mysql)) {
       return $this->_helper->redirector->gotoRoute(array('action' => 'db-info'));
     }
 
     // Connect
     try {
-      if ( $this->_session->mysql === true ) {
+      if ($this->_session->mysql === true) {
         $adapter = Zend_Registry::get('Zend_Db');
       } else {
         $config = $this->dbFormToConfig($this->_session->mysql);
         $adapter = Zend_Db::factory($config['adapter'], $config['params']);
       }
       $adapter->getServerVersion();
-
-    } catch( Exception $e ) {
+    } catch (Exception $e) {
 
       $this->view->error = 'Adapter Error: ' . $e->getMessage();
-      if( APPLICATION_ENV == 'development' ) {
+      if (APPLICATION_ENV == 'development') {
         echo $e;
       }
       return;
-
     }
 
     // Run sanity
@@ -656,12 +654,12 @@ class InstallController extends Zend_Controller_Action
   public function dbCreateAction()
   {
     // Leave if not ready
-    if( empty($this->_session->mysql) ) {
+    if (empty($this->_session->mysql)) {
       return $this->_helper->redirector->gotoRoute(array('action' => 'db-info'));
     }
 
     $this->view->code = 0;
-    if ( !Zend_Registry::isRegistered('Zend_Db') ) {
+    if (!Zend_Registry::isRegistered('Zend_Db')) {
 
       // Connect again
       try {
@@ -670,8 +668,7 @@ class InstallController extends Zend_Controller_Action
         // Connect!
         $adapter = Zend_Db::factory($config['adapter'], $config['params']);
         $adapter->getServerVersion();
-
-      } catch( Exception $e ) {
+      } catch (Exception $e) {
         $this->view->code = 1;
         $this->view->error = 'Adapter Error: ' . $e->getMessage();
         return;
@@ -680,24 +677,25 @@ class InstallController extends Zend_Controller_Action
       // attempt to disable strict mode
       try {
         $adapter->query("SET SQL_MODE = ''");
-      } catch (Exception $e) {}
+      } catch (Exception $e) {
+      }
 
       // Check if database config already exists
       $configFile = APPLICATION_PATH . '/application/settings/database.php';
-      if( file_exists($configFile) && !($this->_getParam('force', 0) >= 1) ) {
+      if (file_exists($configFile) && !($this->_getParam('force', 0) >= 1)) {
         $this->view->code = 2;
         $this->view->error = 'We found an existing database configuration file. Do you want to overwrite it?';
         return;
       }
 
       // Put database.php into place
-      if( !file_exists($configFile) || ($this->_getParam('force', 0) >= 1) ) {
+      if (!file_exists($configFile) || ($this->_getParam('force', 0) >= 1)) {
         $contents = '';
         $contents .= '<?php defined(\'_ENGINE\') or die(\'Access Denied\'); ';
         $contents .= 'return ' . var_export($config, true);
         $contents .= '; ?>';
 
-        if( !@file_put_contents($configFile, $contents) && !($this->_getParam('force', 0) >= 2) ) {
+        if (!@file_put_contents($configFile, $contents) && !($this->_getParam('force', 0) >= 2)) {
           $this->view->code = 3;
           $this->view->error = 'Your existing database configuration file is not writeable. Please login to your server via FTP and set full permissions (CHMOD 0777) on /application/settings/database.php, then refresh this page.';
           return;
@@ -710,18 +708,18 @@ class InstallController extends Zend_Controller_Action
     // Create database shtuff
     $preInstallModules = array('core', 'authorization', 'activity', 'user', 'messages', 'network', 'invite', 'fields', 'storage', 'announcement', 'payment', 'elpis');
     try {
-      foreach( $preInstallModules as $module ) {
+      foreach ($preInstallModules as $module) {
         $file = APPLICATION_PATH . '/application/modules/' . ucwords($module) . '/settings/my.sql';
         $sql = file_get_contents($file);
-        if( !$sql ) {
+        if (!$sql) {
           throw new Engine_Exception('Unable to read sql file');
         }
         $queries = Engine_Package_Utilities::sqlSplit($sql);
-        foreach( $queries as $query ) {
+        foreach ($queries as $query) {
           $adapter->query($query);
         }
       }
-    } catch( Exception $e ) {
+    } catch (Exception $e) {
       $this->view->error = $e->getMessage();
       return;
     }
@@ -734,18 +732,18 @@ class InstallController extends Zend_Controller_Action
 
     // Generate new secret key
     $row = $settingsTable->find('core.secret')->current();
-    if( null === $row ) {
+    if (null === $row) {
       $row = $settingsTable->createRow();
       $row->name = 'core.secret';
     }
-    if( $row->value == 'staticSalt' || $row->value == 'NULL' || !$row->value ) {
+    if ($row->value == 'staticSalt' || $row->value == 'NULL' || !$row->value) {
       $row->value = sha1(time() . php_uname() . dirname(__FILE__) . rand(1000000, 9000000));
       $row->save();
     }
 
     // Save stats
     $row = $settingsTable->find('core.license.statistics')->current();
-    if( null === $row ) {
+    if (null === $row) {
       $row = $settingsTable->createRow();
       $row->name = 'core.license.statistics';
     }
@@ -753,9 +751,9 @@ class InstallController extends Zend_Controller_Action
     $row->save();
 
     // Save email
-    if( !empty($this->_session->license->email) ) {
+    if (!empty($this->_session->license->email)) {
       $row = $settingsTable->find('core.license.email')->current();
-      if( null === $row ) {
+      if (null === $row) {
         $row = $settingsTable->createRow();
         $row->name = 'core.license.email';
       }
@@ -767,7 +765,7 @@ class InstallController extends Zend_Controller_Action
 
     // Save creation date
     $row = $settingsTable->find('core.site.creation')->current();
-    if( null === $row ) {
+    if (null === $row) {
       $row = $settingsTable->createRow();
       $row->name = 'core.site.creation';
     }
@@ -781,14 +779,14 @@ class InstallController extends Zend_Controller_Action
       "basePath" => APPLICATION_PATH,
       "db" => $adapter,
     ));
-    foreach( $packageManager->listInstalledPackages() as $package ) {
-      if(!in_array($package->getName(), $preInstallModules)){
+    foreach ($packageManager->listInstalledPackages() as $package) {
+      if (!in_array($package->getName(), $preInstallModules)) {
         continue;
       }
-      if( $package->getType() === 'module' && in_array($package->getName(), $preInstallModules) ) {
+      if ($package->getType() === 'module' && in_array($package->getName(), $preInstallModules)) {
         $adapter->update('engine4_core_modules', array(
           'version' => $package->getVersion(),
-          ), array(
+        ), array(
           'name = ?' => $package->getName(),
         ));
       }
@@ -797,7 +795,7 @@ class InstallController extends Zend_Controller_Action
         $packageManager->execute($operation, "preinstall");
         $packageManager->execute($operation, "install");
         $packageManager->execute($operation, "postinstall");
-      } catch( Exception $e ) {
+      } catch (Exception $e) {
         $this->view->error = $e->getMessage();
         return;
       }
@@ -810,23 +808,23 @@ class InstallController extends Zend_Controller_Action
   public function accountAction()
   {
     // Leave if not ready
-    if( !Zend_Registry::isRegistered('Zend_Db') ) {
+    if (!Zend_Registry::isRegistered('Zend_Db')) {
       return $this->_helper->redirector->gotoRoute(array('action' => 'db-info'));
     }
 
     $this->view->form = $form = new Install_Form_Account();
 
-    if( !$this->getRequest()->isPost() ) {
+    if (!$this->getRequest()->isPost()) {
       return;
     }
 
-    if( !$form->isValid($this->getRequest()->getPost()) ) {
+    if (!$form->isValid($this->getRequest()->getPost())) {
       return;
     }
 
     // Check passwords match
     $values = $form->getValues();
-    if( $values['password'] != $values['password_conf'] ) {
+    if ($values['password'] != $values['password_conf']) {
       $form->addError('Passwords must match.');
       return;
     }
@@ -835,7 +833,7 @@ class InstallController extends Zend_Controller_Action
     $adapter = Zend_Registry::get('Zend_Db');
 
     try {
-    // Preprocess
+      // Preprocess
       $settingsTable = new Zend_Db_Table(array(
         'db' => $adapter,
         'name' => 'engine4_core_settings',
@@ -851,15 +849,15 @@ class InstallController extends Zend_Controller_Action
 
       // Get static salt
       $staticSalt = $settingsTable->find('core.secret')->current();
-      if( is_object($staticSalt) ) {
+      if (is_object($staticSalt)) {
         $staticSalt = $staticSalt->value;
-      } elseif( !is_string($staticSalt) ) {
+      } elseif (!is_string($staticSalt)) {
         $staticSalt = '';
       }
 
       // Get superadmin level
       $superAdminLevel = $levelTable->fetchRow($levelTable->select()->where('flag = ?', 'superadmin'));
-      if( is_object($superAdminLevel) ) {
+      if (is_object($superAdminLevel)) {
         $superAdminLevel = $superAdminLevel->level_id;
       } else {
         $superAdminLevel = 1;
@@ -870,7 +868,7 @@ class InstallController extends Zend_Controller_Action
 
       // Adjust values
       $values['salt'] = (string) rand(1000000, 9999999);
-      $values['password'] = md5( $staticSalt . $values['password'] . $values['salt'] );
+      $values['password'] = md5($staticSalt . $values['password'] . $values['salt']);
       $values['level_id'] = $superAdminLevel;
       $values['enabled'] = 1;
       $values['verified'] = 1;
@@ -879,7 +877,7 @@ class InstallController extends Zend_Controller_Action
       $values['displayname'] = $values['username'];
 
       // Try to write info to config/auth.php
-      if( !$this->_writeAuthToFile($values['email'], 'seiran', $originalPassword) ) {
+      if (!$this->_writeAuthToFile($values['email'], 'seiran', $originalPassword)) {
         throw new Exception('Unable to write Auth to File');
       }
 
@@ -892,7 +890,7 @@ class InstallController extends Zend_Controller_Action
       // Engine_Api::_()->getDbtable('statistics', 'core')->increment('user.creations');
 
       // Validate password
-      if( $row->password != md5($staticSalt . $originalPassword .  $row->salt) ) {
+      if ($row->password != md5($staticSalt . $originalPassword .  $row->salt)) {
         throw new Engine_Exception('Error creating password');
       }
 
@@ -904,9 +902,9 @@ class InstallController extends Zend_Controller_Action
       // Note: nasty hack
       try {
         $mainSessionName = 'PHPSESSID';
-        if( empty($_COOKIE[$mainSessionName]) ) {
+        if (empty($_COOKIE[$mainSessionName])) {
           $mainSessionId = md5(mt_rand(0, time()) . serialize($_SERVER));
-          setcookie($mainSessionName, $mainSessionId, array ('path' => dirname($this->view->baseUrl()),'samesite' => 'Lax'));
+          setcookie($mainSessionName, $mainSessionId, array('path' => dirname($this->view->baseUrl()), 'samesite' => 'Lax'));
         } else {
           $mainSessionId = $_COOKIE[$mainSessionName];
         }
@@ -919,9 +917,9 @@ class InstallController extends Zend_Controller_Action
             'storage' => $row->user_id,
           )),
         ));
-      } catch( Exception $e ) {
+      } catch (Exception $e) {
         // Silence
-        if( APPLICATION_ENV == 'development' ) {
+        if (APPLICATION_ENV == 'development') {
           echo $e->__toString();
         }
       }
@@ -936,7 +934,7 @@ class InstallController extends Zend_Controller_Action
 
       // Save site name
       $row = $settingsTable->find('core.general.site.title')->current();
-      if( null === $row ) {
+      if (null === $row) {
         $row = $settingsTable->createRow();
         $row->name = 'core.general.site.title';
       }
@@ -946,11 +944,11 @@ class InstallController extends Zend_Controller_Action
 
       // Save email
       $row = $settingsTable->find('core.license.email')->current();
-      if( null === $row ) {
+      if (null === $row) {
         $row = $settingsTable->createRow();
         $row->name = 'core.license.email';
       }
-      if( $row->value != 'email@domain.com' ) {
+      if ($row->value != 'email@domain.com') {
         $row->value = $values['email'];
         $row->save();
       }
@@ -967,9 +965,9 @@ class InstallController extends Zend_Controller_Action
           'index' => 0,
           'value' => 5,
         ));
-      } catch( Exception $e ) {}
-
-    } catch( Exception $e ) {
+      } catch (Exception $e) {
+      }
+    } catch (Exception $e) {
       $form->addError('Error: ' . $e->getMessage());
       return;
     }
@@ -1011,7 +1009,7 @@ class InstallController extends Zend_Controller_Action
         'password' => null,
         'dbname' => null,
         'charset' => 'UTF8',
-        'adapterNamespace' => ( $adapter == 'mysql' ? 'Engine_Db_Adapter' : 'Zend_Db_Adapter' ),
+        'adapterNamespace' => ($adapter == 'mysql' ? 'Engine_Db_Adapter' : 'Zend_Db_Adapter'),
       ),
       'isDefaultTableAdapter' => true,
       'tablePrefix' => "engine4_",
@@ -1024,59 +1022,58 @@ class InstallController extends Zend_Controller_Action
 
   public function mergeOptions(array $array1, $array2 = null)
   {
-      if (is_array($array2)) {
-          foreach ($array2 as $key => $val) {
-              if (is_array($array2[$key])) {
-                  $array1[$key] = (array_key_exists($key, $array1) && is_array($array1[$key]))
-                                ? $this->mergeOptions($array1[$key], $array2[$key])
-                                : $array2[$key];
-              } else {
-                  $array1[$key] = $val;
-              }
-          }
+    if (is_array($array2)) {
+      foreach ($array2 as $key => $val) {
+        if (is_array($array2[$key])) {
+          $array1[$key] = (array_key_exists($key, $array1) && is_array($array1[$key]))
+            ? $this->mergeOptions($array1[$key], $array2[$key])
+            : $array2[$key];
+        } else {
+          $array1[$key] = $val;
+        }
       }
-      return $array1;
+    }
+    return $array1;
   }
 
   protected function _writeAuthToFile($user, $realm, $password)
   {
     // Try using normal fs op
-    if( $this->_htpasswd(APPLICATION_PATH . '/install/config/auth.php', $user, $realm, $password) ) {
+    if ($this->_htpasswd(APPLICATION_PATH . '/install/config/auth.php', $user, $realm, $password)) {
       return true;
     }
 
     // Try using ftp
-    if( !empty($this->_session->ftp) && !empty($this->_session->ftp['target']) ) {
+    if (!empty($this->_session->ftp) && !empty($this->_session->ftp['target'])) {
       try {
         $ftp = Engine_Package_Utilities::ftpFactory($this->_session->ftp);
         $rfile = $this->_session->ftp['target'] . 'install/config/auth.php';
         $tmpfile = tempnam('/tmp', md5(time() . rand(0, 1000000)));
         //chmod($tmpfile, 0777);
         $ret = $ftp->get($rfile, $tmpfile, true);
-        if( $ftp->isError($ret) ) {
+        if ($ftp->isError($ret)) {
           throw new Engine_Exception($ret->getMessage());
         }
-        if( !$this->_htpasswd($tmpfile, $user, $realm, $password) ) {
+        if (!$this->_htpasswd($tmpfile, $user, $realm, $password)) {
           throw new Engine_Exception('Unable to write to tmpfile');
         }
         $ret = $ftp->put($tmpfile, $rfile, true);
-        if( $ftp->isError($ret) ) {
+        if ($ftp->isError($ret)) {
           // Try to chmod + write + unchmod
           $ret2 = $ftp->chmod($rfile, '0777');
-          if( $ftp->isError($ret2) ) {
+          if ($ftp->isError($ret2)) {
             throw new Engine_Exception($ret2->getMessage());
           }
           $ret2 = $ftp->put($tmpfile, $rfile, true);
-          if( $ftp->isError($ret2) ) {
+          if ($ftp->isError($ret2)) {
             throw new Engine_Exception($ret2->getMessage());
           }
           $ret2 = $ftp->chmod($rfile, '0755');
-          if( $ftp->isError($ret2) ) {
+          if ($ftp->isError($ret2)) {
             throw new Engine_Exception($ret2->getMessage());
           }
         }
-
-      } catch( Exception $e ) {
+      } catch (Exception $e) {
         throw $e;
       }
     }
@@ -1090,20 +1087,20 @@ class InstallController extends Zend_Controller_Action
 
     // Read file
     $lines = @file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
-    if( !$lines ) {
+    if (!$lines) {
       return false;
     }
 
     // Search for existing
     $found = false;
     $userRealm = $user . ':' . $realm;
-    foreach( $lines as $index => $line ) {
-      if( $line == $newLine ) {
+    foreach ($lines as $index => $line) {
+      if ($line == $newLine) {
         // Same password
         return true;
-      } else if( substr($line, 0, strlen($userRealm)) == $userRealm ) {
+      } else if (substr($line, 0, strlen($userRealm)) == $userRealm) {
         // Different password
-        if( !$found ) {
+        if (!$found) {
           $lines[$index] = $newLine;
           $found = true;
         } else {
@@ -1112,20 +1109,21 @@ class InstallController extends Zend_Controller_Action
       }
     }
 
-    if( !$found ) {
+    if (!$found) {
       $lines[] = $newLine;
     }
 
-    if( !@file_put_contents($file, join("\n", $lines)) ) {
+    if (!@file_put_contents($file, join("\n", $lines))) {
       return false;
     }
 
     return true;
   }
 
-  protected function _verifyKeyEmail($key, $email) {
+  protected function _verifyKeyEmail($key, $email)
+  {
     // No curl
-    if( !function_exists('curl_init') ) {
+    if (!function_exists('curl_init')) {
       throw new Exception('Curl is not available.', 100);
     }
 
@@ -1137,13 +1135,13 @@ class InstallController extends Zend_Controller_Action
     curl_setopt($ch, CURLOPT_POSTFIELDS, array('mode' => 'json', 'email' => $email, 'key' => $key));
     $data = curl_exec($ch);
 
-    if( !$data || !($data = Zend_Json::decode($data)) || !is_array($data) || count($data) != 2 ) {
+    if (!$data || !($data = Zend_Json::decode($data)) || !is_array($data) || count($data) != 2) {
       throw new Exception('Invalid data returned', 101);
     }
 
     list($code, $message) = $data;
 
-    switch( (int) $code ) {
+    switch ((int) $code) {
       case 0:
       case 1:
       case 3:
@@ -1157,13 +1155,14 @@ class InstallController extends Zend_Controller_Action
     return true;
   }
 
-  protected function _createAuthFile(){
+  protected function _createAuthFile()
+  {
     $AuthSampleFilePath = APPLICATION_PATH . '/install/config/auth.sample.php';
     $AuthFilePath = APPLICATION_PATH . '/install/config/auth.php';
     $AuthSampleFileContent = file_get_contents($AuthSampleFilePath);
-    if (file_exists($AuthSampleFilePath) && !file_exists($AuthFilePath)){
+    if (file_exists($AuthSampleFilePath) && !file_exists($AuthFilePath)) {
       @file_put_contents($AuthFilePath, $AuthSampleFileContent);
-      @chmod($AuthFilePath,0777);
+      @chmod($AuthFilePath, 0777);
     }
   }
 }

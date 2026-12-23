@@ -2,6 +2,6 @@
   'adapter' => 'system',
   'config' => 
   array (
-    'path' => '/var/www/html/dummy-community',
+    'path' => 'D:\\xampp_3\\htdocs\\matt\\webhut-dummy-community',
   ),
 )?>

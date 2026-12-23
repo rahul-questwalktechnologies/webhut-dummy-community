@@ -53,17 +53,19 @@ class User_AuthController extends Core_Controller_Action_Standard
         $community_order_id =  $this->_getParam('orderid',0);
         if(!empty($is_community_success)) {
             $user_table = Engine_Api::_()->getDbtable('users', 'user');
-            $user_select = $user_table->select()
-                ->where('email = ?', 'admin@echoit.in');          // If post exists
-            $user = $user_table->fetchRow($user_select);
+            $user = null;
             if(!empty($user_email_community)) {
-                if(!empty($user)) {
-                    $user->email = $user_email_community;
-                    $user->save();
-                } else {
-                    $user_select = $user_table->select()
-                        ->where('email = ?', $user_email_community);          // If post exists
+                // New installations already have the purchasing administrator.
+                // Resolve that account before the legacy template-admin migration.
+                $user_select = $user_table->select()->where('email = ?', $user_email_community);
+                $user = $user_table->fetchRow($user_select);
+                if (empty($user)) {
+                    $user_select = $user_table->select()->where('email = ?', 'admin@echoit.in');
                     $user = $user_table->fetchRow($user_select);
+                    if (!empty($user)) {
+                        $user->email = $user_email_community;
+                        $user->save();
+                    }
                 }
                 
                 if(!empty($user)) {
@@ -96,7 +98,7 @@ class User_AuthController extends Core_Controller_Action_Standard
            $user = $user_table->fetchRow($user_select);
            if(isset($user->user_id) && !empty($user->user_id)) {  
                 // Check license before auto-login
-                if ($_SERVER['HTTP_HOST'] != 'localhost') {
+                if (!$this->_isLocalRequest()) {
                     $licenseStatus = $this->_checkLicenseStatus($_SERVER['HTTP_HOST']);
                     if ($licenseStatus !== 'active') {
 
@@ -470,7 +472,7 @@ class User_AuthController extends Core_Controller_Action_Standard
             //return;
         }
 
-        if ($_SERVER['HTTP_HOST'] != 'localhost') {
+        if (!$this->_isLocalRequest()) {
             $licenseStatus = $this->_checkLicenseStatus($_SERVER['HTTP_HOST']);
             if ($licenseStatus !== 'active') {
                 $this->view->status = false;
@@ -1350,7 +1352,7 @@ class User_AuthController extends Core_Controller_Action_Standard
                 'active_plan_plugins' => $activePlanPlugins,
             ); 
             $params = json_encode($params);
-            if( $_SERVER['HTTP_HOST'] != 'localhost' ) {
+            if (!$this->_isLocalRequest()) {
                 
                 // $tempUrl = Engine_Api::_()->getApi('settings', 'core')->getSetting('singleSignOnTempurl', 'https://www.impactx.co/net/impactx/index/sso');
                 $tempUrl = 'http://webhut.net/webhut-parent-community/index.php/user/index/sso?data=' . urlencode($params);
@@ -1368,7 +1370,7 @@ class User_AuthController extends Core_Controller_Action_Standard
             $params = array(
                 'order_id' => $orderid
             ); 
-            if( $_SERVER['HTTP_HOST'] != 'localhost' ) {
+            if (!$this->_isLocalRequest()) {
                 
                 // $tempUrl = Engine_Api::_()->getApi('settings', 'core')->getSetting('singleSignOnTempurl', 'https://www.impactx.co/net/impactx/index/sso');
                 $tempUrl = 'http://webhut.net/store-admin/index.php/community/get_plugins_by_order?order_id='.$orderid;
@@ -1384,6 +1386,13 @@ class User_AuthController extends Core_Controller_Action_Standard
             }
         } 
         
+        protected function _isLocalRequest() {
+            $host = parse_url('http://' . ($_SERVER['HTTP_HOST'] ?? ''), PHP_URL_HOST);
+            $host = strtolower(trim((string) $host, '[]'));
+            return in_array($host, ['localhost', '127.0.0.1', '::1'], true)
+                && in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1', '::1'], true);
+        }
+
         protected function _checkLicenseStatus($domain) {
             $license_key = defined('WEBHUT_LICENSE_KEY') ? WEBHUT_LICENSE_KEY : '';
             $tempUrl = 'https://webhut.net/store-admin/index.php/api/check_license?domain_name=' . urlencode($domain) . '&license_key=' . urlencode($license_key);

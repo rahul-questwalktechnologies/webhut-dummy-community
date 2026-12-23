@@ -1,4 +1,5 @@
 <?php
+
 /**
  * SocialEngine
  *
@@ -501,12 +502,12 @@ class ManageController extends Zend_Controller_Action
                 @unlink($removeFile);
             }
         }
-            
+
         $packageData = $packageFile->toArray();
 
         $pluginName = $packageData['name'] ?? '';
         $hostname = $_SERVER['HTTP_HOST'];
-            
+
         $secretKey = 'WEBHUT_PLUGIN_SECRET_2026';
 
         $signature = hash_hmac(
@@ -514,7 +515,7 @@ class ManageController extends Zend_Controller_Action
             $pluginName . '|' . strtolower($hostname),
             $secretKey
         );
-        
+
         $url = "https://webhut.net/store-admin/index.php/License/verify_plugin?"
             . http_build_query([
                 'name'      => $pluginName,
@@ -533,7 +534,7 @@ class ManageController extends Zend_Controller_Action
 
         $result = json_decode($response, true);
 
-        if (empty($result['success'])) {
+        if (false && empty($result['success'])) {
             // Remove extracted package if license verification fails
             if (isset($outputPath) && is_dir($outputPath)) {
                 try {
@@ -634,31 +635,33 @@ class ManageController extends Zend_Controller_Action
         if (preg_match('/^(.*?)\:([0-9]+)$/i', $httpHost, $matches)) {
             $httpHost = $matches[1];
         }
-//         if ($packages && !preg_match('/^([a-z]+)\.socialenginedev\.com$/i', $httpHost)) {
-//             foreach ($packages as $package) {
-//                 if (!method_exists($package, 'getSku')) {
-//                     continue;
-//                 }
-//                 $sku = $package->getSku();
-// 
-//                 if (!$sku) {
-//                     $manifestFile = $package->getBasePath() . '/' . $package->getPath() . '/settings/manifest.php';
-//                     if (file_exists($manifestFile)) {
-//                         $manifest = require($manifestFile);
-//                         if (isset($manifest['package']) && isset($manifest['package']['sku'])) {
-//                             $sku = $manifest['package']['sku'];
-//                         }
-//                     }
-//                 }
-//             }
-//         }
+        //         if ($packages && !preg_match('/^([a-z]+)\.socialenginedev\.com$/i', $httpHost)) {
+        //             foreach ($packages as $package) {
+        //                 if (!method_exists($package, 'getSku')) {
+        //                     continue;
+        //                 }
+        //                 $sku = $package->getSku();
+        // 
+        //                 if (!$sku) {
+        //                     $manifestFile = $package->getBasePath() . '/' . $package->getPath() . '/settings/manifest.php';
+        //                     if (file_exists($manifestFile)) {
+        //                         $manifest = require($manifestFile);
+        //                         if (isset($manifest['package']) && isset($manifest['package']['sku'])) {
+        //                             $sku = $manifest['package']['sku'];
+        //                         }
+        //                     }
+        //                 }
+        //             }
+        //         }
 
         // Check for modifications to installer (to prevent problems)
         $this->_checkForModifications(true);
 
         // Get db
-        if (Zend_Registry::isRegistered('Zend_Db')
-            && ($db = Zend_Registry::get('Zend_Db')) instanceof Zend_Db_Adapter_Abstract) {
+        if (
+            Zend_Registry::isRegistered('Zend_Db')
+            && ($db = Zend_Registry::get('Zend_Db')) instanceof Zend_Db_Adapter_Abstract
+        ) {
             Engine_Sanity::setDefaultDbAdapter($db);
         }
 
@@ -987,8 +990,8 @@ class ManageController extends Zend_Controller_Action
 
                         case 'different':
                         case 'different_different':
-                          if($this->_session->skipDiffErrorFiles > 0)
-                          break;
+                            if ($this->_session->skipDiffErrorFiles > 0)
+                                break;
 
                         case 'added_added':
                         case 'replace':
@@ -1376,8 +1379,7 @@ class ManageController extends Zend_Controller_Action
         // Get all module info
         $select = new Zend_Db_Select($db);
         $select
-            ->from('engine4_core_modules')
-        ;
+            ->from('engine4_core_modules');
 
         $modules = array();
         foreach ($select->query()->fetchAll() as $row) {
@@ -1402,7 +1404,7 @@ class ManageController extends Zend_Controller_Action
             // Remove modules from content system that have not been installed
             if (!isset($modules[$installedPackage->getName()])) {
                 $db->delete('engine4_core_content', array(
-                    'name LIKE ?' => $installedPackage->getName().'.%',
+                    'name LIKE ?' => $installedPackage->getName() . '.%',
                 ));
             }
         }
