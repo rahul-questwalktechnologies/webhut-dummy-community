@@ -119,6 +119,7 @@ class Install_Bootstrap extends Zend_Application_Bootstrap_Bootstrap
                 ));
 
                 Zend_Registry::set('Cache', $cache);
+                Zend_Registry::set('Zend_Cache', $cache);
 
                 return $cache;
             } catch (Exception $e) {

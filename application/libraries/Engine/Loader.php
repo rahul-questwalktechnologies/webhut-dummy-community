@@ -1,4 +1,5 @@
 <?php
+
 /**
  * SocialEngine
  *
@@ -46,7 +47,7 @@ class Engine_Loader
    */
   public static function getInstance()
   {
-    if( null === self::$_instance ) {
+    if (null === self::$_instance) {
       self::$_instance = new self();
     }
 
@@ -79,19 +80,19 @@ class Engine_Loader
    */
   static public function autoload($class)
   {
-    if( null !== self::$_instance ) {
+    if (null !== self::$_instance) {
       $self = self::$_instance;
     } else {
       $self = self::getInstance();
     }
 
-    if( false === ($pos = strpos($class, '_')) ) {
+    if (false === ($pos = strpos($class, '_'))) {
       return false;
     }
 
     $prefix = substr($class, 0, $pos);
 
-    if( !empty($self->_prefixToPaths[$prefix]) ) {
+    if (!empty($self->_prefixToPaths[$prefix])) {
       $suffix = substr($class, $pos + 1);
       $path = $self->_prefixToPaths[$prefix] . DIRECTORY_SEPARATOR
         . str_replace('_', DIRECTORY_SEPARATOR, $suffix)
@@ -99,9 +100,9 @@ class Engine_Loader
     } else {
       $path = str_replace('_', DIRECTORY_SEPARATOR, $class) . '.php';
     }
-    
+
     $includeResult = include_once $path;
-    
+
     return $includeResult;
   }
 
@@ -126,8 +127,8 @@ class Engine_Loader
    */
   public static function loadClass($class)
   {
-    if( !class_exists($class, false) ) {
-      if( !self::autoload($class) ) {
+    if (!class_exists($class, false)) {
+      if (!self::autoload($class)) {
         throw new Engine_Loader_Exception(sprintf('Could not load class: %s', $class));
       }
     }
@@ -152,11 +153,11 @@ class Engine_Loader
    */
   public function load($class)
   {
-    if( isset($this->_components[$class]) ) {
+    if (isset($this->_components[$class])) {
       return $this->_components[$class];
     }
 
-    if( !class_exists($class, false) ) {
+    if (!class_exists($class, false)) {
       self::loadClass($class);
     }
 
@@ -177,3 +178,8 @@ class Engine_Loader
   }
 }
 
+
+Engine_Loader::getInstance()->register(
+  'Core',
+  APPLICATION_PATH . '/application/modules/Core'
+);
